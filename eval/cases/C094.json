@@ -1,0 +1,201 @@
+{
+ "id": "C094",
+ "kind": "match",
+ "person": "P094",
+ "typed": {
+  "names": [
+   "Tammy Williams"
+  ],
+  "dob": "1996-08-24",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "tammy.williamsm5fgp@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/mwilliams",
+   "site": "facebook",
+   "handle": "mwilliams",
+   "name": "Micheal Williams",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 227,
+   "posts": [
+    {
+     "posted_at": "2026-10-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tammywilliams"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tammy_williams1992",
+   "site": "facebook",
+   "handle": "tammy_williams1992",
+   "name": "Tammy Williams",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 737,
+   "posts": [
+    {
+     "posted_at": "2026-03-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-31",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/williamse",
+   "site": "facebook",
+   "handle": "williamse",
+   "name": "Elizabeth Williams",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 875,
+   "posts": [
+    {
+     "posted_at": "2026-04-09",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2025-12-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-14",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tammywilliams"
+   ]
+  },
+  {
+   "url": "https://facebook.example/victorwilliams",
+   "site": "facebook",
+   "handle": "victorwilliams",
+   "name": "Victor Williams",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 53,
+   "posts": [
+    {
+     "posted_at": "2026-03-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tammywilliams"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@tammywilliams",
+   "site": "tiktok",
+   "handle": "tammywilliams",
+   "name": "Tammy Williams",
+   "bio": "San Diego | Lee LLC",
+   "location": "San Diego, CA",
+   "birthday": "August 24",
+   "private": false,
+   "followers": 559,
+   "posts": [
+    {
+     "posted_at": "2026-08-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-24",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-08-23",
+     "text": "Dinner with Micheal Williams"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-04-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-16",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-08-24",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-08-07",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mwilliams",
+    "https://facebook.example/williamse",
+    "https://facebook.example/victorwilliams"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@tammywilliams",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@tammywilliams"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/tammy_williams1992",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mwilliams",
+   "https://facebook.example/williamse",
+   "https://facebook.example/victorwilliams"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city"
+}

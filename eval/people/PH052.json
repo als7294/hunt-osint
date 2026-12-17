@@ -1,0 +1,74 @@
+{
+ "id": "PH052",
+ "name": "Sharon Stevenson",
+ "first": "Sharon",
+ "middle": "Mary",
+ "last": "Stevenson",
+ "maiden_name": "Chandler",
+ "aliases": [
+  "Sharon M Stevenson"
+ ],
+ "dob": "1984-06-20",
+ "age": 42,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "11112 Mark Brook Road",
+   "city": "Miami",
+   "state": "FL",
+   "from": "2009-10-10",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Travis Chandler",
+   "relation": "father",
+   "age": 21,
+   "city": "Minneapolis",
+   "state": "MN"
+  },
+  {
+   "name": "Alexis Stevenson",
+   "relation": "daughter",
+   "age": 23,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Tracy Chandler",
+   "relation": "aunt",
+   "age": 69,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Christopher Chandler",
+   "relation": "mother",
+   "age": 27,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Hubbard-Jones",
+   "title": "Cook",
+   "from": "2017-03-20",
+   "to": null
+  },
+  {
+   "name": "Zimmerman-Duarte Hotels Corp",
+   "title": "Bartender",
+   "from": "2002-12-27",
+   "to": "2017-03-20"
+  }
+ ],
+ "emails": [
+  "sstevensonxk9rz@mail.example"
+ ],
+ "phones": [
+  "+16029650895"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

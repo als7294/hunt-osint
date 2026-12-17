@@ -1,0 +1,75 @@
+{
+ "id": "P080",
+ "name": "Dakota Dixon",
+ "first": "Dakota",
+ "middle": "Riley",
+ "last": "Dixon",
+ "maiden_name": null,
+ "aliases": [
+  "Dakota R Dixon"
+ ],
+ "dob": "1999-11-05",
+ "age": 27,
+ "gender": "Non-Binary",
+ "addresses": [
+  {
+   "address": "59631 Clayton Spring Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2017-07-26",
+   "to": null
+  },
+  {
+   "address": "25181 Watson Branch",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-01-13",
+   "to": "2017-07-26"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Matthew Dixon",
+   "relation": "sister",
+   "age": 52,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Kristen Dixon",
+   "relation": "cousin",
+   "age": 26,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Richard Dixon",
+   "relation": "father",
+   "age": 32,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Michael Dixon",
+   "relation": "brother",
+   "age": 21,
+   "city": "Billings",
+   "state": "MT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Brock Inc",
+   "title": "Truck Driver",
+   "from": "2021-02-08",
+   "to": null
+  }
+ ],
+ "emails": [
+  "dakotadixonz45ti@mail.example"
+ ],
+ "phones": [
+  "+16198968116"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

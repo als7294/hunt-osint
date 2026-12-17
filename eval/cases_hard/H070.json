@@ -1,0 +1,157 @@
+{
+ "id": "H070",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH070",
+ "typed": {
+  "names": [
+   "Natalie Thompson"
+  ],
+  "dob": "2001-01-23",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "nataliethompsongkltv@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tommy.thompson44",
+   "site": "facebook",
+   "handle": "tommy.thompson44",
+   "name": "Tommy Thompson",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 617,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@nthompson15"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christina.thompson",
+   "site": "facebook",
+   "handle": "christina.thompson",
+   "name": "Christina Thompson",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 158,
+   "posts": [
+    {
+     "posted_at": "2026-06-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@nthompson15"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@nthompson15",
+   "site": "tiktok",
+   "handle": "nthompson15",
+   "name": "Natalie Thompson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "January 23",
+   "private": false,
+   "followers": 533,
+   "posts": [
+    {
+     "posted_at": "2026-11-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-22",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christina.thompson",
+    "https://facebook.example/tommy.thompson44",
+    "https://facebook.example/nthompsonsr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nthompsonsr",
+   "site": "facebook",
+   "handle": "nthompsonsr",
+   "name": "Natalie Thompson",
+   "bio": "Laredo, TX · proud parent & grandparent",
+   "location": "Laredo, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 626,
+   "posts": [
+    {
+     "posted_at": "2026-10-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@nthompson15"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@nthompson15",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@nthompson15"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/nthompsonsr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/christina.thompson",
+   "https://facebook.example/tommy.thompson44",
+   "https://facebook.example/nthompsonsr"
+  ]
+ },
+ "why": "Their mother has the same name, Natalie Thompson, lives in Laredo (the file says so; they never lived there) and is 50: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

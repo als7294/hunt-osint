@@ -1,0 +1,171 @@
+{
+ "id": "C222",
+ "kind": "note",
+ "person": "P222",
+ "typed": {
+  "names": [
+   "Emerson Anderson",
+   "Emerson Sasha Anderson"
+  ],
+  "dob": "1973-08-25",
+  "city": "Providence, RI",
+  "handles": [],
+  "emails": [
+   "eandersontw3jo@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/emersonanderson1960",
+   "site": "instagram",
+   "handle": "emersonanderson1960",
+   "name": "Emerson Anderson",
+   "bio": "Providence | Sexton Group Capital",
+   "location": "Providence, RI",
+   "birthday": "August 25",
+   "private": false,
+   "followers": 537,
+   "posts": [
+    {
+     "posted_at": "2026-11-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-25",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Dinner with Debra Anderson"
+    },
+    {
+     "posted_at": "2024-09-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/andersond2003",
+    "https://facebook.example/riley_anderson65",
+    "https://facebook.example/parkeranderson55"
+   ]
+  },
+  {
+   "url": "https://facebook.example/andersond2003",
+   "site": "facebook",
+   "handle": "andersond2003",
+   "name": "Debra Anderson",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 621,
+   "posts": [
+    {
+     "posted_at": "2026-03-09",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2025-02-28",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/emersonanderson1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/riley_anderson65",
+   "site": "facebook",
+   "handle": "riley_anderson65",
+   "name": "Riley Anderson",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 158,
+   "posts": [
+    {
+     "posted_at": "2025-10-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-10",
+     "text": "Sunday in Milwaukee"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/emersonanderson1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/parkeranderson55",
+   "site": "facebook",
+   "handle": "parkeranderson55",
+   "name": "Parker Anderson",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 73,
+   "posts": [
+    {
+     "posted_at": "2026-03-03",
+     "text": "New spot in Little Rock, would go again"
+    },
+    {
+     "posted_at": "2025-09-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-10",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/emersonanderson1960"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/emersonanderson1960"
+ ],
+ "target": "https://instagram.example/emersonanderson1960",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "P241",
+ "name": "Norman Skinner",
+ "first": "Norman",
+ "middle": "John",
+ "last": "Skinner",
+ "maiden_name": null,
+ "aliases": [
+  "Norman J Skinner"
+ ],
+ "dob": "1961-02-19",
+ "age": 65,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "601 Williams Lodge Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "from": "2011-02-08",
+   "to": null
+  },
+  {
+   "address": "97207 John Well Road",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2004-08-14",
+   "to": "2011-02-08"
+  },
+  {
+   "address": "766 Ruth Glen Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "1979-10-11",
+   "to": "2004-08-14"
+  },
+  {
+   "address": "6780 Mario Vista",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "1977-03-05",
+   "to": "1979-10-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Christine Skinner",
+   "relation": "sister",
+   "age": 56,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Stephanie Skinner",
+   "relation": "son",
+   "age": 18,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Jennifer Skinner",
+   "relation": "daughter",
+   "age": 69,
+   "city": "Billings",
+   "state": "MT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Martinez Hotels LLC",
+   "title": "Retail Sales Associate",
+   "from": "1981-07-14",
+   "to": "2014-09-01"
+  }
+ ],
+ "emails": [
+  "normanskinnert1bmb@mail.example"
+ ],
+ "phones": [
+  "+13465242509"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

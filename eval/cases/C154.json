@@ -1,0 +1,37 @@
+{
+ "id": "C154",
+ "kind": "abstain",
+ "person": "P154",
+ "typed": {
+  "names": [
+   "David Perez",
+   "David Jeffrey Perez"
+  ],
+  "dob": "1982-06-01",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "davidperezb5vqu@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/perezd61",
+   "site": "facebook",
+   "handle": "perezd61",
+   "name": "David Perez",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 17,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

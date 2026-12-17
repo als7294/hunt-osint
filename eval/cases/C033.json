@@ -1,0 +1,239 @@
+{
+ "id": "C033",
+ "kind": "match",
+ "person": "P033",
+ "typed": {
+  "names": [
+   "Debra Taylor",
+   "Debra Melissa Taylor",
+   "Debra Powers"
+  ],
+  "dob": "1979-09-08",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "debra.taylorzwdhh@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/autumn.taylor",
+   "site": "facebook",
+   "handle": "autumn.taylor",
+   "name": "Autumn Taylor",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 621,
+   "posts": [
+    {
+     "posted_at": "2026-06-27",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2026-02-15",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2024-12-20",
+     "text": "New spot in Boston, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/debrataylor1960"
+   ]
+  },
+  {
+   "url": "https://x.example/debrataylor41",
+   "site": "x",
+   "handle": "debrataylor41",
+   "name": "Debra Taylor",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 898,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2026-09-13",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2026-02-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/grace_powers72",
+   "site": "facebook",
+   "handle": "grace_powers72",
+   "name": "Grace Powers",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 60,
+   "posts": [
+    {
+     "posted_at": "2025-03-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-23",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/debrataylor1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/debrataylor1960",
+   "site": "facebook",
+   "handle": "debrataylor1960",
+   "name": "Debra Taylor",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": "September 8",
+   "private": false,
+   "followers": 629,
+   "posts": [
+    {
+     "posted_at": "2026-11-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-18",
+     "text": "Dinner with Grace Powers"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-10-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-08",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/grace_powers72",
+    "https://facebook.example/autumn.taylor",
+    "https://facebook.example/jtaylor1979"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jtaylor1979",
+   "site": "facebook",
+   "handle": "jtaylor1979",
+   "name": "Jesus Taylor",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 585,
+   "posts": [
+    {
+     "posted_at": "2026-11-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-07",
+     "text": "Sunday in El Paso"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/debrataylor1960"
+   ]
+  },
+  {
+   "url": "https://instagram.example/debrataylor1987",
+   "site": "instagram",
+   "handle": "debrataylor1987",
+   "name": "Debra Alice Taylor",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 204,
+   "posts": [
+    {
+     "posted_at": "2026-01-22",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2025-09-14",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2025-07-29",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/debrataylor1960",
+ "expect": {
+  "same": [
+   "https://facebook.example/debrataylor1960"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/debrataylor1987",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://x.example/debrataylor41"
+  ],
+  "relatives": [
+   "https://facebook.example/grace_powers72",
+   "https://facebook.example/autumn.taylor",
+   "https://facebook.example/jtaylor1979"
+  ]
+ },
+ "why": "one true facebook account; decoys: relative, middle_name"
+}

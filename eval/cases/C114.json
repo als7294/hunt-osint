@@ -1,0 +1,304 @@
+{
+ "id": "C114",
+ "kind": "match",
+ "person": "P114",
+ "typed": {
+  "names": [
+   "Julian Cortez",
+   "Julian Ronnie Cortez"
+  ],
+  "dob": "1993-01-31",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "jcortezih98f@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cortezj74",
+   "site": "facebook",
+   "handle": "cortezj74",
+   "name": "Julian Cortez",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": "February 28",
+   "private": false,
+   "followers": 311,
+   "posts": [
+    {
+     "posted_at": "2026-02-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-23",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-04-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-10-06",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2024-02-28",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@julian.cortez",
+   "site": "tiktok",
+   "handle": "julian.cortez",
+   "name": "Julian Cortez",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": "January 31",
+   "private": false,
+   "followers": 868,
+   "posts": [
+    {
+     "posted_at": "2026-07-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-26",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Dinner with Rita Cortez"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-01-31",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ritacortez1979",
+    "https://facebook.example/anthonycortez77",
+    "https://facebook.example/cortezc1998"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@juliancortez1966",
+   "site": "tiktok",
+   "handle": "juliancortez1966",
+   "name": "Julian Cortez",
+   "bio": "Cheyenne, WY",
+   "location": "Cheyenne, WY",
+   "birthday": null,
+   "private": false,
+   "followers": 112,
+   "posts": [
+    {
+     "posted_at": "2026-10-16",
+     "text": "New spot in Cheyenne, would go again"
+    },
+    {
+     "posted_at": "2026-06-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-13",
+     "text": "New spot in Cheyenne, would go again"
+    },
+    {
+     "posted_at": "2024-12-03",
+     "text": "Sunday in Cheyenne"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/cortezc1998",
+   "site": "facebook",
+   "handle": "cortezc1998",
+   "name": "Craig Cortez",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 731,
+   "posts": [
+    {
+     "posted_at": "2026-10-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@julian.cortez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/anthonycortez77",
+   "site": "facebook",
+   "handle": "anthonycortez77",
+   "name": "Anthony Cortez",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 268,
+   "posts": [
+    {
+     "posted_at": "2026-01-17",
+     "text": "New spot in San Francisco, would go again"
+    },
+    {
+     "posted_at": "2025-12-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-17",
+     "text": "Sunday in San Francisco"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@julian.cortez"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@julian_cortez65",
+   "site": "tiktok",
+   "handle": "julian_cortez65",
+   "name": "Julian Cortez",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 361,
+   "posts": [
+    {
+     "posted_at": "2026-02-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-03-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-13",
+     "text": "New spot in San Diego, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ritacortez1979",
+   "site": "facebook",
+   "handle": "ritacortez1979",
+   "name": "Rita Cortez",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 69,
+   "posts": [
+    {
+     "posted_at": "2025-09-26",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2024-07-28",
+     "text": "New spot in Chicago, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@julian.cortez"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@julian.cortez",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@julian.cortez"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/cortezj74",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://tiktok.example/@juliancortez1966",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@julian_cortez65"
+  ],
+  "relatives": [
+   "https://facebook.example/ritacortez1979",
+   "https://facebook.example/anthonycortez77",
+   "https://facebook.example/cortezc1998"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative, birthday, city"
+}

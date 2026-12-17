@@ -1,0 +1,181 @@
+{
+ "id": "H034",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH034",
+ "typed": {
+  "names": [
+   "Dorian Miller",
+   "Dorian Richard Miller"
+  ],
+  "dob": "2006-05-07",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "aaronmillermyn4o@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kristin_miller",
+   "site": "facebook",
+   "handle": "kristin_miller",
+   "name": "Kristin Miller",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 202,
+   "posts": [
+    {
+     "posted_at": "2026-04-16",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-10-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/amiller99"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@aaron_miller64",
+   "site": "tiktok",
+   "handle": "aaron_miller64",
+   "name": "Dorian Miller",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 214,
+   "posts": [
+    {
+     "posted_at": "2026-10-08",
+     "text": "Sunday in Columbus"
+    },
+    {
+     "posted_at": "2025-12-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/amiller99",
+   "site": "facebook",
+   "handle": "amiller99",
+   "name": "Dorian Miller",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": "May 7",
+   "private": false,
+   "followers": 131,
+   "posts": [
+    {
+     "posted_at": "2026-09-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-20",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kristin_miller",
+    "https://facebook.example/douglas.miller27",
+    "https://facebook.example/robert_miller"
+   ]
+  },
+  {
+   "url": "https://facebook.example/douglas.miller27",
+   "site": "facebook",
+   "handle": "douglas.miller27",
+   "name": "Douglas Miller",
+   "bio": "Omaha, NE",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 469,
+   "posts": [
+    {
+     "posted_at": "2026-07-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-20",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/amiller99"
+   ]
+  },
+  {
+   "url": "https://facebook.example/robert_miller",
+   "site": "facebook",
+   "handle": "robert_miller",
+   "name": "Robert Miller",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 764,
+   "posts": [
+    {
+     "posted_at": "2025-08-29",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-07-21",
+     "text": "Sunday in Las Vegas"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/amiller99"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/amiller99",
+ "expect": {
+  "same": [
+   "https://facebook.example/amiller99"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@aaron_miller64"
+  ],
+  "relatives": [
+   "https://facebook.example/kristin_miller",
+   "https://facebook.example/douglas.miller27",
+   "https://facebook.example/robert_miller"
+  ]
+ },
+ "why": "The true account's bio still says Anchorage, where they lived until 2018-11-24: a city from their history, with relatives among its friends: same. 'Dorian Miller' in Columbus (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

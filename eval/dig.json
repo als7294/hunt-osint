@@ -1,0 +1,525 @@
+{
+ "about": "Dig scenarios for scripts/eval_detective.py dig: one confirmed account, a scripted web (what each search, employer search or page read returns), and which accounts are the person's. before = rank's follow alone (the handles and emails the account names, and its own handle); after = the follow, then detective.dig. All people and pages fictional.",
+ "cases": [
+  {
+   "id": "D1",
+   "what": "Employer, personal link and a mention, two rounds deep",
+   "seeds": [
+    [
+     "name",
+     "Dorian Quill"
+    ],
+    [
+     "location",
+     "Ocala, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "Instagram",
+    "url": "https://www.instagram.com/dq_boats/",
+    "attrs": {
+     "fullname": "Dorian Quill",
+     "location": "Ocala, FL",
+     "bio": "Captain at Reel Quill Charters. tiktok @reelquill",
+     "externalUrl": "https://dquill.example/links"
+    }
+   },
+   "web": {
+    "search": {
+     "reelquill": [
+      {
+       "site": "TikTok",
+       "url": "https://www.tiktok.com/@reelquill",
+       "attrs": {
+        "fullname": "Dorian Quill",
+        "bio": "Ocala charters. ig @dq_boats"
+       }
+      }
+     ],
+     "dq_boats": [],
+     "dquill_tube": [
+      {
+       "site": "YouTube",
+       "url": "https://www.youtube.com/@dquill_tube",
+       "attrs": {
+        "fullname": "Dorian Quill",
+        "bio": "Fishing trips out of Ocala. Insta @dq_boats. Crew: @quill_family_fishing",
+        "location": "Ocala, FL"
+       }
+      }
+     ],
+     "quill_family_fishing": [
+      {
+       "site": "Facebook",
+       "url": "https://www.facebook.com/quill_family_fishing",
+       "attrs": {
+        "fullname": "Dorian Quill",
+        "bio": "Ocala FL. youtube @dquill_tube",
+        "location": "Ocala, FL"
+       }
+      }
+     ]
+    },
+    "employer": {
+     "Reel Quill Charters": [
+      {
+       "site": "LinkedIn",
+       "url": "https://www.linkedin.com/in/dorian-quill-reel",
+       "attrs": {
+        "fullname": "Dorian Quill",
+        "headline": "Captain, Reel Quill Charters",
+        "location": "Ocala, Florida",
+        "clues": [
+         {
+          "type": "web",
+          "weight": 1.5,
+          "url": "https://www.linkedin.com/in/dorian-quill-reel",
+          "quote": "Dorian Quill - Captain - Reel Quill Charters"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "read": {
+     "https://dquill.example/links": [
+      {
+       "kind": "handle",
+       "value": "dquill_tube",
+       "quote": "YouTube: dquill_tube"
+      }
+     ]
+    }
+   },
+   "true": [
+    "https://www.tiktok.com/@reelquill",
+    "https://www.youtube.com/@dquill_tube",
+    "https://www.linkedin.com/in/dorian-quill-reel",
+    "https://www.facebook.com/quill_family_fishing"
+   ],
+   "decoys": []
+  },
+  {
+   "id": "D2",
+   "what": "Nothing new on the account: the dig must stop at once",
+   "seeds": [
+    [
+     "name",
+     "Mara Fenwick"
+    ],
+    [
+     "location",
+     "Tampa, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "Instagram",
+    "url": "https://www.instagram.com/mara.fen/",
+    "attrs": {
+     "fullname": "Mara Fenwick",
+     "location": "Tampa, FL",
+     "bio": "Tampa"
+    }
+   },
+   "web": {
+    "search": {
+     "mara.fen": []
+    },
+    "employer": {},
+    "read": {}
+   },
+   "true": [],
+   "decoys": []
+  },
+  {
+   "id": "D3",
+   "what": "A tagged partner is not the subject; the employer finds the subject's X",
+   "seeds": [
+    [
+     "name",
+     "Theo Brandvik"
+    ],
+    [
+     "location",
+     "Gainesville, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "Instagram",
+    "url": "https://www.instagram.com/theo_brandvik/",
+    "attrs": {
+     "fullname": "Theo Brandvik",
+     "location": "Gainesville, FL",
+     "bio": "Firefighter at Alachua County Fire Rescue. Married to @lena.brandvik"
+    }
+   },
+   "web": {
+    "search": {
+     "lena.brandvik": [
+      {
+       "site": "Instagram",
+       "url": "https://www.instagram.com/lena.brandvik",
+       "attrs": {
+        "fullname": "Lena Brandvik",
+        "bio": "Gainesville. Mom of two. @theo_brandvik"
+       }
+      }
+     ],
+     "theo_brandvik": []
+    },
+    "employer": {
+     "Alachua County Fire Rescue": [
+      {
+       "site": "X",
+       "url": "https://x.com/tbrandvik_acfr",
+       "attrs": {
+        "fullname": "Theo Brandvik",
+        "bio": "Alachua County Fire Rescue. Gainesville FL",
+        "location": "Gainesville, FL",
+        "clues": [
+         {
+          "type": "web",
+          "weight": 1.5,
+          "url": "https://x.com/tbrandvik_acfr",
+          "quote": "Theo Brandvik (@tbrandvik_acfr) Alachua County Fire Rescue"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "read": {}
+   },
+   "true": [
+    "https://x.com/tbrandvik_acfr"
+   ],
+   "decoys": [
+    "https://www.instagram.com/lena.brandvik"
+   ]
+  },
+  {
+   "id": "D4",
+   "what": "An email the follow already searches: the dig adds nothing twice",
+   "seeds": [
+    [
+     "name",
+     "Ines Calloway"
+    ],
+    [
+     "location",
+     "Orlando, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "TikTok",
+    "url": "https://www.tiktok.com/@inescalloway",
+    "attrs": {
+     "fullname": "Ines Calloway",
+     "bio": "bookings: ines.calloway.art@mail.example"
+    }
+   },
+   "web": {
+    "search": {
+     "ines.calloway.art@mail.example": [
+      {
+       "site": "Instagram",
+       "url": "https://www.instagram.com/ines.paints",
+       "attrs": {
+        "fullname": "Ines Calloway",
+        "bio": "art. ines.calloway.art@mail.example",
+        "clues": [
+         {
+          "type": "identifier",
+          "weight": 3,
+          "url": "https://www.instagram.com/ines.paints",
+          "quote": "ines.calloway.art@mail.example"
+         }
+        ]
+       }
+      }
+     ],
+     "inescalloway": []
+    },
+    "employer": {},
+    "read": {}
+   },
+   "true": [
+    "https://www.instagram.com/ines.paints"
+   ],
+   "decoys": []
+  },
+  {
+   "id": "D5",
+   "what": "Nothing on the confirmed account to dig: a name form as a username finds the TikTok, whose bio leads on",
+   "seeds": [
+    [
+     "name",
+     "Rowan Ashby"
+    ],
+    [
+     "location",
+     "Sarasota, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "Instagram",
+    "url": "https://www.instagram.com/rowan.ashby.fl/",
+    "attrs": {
+     "fullname": "Rowan Ashby",
+     "location": "Sarasota, FL",
+     "bio": "Sarasota"
+    }
+   },
+   "web": {
+    "search": {
+     "rowan.ashby.fl": [],
+     "rowanashby_tt": [
+      {
+       "site": "YouTube",
+       "url": "https://www.youtube.com/@rowanashby_tt",
+       "attrs": {
+        "fullname": "Rowan Ashby",
+        "bio": "tiktok @rowan_ashby. Sarasota"
+       }
+      }
+     ]
+    },
+    "employer": {},
+    "read": {},
+    "strategy": {
+     "variants": [
+      {
+       "site": "TikTok",
+       "url": "https://www.tiktok.com/@rowan_ashby",
+       "attrs": {
+        "fullname": "Rowan Ashby",
+        "bio": "ig @rowan.ashby.fl | yt @rowanashby_tt",
+        "location": "Sarasota, FL"
+       }
+      }
+     ]
+    }
+   },
+   "true": [
+    "https://www.tiktok.com/@rowan_ashby",
+    "https://www.youtube.com/@rowanashby_tt"
+   ],
+   "decoys": []
+  },
+  {
+   "id": "D6",
+   "what": "No relatives known: family found among the people who comment on and tag their posts",
+   "seeds": [
+    [
+     "name",
+     "Calla Pellam"
+    ],
+    [
+     "location",
+     "Orlando, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "Instagram",
+    "url": "https://www.instagram.com/calla.pellam/",
+    "attrs": {
+     "fullname": "Calla Pellam",
+     "location": "Orlando, FL",
+     "bio": "Orlando"
+    }
+   },
+   "web": {
+    "search": {
+     "calla.pellam": [],
+     "jo.pellam": [
+      {
+       "site": "Instagram",
+       "url": "https://www.instagram.com/jo.pellam",
+       "attrs": {
+        "fullname": "Jo Pellam",
+        "bio": "Proud mom of @calla.pellam"
+       }
+      }
+     ],
+     "wren_m": [
+      {
+       "site": "Instagram",
+       "url": "https://www.instagram.com/wren_m",
+       "attrs": {
+        "fullname": "Wren Marlow",
+        "bio": "bestie @calla.pellam"
+       }
+      }
+     ],
+     "fan_page_99": []
+    },
+    "employer": {},
+    "read": {},
+    "strategy": {},
+    "people_seen": [
+     {
+      "handle": "jo.pellam",
+      "name": "Jo Pellam",
+      "platform": "instagram",
+      "comments": 5,
+      "tagged": 1,
+      "mentions": 0,
+      "tagged_them": 2,
+      "posts": 6
+     },
+     {
+      "handle": "wren_m",
+      "name": "Wren Marlow",
+      "platform": "instagram",
+      "comments": 4,
+      "tagged": 1,
+      "mentions": 0,
+      "tagged_them": 1,
+      "posts": 4
+     },
+     {
+      "handle": "fan_page_99",
+      "name": "Fan",
+      "platform": "instagram",
+      "comments": 1,
+      "tagged": 0,
+      "mentions": 0,
+      "tagged_them": 0,
+      "posts": 1
+     }
+    ]
+   },
+   "true": [],
+   "decoys": [
+    "https://www.instagram.com/jo.pellam",
+    "https://www.instagram.com/wren_m"
+   ],
+   "family": [
+    "https://www.instagram.com/jo.pellam"
+   ]
+  },
+  {
+   "id": "D7",
+   "what": "A creator (300k TikTok): fans comment 'love you bro'; family only in what he says in a video",
+   "seeds": [
+    [
+     "name",
+     "Ansel Vorhees"
+    ],
+    [
+     "location",
+     "Orlando, FL"
+    ]
+   ],
+   "confirmed": {
+    "site": "TikTok",
+    "url": "https://www.tiktok.com/@anselv",
+    "attrs": {
+     "fullname": "Ansel Vorhees",
+     "bio": "comedy | Orlando",
+     "followers": 300000
+    }
+   },
+   "posts": [
+    {
+     "date": "2026-02-01",
+     "text": "love you guys",
+     "transcript": "so me and my mom Teresa went to the lake this weekend"
+    },
+    {
+     "date": "2026-03-10",
+     "text": "day in the life",
+     "transcript": "back at work at Lakeside Auto Glass, my boss is wild"
+    },
+    {
+     "date": "2026-04-02",
+     "text": "Q&A"
+    }
+   ],
+   "web": {
+    "search": {
+     "anselv": [],
+     "Teresa Vorhees Orlando": [
+      {
+       "site": "Facebook",
+       "url": "https://www.facebook.com/teresa.vorhees.5",
+       "attrs": {
+        "fullname": "Teresa Vorhees",
+        "bio": "Proud mom of Ansel",
+        "location": "Orlando, FL"
+       }
+      }
+     ],
+     "bigfan_22": [
+      {
+       "site": "TikTok",
+       "url": "https://www.tiktok.com/@bigfan_22",
+       "attrs": {
+        "fullname": "Big Fan",
+        "bio": "@anselv is the goat"
+       }
+      }
+     ]
+    },
+    "employer": {
+     "Lakeside Auto Glass": [
+      {
+       "site": "LinkedIn",
+       "url": "https://www.linkedin.com/in/ansel-vorhees",
+       "attrs": {
+        "fullname": "Ansel Vorhees",
+        "headline": "Technician, Lakeside Auto Glass",
+        "location": "Orlando, Florida",
+        "clues": [
+         {
+          "type": "web",
+          "weight": 1.5,
+          "url": "https://www.linkedin.com/in/ansel-vorhees",
+          "quote": "Ansel Vorhees - Technician - Lakeside Auto Glass"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "read": {},
+    "strategy": {},
+    "people_seen": [
+     {
+      "handle": "bigfan_22",
+      "name": "Big Fan",
+      "platform": "tiktok",
+      "comments": 40,
+      "tagged": 0,
+      "mentions": 0,
+      "tagged_them": 0,
+      "posts": 30
+     },
+     {
+      "handle": "vorhees_fan",
+      "name": "Jay Vorhees Fan",
+      "platform": "tiktok",
+      "comments": 25,
+      "tagged": 0,
+      "mentions": 0,
+      "tagged_them": 0,
+      "posts": 20
+     }
+    ]
+   },
+   "true": [
+    "https://www.linkedin.com/in/ansel-vorhees"
+   ],
+   "decoys": [
+    "https://www.tiktok.com/@bigfan_22"
+   ],
+   "family": [
+    "https://www.facebook.com/teresa.vorhees.5"
+   ],
+   "never_searched": [
+    "bigfan_22",
+    "vorhees_fan"
+   ]
+  }
+ ]
+}

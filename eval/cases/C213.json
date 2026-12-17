@@ -1,0 +1,31 @@
+{
+ "id": "C213",
+ "kind": "next",
+ "person": "P213",
+ "typed": {
+  "names": [
+   "Kathryn Oconnor",
+   "Kathryn Heather Oconnor"
+  ],
+  "dob": "2000-04-23",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "mail@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Kathryn Oconnor Los Angeles",
+  "mail@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "William Oconnor Minneapolis",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

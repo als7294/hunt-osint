@@ -1,0 +1,100 @@
+{
+ "id": "P084",
+ "name": "Emily Flowers",
+ "first": "Emily",
+ "middle": "Katherine",
+ "last": "Flowers",
+ "maiden_name": null,
+ "aliases": [
+  "Emily K Flowers"
+ ],
+ "dob": "1994-01-08",
+ "age": 32,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "1207 Carol Shore Road",
+   "city": "Las Vegas",
+   "state": "NV",
+   "from": "2014-12-28",
+   "to": null
+  },
+  {
+   "address": "449 Steven Place",
+   "city": "Columbus",
+   "state": "OH",
+   "from": "2010-05-24",
+   "to": "2014-12-28"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Alex Flowers",
+   "relation": "daughter",
+   "age": 66,
+   "city": "Memphis",
+   "state": "TN"
+  },
+  {
+   "name": "Mary Flowers",
+   "relation": "sister",
+   "age": 36,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Jessica Flowers",
+   "relation": "mother",
+   "age": 41,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Stephen Flowers",
+   "relation": "brother",
+   "age": 69,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Cody Flowers",
+   "relation": "spouse",
+   "age": 33,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Garcia, Hernandez and Peterson Corp",
+   "title": "Warehouse Worker",
+   "from": "2016-11-02",
+   "to": null
+  },
+  {
+   "name": "Wells, Smith and Ward Transport",
+   "title": "Delivery Driver",
+   "from": "2012-02-06",
+   "to": "2013-05-16"
+  },
+  {
+   "name": "Knight Retail LLC",
+   "title": "Delivery Driver",
+   "from": "2013-05-16",
+   "to": "2014-06-23"
+  },
+  {
+   "name": "Randall, Wiley and Romero Manufacturing Inc",
+   "title": "Warehouse Worker",
+   "from": "2014-06-23",
+   "to": "2016-11-02"
+  }
+ ],
+ "emails": [
+  "eflowersnziku@mail.example"
+ ],
+ "phones": [
+  "+18563787226"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

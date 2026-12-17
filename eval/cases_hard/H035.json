@@ -1,0 +1,181 @@
+{
+ "id": "H035",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH035",
+ "typed": {
+  "names": [
+   "Jeremy Meyer",
+   "Jeremy Michael Meyer"
+  ],
+  "dob": "1957-02-10",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "jmeyerhqktu@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/william_meyer16",
+   "site": "facebook",
+   "handle": "william_meyer16",
+   "name": "William Meyer",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 376,
+   "posts": [
+    {
+     "posted_at": "2026-04-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-22",
+     "text": "Sunday in Minneapolis"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Sunday in Minneapolis"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeremy.meyer"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jeremy_meyer94",
+   "site": "tiktok",
+   "handle": "jeremy_meyer94",
+   "name": "Jeremy Meyer",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 897,
+   "posts": [
+    {
+     "posted_at": "2026-07-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-01",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/smeyer94",
+   "site": "facebook",
+   "handle": "smeyer94",
+   "name": "Sierra Meyer",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 298,
+   "posts": [
+    {
+     "posted_at": "2026-06-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-29",
+     "text": "Sunday in Columbus"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeremy.meyer"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jeremy.meyer",
+   "site": "tiktok",
+   "handle": "jeremy.meyer",
+   "name": "Jeremy Meyer",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "February 10",
+   "private": false,
+   "followers": 310,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-20",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/william_meyer16",
+    "https://facebook.example/smeyer94",
+    "https://facebook.example/kelly_meyer"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kelly_meyer",
+   "site": "facebook",
+   "handle": "kelly_meyer",
+   "name": "Kelly Meyer",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 301,
+   "posts": [
+    {
+     "posted_at": "2026-06-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-06",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeremy.meyer"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@jeremy.meyer",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jeremy.meyer"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@jeremy_meyer94"
+  ],
+  "relatives": [
+   "https://facebook.example/william_meyer16",
+   "https://facebook.example/smeyer94",
+   "https://facebook.example/kelly_meyer"
+  ]
+ },
+ "why": "The true account's bio still says Houston, where they lived until 2022-03-28: a city from their history, with relatives among its friends: same. 'Jeremy Meyer' in Portland (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

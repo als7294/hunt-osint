@@ -1,0 +1,185 @@
+{
+ "id": "H058",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH058",
+ "typed": {
+  "names": [
+   "Mark Smith",
+   "Mark Christopher Smith"
+  ],
+  "dob": "1972-10-10",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "marksmitheqipq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sarasmith70",
+   "site": "facebook",
+   "handle": "sarasmith70",
+   "name": "Sara Smith",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 193,
+   "posts": [
+    {
+     "posted_at": "2026-05-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@marksmith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mark.smith",
+   "site": "facebook",
+   "handle": "mark.smith",
+   "name": "Mark Smith",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 533,
+   "posts": [
+    {
+     "posted_at": "2025-11-10",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-10-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-28",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/veronica.smith",
+   "site": "facebook",
+   "handle": "veronica.smith",
+   "name": "Veronica Smith",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 416,
+   "posts": [
+    {
+     "posted_at": "2026-10-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-14",
+     "text": "Sunday in Minneapolis"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@marksmith"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@marksmith",
+   "site": "tiktok",
+   "handle": "marksmith",
+   "name": "Mark Smith",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 634,
+   "posts": [
+    {
+     "posted_at": "2026-09-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-10-11",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sarasmith70",
+    "https://facebook.example/veronica.smith",
+    "https://facebook.example/justin_smith59"
+   ]
+  },
+  {
+   "url": "https://facebook.example/justin_smith59",
+   "site": "facebook",
+   "handle": "justin_smith59",
+   "name": "Justin Smith",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 167,
+   "posts": [
+    {
+     "posted_at": "2026-04-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-18",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@marksmith"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@marksmith",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@marksmith"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/mark.smith"
+  ],
+  "relatives": [
+   "https://facebook.example/sarasmith70",
+   "https://facebook.example/veronica.smith",
+   "https://facebook.example/justin_smith59"
+  ]
+ },
+ "why": "Birthday posts the day after October 10 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

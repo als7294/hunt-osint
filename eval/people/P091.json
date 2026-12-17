@@ -1,0 +1,89 @@
+{
+ "id": "P091",
+ "name": "Mackenzie Jones",
+ "first": "Mackenzie",
+ "middle": "Maria",
+ "last": "Jones",
+ "maiden_name": null,
+ "aliases": [
+  "Mackenzie M Jones"
+ ],
+ "dob": "1947-01-06",
+ "age": 79,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "17947 Lambert Court",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2019-06-26",
+   "to": null
+  },
+  {
+   "address": "14213 Pugh Road",
+   "city": "Albuquerque",
+   "state": "NM",
+   "from": "1994-08-11",
+   "to": "2019-06-26"
+  },
+  {
+   "address": "701 Graves Pike",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "1977-10-14",
+   "to": "1994-08-11"
+  },
+  {
+   "address": "71721 Susan Street",
+   "city": "Washington",
+   "state": "DC",
+   "from": "1966-12-19",
+   "to": "1977-10-14"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jordan Jones",
+   "relation": "father",
+   "age": 75,
+   "city": "Portland",
+   "state": "ME"
+  },
+  {
+   "name": "Todd Jones",
+   "relation": "sister",
+   "age": 68,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Alicia Jones",
+   "relation": "aunt",
+   "age": 36,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Ruben Jones",
+   "relation": "cousin",
+   "age": 57,
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Torres",
+   "title": "Truck Driver",
+   "from": "2025-01-13",
+   "to": null
+  }
+ ],
+ "emails": [
+  "mackenziejonesuhneg@mail.example"
+ ],
+ "phones": [
+  "+16196014623"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "P142",
+ "name": "Adam Ford",
+ "first": "Adam",
+ "middle": "Brandon",
+ "last": "Ford",
+ "maiden_name": null,
+ "aliases": [
+  "Adam B Ford"
+ ],
+ "dob": "1977-02-02",
+ "age": 49,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "959 Clarence Mill Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2015-01-18",
+   "to": null
+  },
+  {
+   "address": "949 Chris Square",
+   "city": "New York",
+   "state": "NY",
+   "from": "2010-12-27",
+   "to": "2015-01-18"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Dorian Ford",
+   "relation": "sister",
+   "age": 40,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Douglas Ford",
+   "relation": "father",
+   "age": 27,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "David Ford",
+   "relation": "son",
+   "age": 56,
+   "city": "Chicago",
+   "state": "IL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Dixon, Ritter and Watson Corp",
+   "title": "Physicist",
+   "from": "2019-06-05",
+   "to": null
+  },
+  {
+   "name": "Medina-Townsend Advisory Corp",
+   "title": "Systems Administrator",
+   "from": "2004-11-25",
+   "to": "2019-06-05"
+  }
+ ],
+ "emails": [
+  "adam.fordijsht@mail.example"
+ ],
+ "phones": [
+  "+18594153949"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

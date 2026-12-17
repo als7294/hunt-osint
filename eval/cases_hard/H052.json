@@ -1,0 +1,186 @@
+{
+ "id": "H052",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH052",
+ "typed": {
+  "names": [
+   "Sharon Stevenson",
+   "Sharon Mary Stevenson",
+   "Sharon Chandler"
+  ],
+  "dob": "1984-06-20",
+  "city": "Miami, FL",
+  "handles": [],
+  "emails": [
+   "sstevensonxk9rz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tracy_chandler",
+   "site": "facebook",
+   "handle": "tracy_chandler",
+   "name": "Tracy Chandler",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 874,
+   "posts": [
+    {
+     "posted_at": "2026-06-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-05-17",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@sharon.stevenson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alexisstevenson",
+   "site": "facebook",
+   "handle": "alexisstevenson",
+   "name": "Alexis Stevenson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 373,
+   "posts": [
+    {
+     "posted_at": "2026-10-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-09-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@sharon.stevenson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tchandler98",
+   "site": "facebook",
+   "handle": "tchandler98",
+   "name": "Travis Chandler",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 628,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@sharon.stevenson"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@sharon.stevenson",
+   "site": "tiktok",
+   "handle": "sharon.stevenson",
+   "name": "Sharon Stevenson",
+   "bio": "Miami, FL",
+   "location": "Miami, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 849,
+   "posts": [
+    {
+     "posted_at": "2026-04-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-06-21",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tchandler98",
+    "https://facebook.example/alexisstevenson",
+    "https://facebook.example/tracy_chandler"
+   ]
+  },
+  {
+   "url": "https://x.example/sharonstevenson",
+   "site": "x",
+   "handle": "sharonstevenson",
+   "name": "Sharon Stevenson",
+   "bio": "Miami, FL",
+   "location": "Miami, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 473,
+   "posts": [
+    {
+     "posted_at": "2026-09-13",
+     "text": "Sunday in Miami"
+    },
+    {
+     "posted_at": "2025-07-20",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@sharon.stevenson",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@sharon.stevenson"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/sharonstevenson"
+  ],
+  "relatives": [
+   "https://facebook.example/tchandler98",
+   "https://facebook.example/alexisstevenson",
+   "https://facebook.example/tracy_chandler"
+  ]
+ },
+ "why": "Birthday posts the day after June 20 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

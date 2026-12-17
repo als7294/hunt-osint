@@ -1,0 +1,61 @@
+{
+ "id": "P173",
+ "name": "Lisa Benson",
+ "first": "Lisa",
+ "middle": "Lynn",
+ "last": "Benson",
+ "maiden_name": null,
+ "aliases": [
+  "Lisa L Benson"
+ ],
+ "dob": "1965-05-15",
+ "age": 61,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "727 Estrada Garden",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2013-03-06",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Bryan Benson",
+   "relation": "father",
+   "age": 64,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "Sarah Benson",
+   "relation": "mother",
+   "age": 48,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "David Benson",
+   "relation": "cousin",
+   "age": 56,
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lowe-Griffith Inc",
+   "title": "Cook",
+   "from": "2022-10-24",
+   "to": null
+  }
+ ],
+ "emails": [
+  "lisabensonaa4th@mail.example"
+ ],
+ "phones": [
+  "+17723222448"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

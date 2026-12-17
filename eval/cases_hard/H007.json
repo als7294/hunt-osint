@@ -1,0 +1,184 @@
+{
+ "id": "H007",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH007",
+ "typed": {
+  "names": [
+   "Michael Sanders",
+   "Michael Carlos Sanders"
+  ],
+  "dob": "1970-11-12",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "michael.sandersw6mzs@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/msanders15",
+   "site": "x",
+   "handle": "msanders15",
+   "name": "Michael Sanders",
+   "bio": "Salem, OR",
+   "location": "Salem, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 812,
+   "posts": [
+    {
+     "posted_at": "2026-10-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "Sunday in Salem"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/stevensanders94",
+   "site": "facebook",
+   "handle": "stevensanders94",
+   "name": "Steven Sanders",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 236,
+   "posts": [
+    {
+     "posted_at": "2026-09-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michaelsanders43"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michaelsanders43",
+   "site": "facebook",
+   "handle": "michaelsanders43",
+   "name": "Mike Sanders",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "November 12",
+   "private": false,
+   "followers": 496,
+   "posts": [
+    {
+     "posted_at": "2026-10-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-05",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ssanders",
+    "https://facebook.example/alison_sanders73",
+    "https://facebook.example/stevensanders94"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alison_sanders73",
+   "site": "facebook",
+   "handle": "alison_sanders73",
+   "name": "Alison Sanders",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 800,
+   "posts": [
+    {
+     "posted_at": "2026-02-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michaelsanders43"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ssanders",
+   "site": "facebook",
+   "handle": "ssanders",
+   "name": "Shannon Sanders",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 100,
+   "posts": [
+    {
+     "posted_at": "2026-07-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michaelsanders43"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/michaelsanders43",
+ "expect": {
+  "same": [
+   "https://facebook.example/michaelsanders43"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/msanders15",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/ssanders",
+   "https://facebook.example/alison_sanders73",
+   "https://facebook.example/stevensanders94"
+  ]
+ },
+ "why": "'Mike Sanders' is Michael by a common nickname, with their birthday and relatives among its friends: same. The 'Michael Sanders' in Salem, a city they never lived in: not same (city)."
+}

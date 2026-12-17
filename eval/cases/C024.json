@@ -1,0 +1,205 @@
+{
+ "id": "C024",
+ "kind": "match",
+ "person": "P024",
+ "typed": {
+  "names": [
+   "Sydney Johnston"
+  ],
+  "dob": "1995-10-26",
+  "city": "Nashville, TN",
+  "handles": [],
+  "emails": [
+   "sydneyjohnstonyz2ap@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rebeccajohnston97",
+   "site": "facebook",
+   "handle": "rebeccajohnston97",
+   "name": "Rebecca Johnston",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 468,
+   "posts": [
+    {
+     "posted_at": "2025-08-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-08",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sydneyjohnston2004"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sydneyjohnston2004",
+   "site": "facebook",
+   "handle": "sydneyjohnston2004",
+   "name": "Sydney Johnston",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": "October 26",
+   "private": false,
+   "followers": 380,
+   "posts": [
+    {
+     "posted_at": "2026-03-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-17",
+     "text": "Dinner with Brandi Johnston"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-09-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-26",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2024-12-15",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2024-11-07",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bjohnston",
+    "https://facebook.example/juliajohnston2001",
+    "https://facebook.example/rebeccajohnston97"
+   ]
+  },
+  {
+   "url": "https://instagram.example/sydney_johnston",
+   "site": "instagram",
+   "handle": "sydney_johnston",
+   "name": "Sydney Johnston",
+   "bio": "16 y/o · Nashville",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 366,
+   "posts": [
+    {
+     "posted_at": "2025-03-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-30",
+     "text": "Sunday in Nashville"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/juliajohnston2001",
+   "site": "facebook",
+   "handle": "juliajohnston2001",
+   "name": "Julia Johnston",
+   "bio": "Cheyenne, WY",
+   "location": "Cheyenne, WY",
+   "birthday": null,
+   "private": false,
+   "followers": 842,
+   "posts": [
+    {
+     "posted_at": "2026-09-05",
+     "text": "New spot in Cheyenne, would go again"
+    },
+    {
+     "posted_at": "2026-06-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-20",
+     "text": "Sunday in Cheyenne"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sydneyjohnston2004"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bjohnston",
+   "site": "facebook",
+   "handle": "bjohnston",
+   "name": "Brandi Johnston",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 263,
+   "posts": [
+    {
+     "posted_at": "2026-09-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-29",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-02-01",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sydneyjohnston2004"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/sydneyjohnston2004",
+ "expect": {
+  "same": [
+   "https://facebook.example/sydneyjohnston2004"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/sydney_johnston",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/bjohnston",
+   "https://facebook.example/juliajohnston2001",
+   "https://facebook.example/rebeccajohnston97"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

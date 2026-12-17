@@ -1,0 +1,78 @@
+{
+ "id": "C141",
+ "kind": "abstain",
+ "person": "P141",
+ "typed": {
+  "names": [
+   "Dorian Mercer",
+   "Dorian Charles Mercer"
+  ],
+  "dob": "1947-12-09",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "aaronmercerlc7sq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@amercer1970",
+   "site": "tiktok",
+   "handle": "amercer1970",
+   "name": "Dorian Mercer",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 32,
+   "posts": [
+    {
+     "posted_at": "2026-04-25",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/mercera41",
+   "site": "x",
+   "handle": "mercera41",
+   "name": "Dorian Mercer",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 32,
+   "posts": [
+    {
+     "posted_at": "2024-08-09",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/mercera",
+   "site": "instagram",
+   "handle": "mercera",
+   "name": "Dorian Mercer",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 44,
+   "posts": [
+    {
+     "posted_at": "2026-03-10",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

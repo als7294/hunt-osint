@@ -1,0 +1,203 @@
+{
+ "id": "C115",
+ "kind": "match",
+ "person": "P115",
+ "typed": {
+  "names": [
+   "Teresa Elliott",
+   "Teresa Rhonda Elliott",
+   "Teresa Davis"
+  ],
+  "dob": "1953-02-26",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "teresa.elliottfotwi@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@telliott1960",
+   "site": "tiktok",
+   "handle": "telliott1960",
+   "name": "Teresa Alan Elliott",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 108,
+   "posts": [
+    {
+     "posted_at": "2026-10-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-01-02",
+     "text": "New spot in Phoenix, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/elliottp2002",
+   "site": "facebook",
+   "handle": "elliottp2002",
+   "name": "Patrick Elliott",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 169,
+   "posts": [
+    {
+     "posted_at": "2026-06-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-16",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elliottt"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@elliottt",
+   "site": "tiktok",
+   "handle": "elliottt",
+   "name": "Teresa R. Elliott",
+   "bio": "Family first · Phoenix",
+   "location": "Phoenix, AZ",
+   "birthday": "February 26",
+   "private": false,
+   "followers": 197,
+   "posts": [
+    {
+     "posted_at": "2026-09-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-22",
+     "text": "Dinner with Steve Davis"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-12-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-02-26",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/stevedavis",
+    "https://facebook.example/gabrielleelliott1982",
+    "https://facebook.example/elliottp2002"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gabrielleelliott1982",
+   "site": "facebook",
+   "handle": "gabrielleelliott1982",
+   "name": "Gabrielle Elliott",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 780,
+   "posts": [
+    {
+     "posted_at": "2025-11-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elliottt"
+   ]
+  },
+  {
+   "url": "https://facebook.example/stevedavis",
+   "site": "facebook",
+   "handle": "stevedavis",
+   "name": "Steve Davis",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 117,
+   "posts": [
+    {
+     "posted_at": "2026-08-30",
+     "text": "New spot in Wilmington, would go again"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-03",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elliottt"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@elliottt",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@elliottt"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@telliott1960",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/stevedavis",
+   "https://facebook.example/gabrielleelliott1982",
+   "https://facebook.example/elliottp2002"
+  ]
+ },
+ "why": "one true tiktok account; decoys: middle_name"
+}

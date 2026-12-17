@@ -1,0 +1,98 @@
+{
+ "subject": {
+  "names": [
+   "Dorian Vell"
+  ],
+  "handles": [
+   "dorian.lifts"
+  ]
+ },
+ "threads": [
+  {
+   "post": {
+    "url": "https://www.instagram.com/p/DEV1/",
+    "posted_at": "2026-05-14T09:00:00",
+    "text": "38 trips around the sun"
+   },
+   "thread": [
+    {
+     "author": "Roland Vell",
+     "handle": "roland.vell",
+     "text": "Happy birthday son! Proud of you",
+     "posted_at": "2026-05-14T10:02:00"
+    },
+    {
+     "author": "Marisol Vell",
+     "handle": "mari.vell",
+     "text": "Happy 38th birthday to the best husband ❤️",
+     "posted_at": "2026-05-14T11:15:00"
+    },
+    {
+     "author": "Keegan Strout",
+     "handle": "kstrout",
+     "text": "hbd bro!! drinks in Broken Arrow, OK this weekend",
+     "posted_at": "2026-05-14T13:40:00"
+    },
+    {
+     "author": "Dorian Vell",
+     "handle": "dorian.lifts",
+     "text": "thanks dad",
+     "reply_to": "roland.vell",
+     "posted_at": "2026-05-14T14:00:00"
+    },
+    {
+     "author": "Bettina Okafor-Vell",
+     "handle": "bettina.ov",
+     "text": "Love you mijo, see you in Tulsa, OK Sunday",
+     "posted_at": "2026-05-14T15:30:00"
+    }
+   ]
+  },
+  {
+   "post": {
+    "url": "https://www.instagram.com/p/DEV2/",
+    "posted_at": "2026-06-01T09:00:00",
+    "text": "new PR"
+   },
+   "thread": [
+    {
+     "author": "Zinnia Ortega",
+     "handle": "zin.o",
+     "text": "my brother is a beast",
+     "posted_at": "2026-06-01T10:00:00"
+    },
+    {
+     "author": "Dorian Vell",
+     "handle": "dorian.lifts",
+     "text": "love you sis",
+     "reply_to": "zin.o",
+     "posted_at": "2026-06-01T11:00:00"
+    },
+    {
+     "author": "Random Fan",
+     "handle": "gymfan99",
+     "text": "what program are you running?",
+     "posted_at": "2026-06-01T12:00:00"
+    }
+   ]
+  }
+ ],
+ "truth": {
+  "relative": {
+   "roland.vell": "parent",
+   "mari.vell": "partner",
+   "bettina.ov": "parent",
+   "zin.o": "sibling"
+  },
+  "birthday": [
+   5,
+   14
+  ],
+  "age": 38,
+  "place": [
+   "Broken Arrow",
+   "Tulsa"
+  ],
+  "note": "kstrout's \"hbd bro\" is no family since 2026-12-05: slang from someone without the subject's surname"
+ }
+}

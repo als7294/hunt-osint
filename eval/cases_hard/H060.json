@@ -1,0 +1,184 @@
+{
+ "id": "H060",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH060",
+ "typed": {
+  "names": [
+   "Vanessa Coffey"
+  ],
+  "dob": "2002-09-02",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "vcoffeydn406@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@vanessa_coffey",
+   "site": "tiktok",
+   "handle": "vanessa_coffey",
+   "name": "Vanessa Coffey",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 747,
+   "posts": [
+    {
+     "posted_at": "2026-01-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-02",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/sierra_coffey73",
+   "site": "facebook",
+   "handle": "sierra_coffey73",
+   "name": "Sierra Coffey",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 378,
+   "posts": [
+    {
+     "posted_at": "2026-07-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-26",
+     "text": "Sunday in Columbus"
+    },
+    {
+     "posted_at": "2025-02-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@vcoffey1"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tabithacoffey3",
+   "site": "facebook",
+   "handle": "tabithacoffey3",
+   "name": "Tabitha Coffey",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 128,
+   "posts": [
+    {
+     "posted_at": "2026-10-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@vcoffey1"
+   ]
+  },
+  {
+   "url": "https://facebook.example/maxwell.coffey94",
+   "site": "facebook",
+   "handle": "maxwell.coffey94",
+   "name": "Maxwell Coffey",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 413,
+   "posts": [
+    {
+     "posted_at": "2026-04-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@vcoffey1"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@vcoffey1",
+   "site": "tiktok",
+   "handle": "vcoffey1",
+   "name": "Vanessa Coffey",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 651,
+   "posts": [
+    {
+     "posted_at": "2026-07-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sierra_coffey73",
+    "https://facebook.example/tabithacoffey3",
+    "https://facebook.example/maxwell.coffey94"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@vcoffey1",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@vcoffey1"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@vanessa_coffey"
+  ],
+  "relatives": [
+   "https://facebook.example/sierra_coffey73",
+   "https://facebook.example/tabithacoffey3",
+   "https://facebook.example/maxwell.coffey94"
+  ]
+ },
+ "why": "Birthday posts the day after September 2 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

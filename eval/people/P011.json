@@ -1,0 +1,73 @@
+{
+ "id": "P011",
+ "name": "Audrey Jones",
+ "first": "Audrey",
+ "middle": null,
+ "last": "Jones",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1992-04-13",
+ "age": 34,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "3425 Bowen Shore Road",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2011-06-11",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Scott Jones",
+   "relation": "cousin",
+   "age": 35,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Lori Jones",
+   "relation": "father",
+   "age": 42,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Justin Jones",
+   "relation": "spouse",
+   "age": 27,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Dorian Jones",
+   "relation": "mother",
+   "age": 21,
+   "city": "San Jose",
+   "state": "CA"
+  },
+  {
+   "name": "James Jones",
+   "relation": "daughter",
+   "age": 36,
+   "city": "Minneapolis",
+   "state": "MN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Robbins, Shea and Cabrera",
+   "title": "Fitness Trainer",
+   "from": "2022-03-04",
+   "to": null
+  }
+ ],
+ "emails": [
+  "audrey.jonesj5dcl@mail.example"
+ ],
+ "phones": [
+  "+19185241895"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,99 @@
+{
+ "id": "P046",
+ "name": "James Sullivan",
+ "first": "James",
+ "middle": null,
+ "last": "Sullivan",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1998-10-03",
+ "age": 28,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "7279 Christensen Manor",
+   "city": "New York",
+   "state": "NY",
+   "from": "2019-05-28",
+   "to": null
+  },
+  {
+   "address": "5701 Kyle Forest",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-06-20",
+   "to": "2019-05-28"
+  },
+  {
+   "address": "99340 Rebecca Square",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-05-18",
+   "to": "2017-06-20"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Justin Sullivan",
+   "relation": "cousin",
+   "age": 69,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Timothy Sullivan",
+   "relation": "mother",
+   "age": 72,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Christine Sullivan",
+   "relation": "father",
+   "age": 56,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Billy Sullivan",
+   "relation": "spouse",
+   "age": 26,
+   "city": "Miami",
+   "state": "FL"
+  },
+  {
+   "name": "Maria Sullivan",
+   "relation": "brother",
+   "age": 45,
+   "city": "Omaha",
+   "state": "NE"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Oliver Group Inc",
+   "title": "Retail Sales Associate",
+   "from": "2020-04-08",
+   "to": null
+  },
+  {
+   "name": "Aguilar, Martinez and Graham Trading",
+   "title": "Hair Stylist",
+   "from": "2016-10-04",
+   "to": "2017-08-04"
+  },
+  {
+   "name": "Solomon Resorts LLC",
+   "title": "Fitness Trainer",
+   "from": "2017-08-04",
+   "to": "2020-04-08"
+  }
+ ],
+ "emails": [
+  "jsullivanpq2fl@mail.example"
+ ],
+ "phones": [
+  "+15208602373"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

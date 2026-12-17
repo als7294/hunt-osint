@@ -1,0 +1,1122 @@
+[
+ {
+  "type": "age",
+  "label": "Face age and birthday",
+  "means": "The age the face in the footage appears to be fits, or does not fit, the age the file's date of birth gives.",
+  "source": "the account's photos and videos, read for apparent age",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "reason",
+   "tie"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "ai_link",
+  "label": "Words linking two pages",
+  "means": "Words quoted from one page connect it to another page on the case board, and the quote appears in the saved text of that page.",
+  "source": "a review of the saved pages by a language model, with each quote checked against the page's stored text",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "links",
+   "model"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Links between accounts"
+ },
+ {
+  "type": "bio",
+  "label": "Same bio phrase",
+  "means": "A phrase of five or more words in this account's bio also appears in the bio of a linked account.",
+  "source": "the bios of this account and of accounts linked to it",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "reason",
+   "tie"
+  ],
+  "group": "Links between accounts"
+ },
+ {
+  "type": "birth_year",
+  "label": "Birth year shown",
+  "means": "The page shows the birth year given in the file.",
+  "source": "a profile or record page",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "birthday",
+  "label": "Birthday month and day",
+  "means": "The profile's bio or About section, or birthday posts and wishes on it, show a month and day that match, or do not match, the file's date of birth.",
+  "source": "the profile's bio and About section and birthday wishes on the account's posts, and the bio of a name-search result",
+  "direction": "both",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "breach",
+  "label": "Found in data leak",
+  "means": "A published data leak or dark-web index lists the email, username or phone number searched.",
+  "source": "public data-leak lookup services and a dark-web index search",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Email and phone"
+ },
+ {
+  "type": "camera",
+  "label": "Same camera serial number",
+  "means": "A photo saved from this account and a photo saved from another account carry the same camera serial number.",
+  "source": "the photo's embedded camera data in the saved media files",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Photos and face"
+ },
+ {
+  "type": "circle",
+  "label": "Tagged by relatives",
+  "means": "Posts by people close to the person in the file tag, name or comment on this account, or the person appears in a relative's list.",
+  "source": "posts by relatives and by accounts that a marked account tags, comments on relatives' posts, and followers lists read while signed in",
+  "direction": "both",
+  "keeps": [
+   "for",
+   "kind",
+   "quote",
+   "strong",
+   "text",
+   "to",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "People around them"
+ },
+ {
+  "type": "city",
+  "label": "Wrong city or state",
+  "means": "The profile lists a city or state in which the file has no address.",
+  "source": "the profile's listed place compared with the places in the file",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "tie"
+  ],
+  "group": "Place"
+ },
+ {
+  "type": "confirmed",
+  "label": "Marked by investigator",
+  "means": "The investigator marked this account as one she is following.",
+  "source": "the investigator's own decision",
+  "direction": "for",
+  "keeps": [],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Her decision"
+ },
+ {
+  "type": "crowd",
+  "label": "One of many namesakes",
+  "means": "A name search returned many people with this name, so this account starts as one of many.",
+  "source": "the number of people the same search listed under the name",
+  "direction": "against",
+  "keeps": [],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Searches and listings"
+ },
+ {
+  "type": "detective_age",
+  "label": "Stated age differs",
+  "means": "The bio states an age, or the profile picture appears to show an age, five or more years from the age the file's date of birth gives.",
+  "source": "the profile's bio and an age estimate from the saved profile picture",
+  "direction": "against",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "detective_birthday",
+  "label": "Bio birthday and file",
+  "means": "The profile's birthday field or bio shows a month and day that matches, or does not match, the file's date of birth.",
+  "source": "the profile's birthday field and bio",
+  "direction": "both",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "detective_city",
+  "label": "Place never lived in",
+  "means": "The profile lists a city or state in which the file has no address, or one the investigator gave as her reason for ruling out another account.",
+  "source": "the profile's location and bio compared with the places in the file, and the investigator's stated reasons for ruling out accounts",
+  "direction": "against",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Place"
+ },
+ {
+  "type": "detective_cross_link",
+  "label": "Bio names another account",
+  "means": "An account showing the name names this account on another platform in its bio, and in some cases that account names it back.",
+  "source": "the bios of the accounts involved",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Links between accounts"
+ },
+ {
+  "type": "dob",
+  "label": "Birth date or year",
+  "means": "A record's date of birth, birth year, stated age, or a year in the username matches, or does not match, the file.",
+  "source": "birth details in records and profiles, ages written in bios, and numbers in the username",
+  "direction": "both",
+  "keeps": [],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "doc_address",
+  "label": "Record address fits",
+  "group": "Place",
+  "means": "A public record tied to this account shows an address in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "doc_dob",
+  "label": "Record birth date fits",
+  "group": "Birthday and age",
+  "means": "A public record tied to this account shows the date of birth in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "doc_dob_conflict",
+  "label": "Record birth date differs",
+  "group": "Birthday and age",
+  "means": "A public record tied to this account shows a date of birth other than the one in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "against",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "doc_licence_number",
+  "label": "Record licence number fits",
+  "group": "Public records",
+  "means": "A public record tied to this account shows a licence number in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "doc_middle",
+  "label": "Record middle name fits",
+  "group": "Name and handle",
+  "means": "A public record tied to this account shows the middle name in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "doc_middle_conflict",
+  "label": "Record middle name differs",
+  "group": "Name and handle",
+  "means": "A public record tied to this account shows a middle name other than the one in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "against",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "doc_town",
+  "label": "Record town fits",
+  "group": "Place",
+  "means": "A public record tied to this account shows a town in the file.",
+  "source": "a public record document Hunt locked in for the case, compared with the file",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "email",
+  "label": "Recovery hint fits email",
+  "means": "A site's masked password-recovery hint for a handle fits an email address held in the file.",
+  "source": "a site's account-recovery page, which no source currently uses",
+  "direction": "both",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "Email and phone"
+ },
+ {
+  "type": "employer",
+  "label": "Employer named",
+  "means": "A LinkedIn search listing or a profile bio names an employer given in the file.",
+  "source": "a web search for the name and employer on LinkedIn, and the bio of a name-search result",
+  "direction": "for",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason"
+  ],
+  "group": "Work"
+ },
+ {
+  "type": "face",
+  "label": "Face comparison",
+  "means": "The profile photo or the account's posts show the same face as, a similar face to, or a different face from the reference pictures.",
+  "source": "comparison of the profile photo and post photos with the reference pictures, including the saved gallery and a LinkedIn photo",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "reason",
+   "tie"
+  ],
+  "group": "Photos and face"
+ },
+ {
+  "type": "family",
+  "label": "Username of same stem",
+  "group": "Name and handle",
+  "means": "The account's username has the same stem as the username of an account the investigator chose, a creator suffix or a number aside.",
+  "source": "the account's username compared with the usernames of chosen accounts on other platforms",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "reason"
+  ]
+ },
+ {
+  "type": "handle",
+  "label": "Username similar",
+  "means": "The account's username matches a username searched for or already known, which on its own is a weak match.",
+  "source": "the account's username compared with the usernames searched",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "tie"
+  ],
+  "group": "Name and handle"
+ },
+ {
+  "type": "home",
+  "label": "Same home street",
+  "means": "The account names the street of the address the file holds.",
+  "source": "the account's text compared with the street of the address in the file",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "tie"
+  ],
+  "group": "Place"
+ },
+ {
+  "type": "hometown",
+  "label": "In the possible hometown",
+  "group": "Place",
+  "means": "The profile's hometown or location is in the place the case holds as a possible hometown, which is never used as where the person lives now.",
+  "source": "the profile's hometown and location lines compared with the possible hometown",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "reason"
+  ]
+ },
+ {
+  "type": "hours",
+  "label": "Same posting hours",
+  "group": "Posts and comments",
+  "means": "The account posts at the same hours of the day as an account the investigator chose, which is a lead only.",
+  "source": "the times of the posts Hunt already saved from both accounts",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "identifier",
+  "label": "Email or phone shown",
+  "means": "A public web page shows the email address or phone number from the file beside this account's address.",
+  "source": "a web search for the exact email address or phone number",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Email and phone"
+ },
+ {
+  "type": "learned_birthday",
+  "label": "Same birthday as marked",
+  "means": "This profile's bio gives the same birthday as the bio of the account the investigator marked.",
+  "source": "facts taken from the account the investigator marked, looked for in the saved text of another account",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Birthday and age"
+ },
+ {
+  "type": "learned_city",
+  "label": "Same place as marked",
+  "means": "This profile shows the same place as the account the investigator marked.",
+  "source": "facts taken from the account the investigator marked, looked for in the saved text of another account",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Place"
+ },
+ {
+  "type": "learned_employer",
+  "label": "Same workplace as marked",
+  "means": "This profile names the same employer as the account the investigator marked.",
+  "source": "facts taken from the account the investigator marked, looked for in the saved text of another account",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Work"
+ },
+ {
+  "type": "learned_family",
+  "label": "Same relative as marked",
+  "means": "This profile's text names a person whom the marked account's posts call family.",
+  "source": "facts taken from the account the investigator marked, looked for in the saved text of another account",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "People around them"
+ },
+ {
+  "type": "learned_handle",
+  "label": "Same handle as marked",
+  "means": "This account's username is one that the marked account names on this platform.",
+  "source": "facts taken from the account the investigator marked, looked for in the saved text of another account",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Name and handle"
+ },
+ {
+  "type": "learned_nickname",
+  "label": "Same nickname as marked",
+  "means": "This profile shows the name that the marked account goes by.",
+  "source": "facts taken from the account the investigator marked, looked for in the saved text of another account",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Name and handle"
+ },
+ {
+  "type": "link",
+  "label": "Accounts naming each other",
+  "means": "This account's bio or links name an account the investigator marked, or the bios of two accounts name each other.",
+  "source": "the bios and links on profile pages, and the bios of the top name matches",
+  "direction": "both",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "Links between accounts"
+ },
+ {
+  "type": "linkedin",
+  "label": "LinkedIn employer listed",
+  "means": "A LinkedIn profile lists an employer given in the file, with or without a city from the file.",
+  "source": "the public LinkedIn page read without signing in, or else the web search snippet",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Work"
+ },
+ {
+  "type": "name",
+  "label": "Display name",
+  "means": "The profile's display name matches, resembles, or differs from a name in the file, or a middle name in the file does or does not fit.",
+  "source": "the profile's display name compared with the names and middle names in the file",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "reason",
+   "tie"
+  ],
+  "group": "Name and handle"
+ },
+ {
+  "type": "named_by",
+  "label": "Named by another account",
+  "means": "Another account's bio or link names this username on this platform, or the username is the first part of an email address in the file.",
+  "source": "the bios and links of other accounts, and the email addresses in the file",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Links between accounts"
+ },
+ {
+  "type": "observation",
+  "label": "Noted across posts",
+  "group": "Posts and comments",
+  "means": "Several of the account's posts show the same thing, noted as one line with the posts it rests on.",
+  "source": "the account's saved posts, read together by the reasoning model, each line tied to an exact quote",
+  "direction": "both",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "posts"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "overlap",
+  "label": "Shares close people",
+  "group": "People around them",
+  "means": "The account shares followers, following or friends with an account the investigator chose or a relative she marked, or the two follow each other; a rarely followed person counts for more.",
+  "source": "the followers, following and friends lists Hunt has read",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "reason"
+  ]
+ },
+ {
+  "type": "phone",
+  "label": "Recovery hint fits phone",
+  "means": "A site's masked password-recovery hint for a handle fits a phone number held in the file.",
+  "source": "a site's account-recovery page, which no source currently uses",
+  "direction": "both",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "Email and phone"
+ },
+ {
+  "type": "photo",
+  "label": "Same profile photo",
+  "means": "A reverse image search of the marked account's profile photo returned this page.",
+  "source": "reverse image searches of the saved profile photo on four image search sites",
+  "direction": "both",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "Photos and face"
+ },
+ {
+  "type": "place",
+  "label": "Town in profile",
+  "means": "A town from the file appears in this profile's bio, location or intro lines, or in the web search result that found it.",
+  "source": "the profile's bio, location and intro lines, and the web search result text",
+  "direction": "both",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason",
+   "tie"
+  ],
+  "group": "Place"
+ },
+ {
+  "type": "post",
+  "label": "Same post on both",
+  "means": "The same picture or video appears in a post on the marked account and in a post on this one.",
+  "source": "a comparison of the saved posts' pictures and videos across the two accounts",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "reason",
+   "tie"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "post_age",
+  "label": "Age stated in post",
+  "means": "A caption or comment states an age that fits, or does not fit, the age the file's date of birth gives on that day.",
+  "source": "captions and comments on the account's saved posts",
+  "direction": "both",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "date",
+   "by",
+   "on"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "post_birthday",
+  "label": "Birthday in a post",
+  "means": "A caption or comment states a birthday that falls, or does not fall, on the month and day of the file's date of birth.",
+  "source": "captions and comments on the account's saved posts",
+  "direction": "both",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "date",
+   "by",
+   "on"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "post_employer",
+  "label": "Employer in a post",
+  "means": "A caption or comment names an employer given in the file.",
+  "source": "captions and comments on the account's saved posts",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "date",
+   "by",
+   "on"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "post_name",
+  "label": "Name in a post",
+  "means": "A caption or comment shows a form of the name in the file.",
+  "source": "captions and comments on the account's saved posts",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "date",
+   "by",
+   "on"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "post_relative",
+  "label": "Relative named in comment",
+  "means": "A caption or comment names a person listed in the file.",
+  "source": "captions and comments on the account's saved posts",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "date",
+   "by",
+   "on"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "post_town",
+  "label": "Town in a post",
+  "means": "A caption or comment names a town from the file, or a state in which the file has no address.",
+  "source": "captions and comments on the account's saved posts",
+  "direction": "both",
+  "keeps": [
+   "url",
+   "quote",
+   "say",
+   "date",
+   "by",
+   "on"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Posts and comments"
+ },
+ {
+  "type": "record",
+  "label": "Matches a selected record",
+  "means": "A public record shares the name, and an address, birth date or middle initial, with a record the investigator already selected.",
+  "source": "public government records for people with the same name",
+  "direction": "for",
+  "keeps": [],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Public records"
+ },
+ {
+  "type": "record_address",
+  "label": "Selected record's street",
+  "means": "The account names the street of the public record the investigator selected.",
+  "source": "the account's location, bio, work and About text compared with the selected public record",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Public records"
+ },
+ {
+  "type": "record_employer",
+  "label": "Selected record's employer",
+  "means": "The account names the business listed in the public record the investigator selected.",
+  "source": "the account's location, bio, work and About text compared with the selected public record",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Public records"
+ },
+ {
+  "type": "record_town",
+  "label": "Selected record's town",
+  "means": "The account names the town listed in the public record the investigator selected.",
+  "source": "the account's location, bio, work and About text compared with the selected public record",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Public records"
+ },
+ {
+  "type": "relative",
+  "label": "Relative in followers",
+  "means": "A person named in the file appears in this account's followers or friends list.",
+  "source": "a followers or friends list read while signed in, and the friends shown on a name-search result",
+  "direction": "for",
+  "keeps": [
+   "quote",
+   "url"
+  ],
+  "seen_as": [
+   "clue",
+   "reason"
+  ],
+  "group": "People around them"
+ },
+ {
+  "type": "relative_photo",
+  "label": "In a relative's photo",
+  "group": "People around them",
+  "means": "A photo on a relative's account shows a face similar to the reference photo learned from the accounts the investigator chose.",
+  "source": "the newest posts of a known relative's account, read logged out, compared by face",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "text",
+   "date",
+   "by",
+   "pictures"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "search_engine",
+  "label": "Web search listing",
+  "means": "A web search for the name, or for a caption from a marked account, returned this profile.",
+  "source": "a web search for the name and for captions",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Searches and listings"
+ },
+ {
+  "type": "second_account",
+  "label": "Possible second account",
+  "group": "Links between accounts",
+  "means": "An account in the followers or following lists of an account the investigator chose shows the same name or details.",
+  "source": "the followers and following lists of an account the investigator chose",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "site_name",
+  "label": "Name in website address",
+  "means": "A personal website's own address contains the name searched for, beside the town shown in the search result.",
+  "source": "the address of a website in a web search result",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote",
+   "say"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Searches and listings"
+ },
+ {
+  "type": "site_search",
+  "label": "Platform people search",
+  "means": "The platform's own people search, or a web search for the name, lists this account under the name searched.",
+  "source": "people searches on Instagram, Facebook and TikTok, a logged-out Facebook people search, and web searches for the name on LinkedIn",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Searches and listings"
+ },
+ {
+  "type": "style",
+  "label": "Similar writing",
+  "group": "Posts and comments",
+  "means": "The account's posts are written in a way similar to the posts of an account the investigator chose, which is a lead only.",
+  "source": "the posts Hunt already saved from both accounts",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ]
+ },
+ {
+  "type": "unread",
+  "label": "Page not read",
+  "means": "The page could not be read because it was blocked or failed to load, so none of its content was used.",
+  "source": "the result of the attempt to open the profile page",
+  "direction": "both",
+  "keeps": [],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Searches and listings"
+ },
+ {
+  "type": "username",
+  "label": "Same username",
+  "means": "The account's username is one searched for or already known for the person in the file, and a rare username counts for more than a common one.",
+  "source": "the usernames searched, which sites already use them, redirects between accounts, usernames mentioned in bios, and families of similar usernames",
+  "direction": "for",
+  "keeps": [],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Name and handle"
+ },
+ {
+  "type": "variant",
+  "label": "Username form tried",
+  "means": "A username built from the name exists on Instagram or Threads.",
+  "source": "Instagram and Threads pages for usernames made up from the name",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Name and handle"
+ },
+ {
+  "type": "vehicle",
+  "label": "Vehicle in posts",
+  "means": "A vehicle like one registered to the person in the file appears in several posts.",
+  "source": "the vehicles shown in the account's saved photos and videos",
+  "direction": "for",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "tie"
+  ],
+  "group": "Photos and face"
+ },
+ {
+  "type": "web",
+  "label": "Web result, bio words",
+  "means": "A web search result for this platform shows the name in the username and words from the bios of accounts the investigator marked.",
+  "source": "web searches built from words in the bios of the marked accounts",
+  "direction": "for",
+  "keeps": [
+   "url",
+   "quote"
+  ],
+  "seen_as": [
+   "clue"
+  ],
+  "group": "Searches and listings"
+ },
+ {
+  "type": "work",
+  "label": "Same workplace listed",
+  "means": "LinkedIn or a selected public record lists the employer given in the file.",
+  "source": "LinkedIn and the selected public record",
+  "direction": "both",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "tie"
+  ],
+  "group": "Work"
+ },
+ {
+  "type": "possible_address",
+  "label": "Possible address",
+  "means": "An address that several connected routes (records, business filings, the accounts' own posts) point to.",
+  "source": "records, business filings and the accounts' posts",
+  "direction": "for",
+  "keeps": [
+   "url"
+  ],
+  "seen_as": [
+   "reason"
+  ],
+  "group": "Place"
+ }
+]

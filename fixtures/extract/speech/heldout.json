@@ -1,0 +1,56 @@
+{
+ "url": "https://www.tiktok.com/@erin.vh/video/7711",
+ "posted_at": "2025-11-22T10:00:00",
+ "lines": [
+  [
+   0.0,
+   " Okay so we just got back in Plano after the tournament."
+  ],
+  [
+   4.5,
+   " My husband Tom drove the whole way,"
+  ],
+  [
+   7.0,
+   " and I played three matches on Saturday with my knee brace."
+  ],
+  [
+   11.2,
+   " Hoy fui con mi hermana Rosa al gimnasio."
+  ],
+  [
+   15.0,
+   " The surgery is scheduled for December 9, 2025 so this was my last tournament."
+  ]
+ ],
+ "truth": [
+  [
+   "place",
+   "Plano"
+  ],
+  [
+   "relative",
+   "Tom"
+  ],
+  [
+   "relative",
+   "Rosa"
+  ],
+  [
+   "activity",
+   "sport"
+  ],
+  [
+   "activity",
+   "injury"
+  ],
+  [
+   "date",
+   "2025-12-09"
+  ],
+  [
+   "activity",
+   "driving"
+  ]
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "C226",
+ "kind": "note",
+ "person": "P226",
+ "typed": {
+  "names": [
+   "Dorian Drake",
+   "Dorian Howard Drake"
+  ],
+  "dob": "2008-03-16",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "aarondrakeirgb1@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/aaron_drake49",
+   "site": "instagram",
+   "handle": "aaron_drake49",
+   "name": "Dorian H. Drake",
+   "bio": "Family first · San Jose",
+   "location": "San Jose, CA",
+   "birthday": "March 16",
+   "private": false,
+   "followers": 468,
+   "posts": [
+    {
+     "posted_at": "2026-06-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Dinner with Nicholas Drake"
+    },
+    {
+     "posted_at": "2025-05-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-03-16",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nicholasdrake",
+    "https://facebook.example/drakeb",
+    "https://facebook.example/rebecca.drake76"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicholasdrake",
+   "site": "facebook",
+   "handle": "nicholasdrake",
+   "name": "Nicholas Drake",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": null,
+   "private": false,
+   "followers": 359,
+   "posts": [
+    {
+     "posted_at": "2026-04-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-06",
+     "text": "New spot in Charlotte, would go again"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "New spot in Charlotte, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/aaron_drake49"
+   ]
+  },
+  {
+   "url": "https://facebook.example/drakeb",
+   "site": "facebook",
+   "handle": "drakeb",
+   "name": "Brian Drake",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 96,
+   "posts": [
+    {
+     "posted_at": "2026-02-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-17",
+     "text": "New spot in Fort Worth, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/aaron_drake49"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rebecca.drake76",
+   "site": "facebook",
+   "handle": "rebecca.drake76",
+   "name": "Rebecca Drake",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 90,
+   "posts": [
+    {
+     "posted_at": "2026-05-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-29",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/aaron_drake49"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/aaron_drake49"
+ ],
+ "target": "https://instagram.example/aaron_drake49",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "C181",
+ "kind": "next",
+ "person": "P181",
+ "typed": {
+  "names": [
+   "Anita Gonzales",
+   "Anita Cynthia Gonzales"
+  ],
+  "dob": "1991-02-10",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "agonzalese0uc6@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Anita Gonzales Indianapolis",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

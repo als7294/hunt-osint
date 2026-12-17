@@ -1,0 +1,65 @@
+{
+ "id": "P216",
+ "name": "Kevin Brown",
+ "first": "Kevin",
+ "middle": null,
+ "last": "Brown",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1998-01-07",
+ "age": 28,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "365 Guzman Fall Road",
+   "city": "Manchester",
+   "state": "NH",
+   "from": "2009-06-05",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Matthew Brown",
+   "relation": "daughter",
+   "age": 51,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Maria Brown",
+   "relation": "mother",
+   "age": 46,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Dana Brown",
+   "relation": "sister",
+   "age": 28,
+   "city": "Des Moines",
+   "state": "IA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Thompson-Cox Inc",
+   "title": "Machinist",
+   "from": "2023-01-20",
+   "to": null
+  },
+  {
+   "name": "Cook, Galloway and Woodard Retail Corp",
+   "title": "Warehouse Worker",
+   "from": "2019-07-07",
+   "to": "2023-01-20"
+  }
+ ],
+ "emails": [
+  "kevinbrownkljf6@mail.example"
+ ],
+ "phones": [
+  "+19203543103"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "PH107",
+ "name": "Richard Manning",
+ "first": "Richard",
+ "middle": "Dennis",
+ "last": "Manning",
+ "maiden_name": null,
+ "aliases": [
+  "Richard D Manning"
+ ],
+ "dob": "2005-03-27",
+ "age": 21,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "252 Rachel Green",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "from": "2024-07-19",
+   "to": null
+  },
+  {
+   "address": "88359 Ellis Gateway",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2021-01-29",
+   "to": "2024-07-19"
+  },
+  {
+   "address": "147 Wallace Well Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2019-08-01",
+   "to": "2021-01-29"
+  },
+  {
+   "address": "508 James Union Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-10-19",
+   "to": "2019-08-01"
+  },
+  {
+   "address": "6047 Amanda Parkway",
+   "city": "Des Moines",
+   "state": "IA",
+   "from": "2014-06-27",
+   "to": "2017-10-19"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Lena Manning",
+   "relation": "sister",
+   "age": 34,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Jessica Manning",
+   "relation": "son",
+   "age": 31,
+   "city": "Charlotte",
+   "state": "NC"
+  },
+  {
+   "name": "Jessica Manning",
+   "relation": "brother",
+   "age": 19,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Jessica Manning",
+   "relation": "spouse",
+   "age": 41,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Tracy Manning",
+   "relation": "cousin",
+   "age": 18,
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lee LLC",
+   "title": "Hotel Desk Clerk",
+   "from": "2023-09-14",
+   "to": null
+  }
+ ],
+ "emails": [
+  "richardmanningb0s82@mail.example"
+ ],
+ "phones": [
+  "+17377316863"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

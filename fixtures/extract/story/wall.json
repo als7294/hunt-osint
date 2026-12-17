@@ -1,0 +1,289 @@
+{
+  "_": "Two made-up claimants (no real people) with small personal accounts: Facebook text posts and Instagram captions they wrote, and posts family and friends wrote on their Facebook page (extra.author or extra.by_others). truth: every fact about the claimant the posts state, as creators.json keys; a fact from someone else's post is about the claimant, and the writer who says 'my son' is a possible relative (relative [parent|sibling|wife|husband…, writer's name]). by: which truth items must come from someone else's post (written_by set). traps: the writer's own life, a friend's job, plans.",
+  "people": [
+    {
+      "handle": "marco.ruiz.fb",
+      "subject": {
+        "names": [
+          "Marco Ruiz"
+        ],
+        "handles": [
+          "marco.ruiz.fb"
+        ]
+      },
+      "posts": [
+        {
+          "url": "https://www.facebook.com/marco.ruiz.fb/posts/101",
+          "posted_at": "2026-01-14",
+          "text": "Finally done with my CDL training! Starting at Werner Enterprises on Monday, wish me luck.",
+          "media": [
+            {
+              "kind": "image",
+              "file": "a.jpg"
+            }
+          ],
+          "extra": {
+            "author": "Marco Ruiz"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/marco.ruiz.fb/posts/102",
+          "posted_at": "2026-02-02",
+          "text": "Snowed in again. Omaha winters are no joke, been here 6 years and still not used to it.",
+          "media": [],
+          "extra": {
+            "author": "Marco Ruiz"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/marco.ruiz.fb/posts/103",
+          "posted_at": "2026-02-20",
+          "text": "So proud of my son Marco, he passed his CDL test and just got hired at Werner! Next he wants to buy a house.",
+          "media": [],
+          "extra": {
+            "author": "Linda Ruiz"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/marco.ruiz.fb/posts/104",
+          "posted_at": "2026-03-07",
+          "text": "Happy 31st birthday little brother! Still can't believe you drive an 18 wheeler now. I'm stuck at the bank all week lol",
+          "media": [],
+          "extra": {
+            "author": "Sofia Ruiz"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/marco.ruiz.fb/posts/105",
+          "posted_at": "2026-03-10",
+          "text": "Great game last night man. My buddy Chris just started at UPS too, you two should carpool.",
+          "media": [],
+          "extra": {
+            "author": "Dan Kowalski"
+          }
+        },
+        {
+          "url": "https://www.instagram.com/p/MRZ106/",
+          "posted_at": "2026-03-15",
+          "text": "Sunday drive in the new-to-me 2017 Silverado. Grew up in Grand Island but Omaha is home now.",
+          "media": [
+            {
+              "kind": "image",
+              "file": "b.jpg"
+            }
+          ],
+          "extra": {}
+        }
+      ],
+      "truth": [
+        [
+          "employer",
+          "Werner",
+          true
+        ],
+        [
+          "place",
+          "Omaha",
+          "current"
+        ],
+        [
+          "place",
+          "Grand Island",
+          "hometown"
+        ],
+        [
+          "vehicle",
+          "Silverado"
+        ],
+        [
+          "age",
+          31
+        ],
+        [
+          "milestone",
+          "CDL"
+        ],
+        [
+          "relative",
+          "parent",
+          "Linda Ruiz"
+        ],
+        [
+          "relative",
+          "sibling",
+          "Sofia Ruiz"
+        ],
+        [
+          "vehicle",
+          "18 wheeler"
+        ]
+      ],
+      "by": [
+        [
+          "age",
+          31
+        ],
+        [
+          "relative",
+          "parent",
+          "Linda Ruiz"
+        ],
+        [
+          "relative",
+          "sibling",
+          "Sofia Ruiz"
+        ],
+        [
+          "vehicle",
+          "18 wheeler"
+        ]
+      ],
+      "traps": [
+        "Sofia works at the bank",
+        "Chris started at UPS",
+        "wants to buy a house (a plan)",
+        "Chris started at UPS 'too': the post doesn't say where Marco works"
+      ]
+    },
+    {
+      "handle": "dana.whitfield",
+      "subject": {
+        "names": [
+          "Dana Whitfield"
+        ],
+        "handles": [
+          "dana.whitfield"
+        ]
+      },
+      "posts": [
+        {
+          "url": "https://www.facebook.com/dana.whitfield/posts/201",
+          "posted_at": "2025-11-02",
+          "text": "12 years at Mercy Hospital as an ER nurse and today was my last shift. On to the next chapter.",
+          "media": [],
+          "extra": {
+            "author": "Dana Whitfield"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/dana.whitfield/posts/202",
+          "posted_at": "2025-12-01",
+          "text": "Congratulations on graduating from Creighton with your nurse practitioner degree!! We are so proud of you Dana",
+          "media": [],
+          "extra": {
+            "author": "Joyce Whitfield"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/dana.whitfield/posts/203",
+          "posted_at": "2026-01-09",
+          "text": "Miss you already! Enjoy Scottsdale, can't believe my best friend lives in Arizona now. I'll visit in the spring.",
+          "media": [],
+          "extra": {
+            "by_others": true,
+            "posted_by": "kels.marie"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/dana.whitfield/posts/204",
+          "posted_at": "2026-01-20",
+          "text": "Happy anniversary to my amazing wife! 8 years and counting. Love you Dana",
+          "media": [],
+          "extra": {
+            "author": "Rob Whitfield"
+          }
+        },
+        {
+          "url": "https://www.instagram.com/p/DWH205/",
+          "posted_at": "2026-02-14",
+          "text": "Biscuit loves the desert already. Best rescue pup ever.",
+          "media": [
+            {
+              "kind": "image",
+              "file": "c.jpg"
+            }
+          ],
+          "extra": {}
+        }
+      ],
+      "truth": [
+        [
+          "employer",
+          "Mercy Hospital",
+          false
+        ],
+        [
+          "job_title",
+          "nurse"
+        ],
+        [
+          "school",
+          "Creighton"
+        ],
+        [
+          "degree",
+          "nurse practitioner"
+        ],
+        [
+          "place",
+          "Scottsdale",
+          "current"
+        ],
+        [
+          "relative",
+          "husband",
+          "Rob Whitfield"
+        ],
+        [
+          "pet",
+          "Biscuit",
+          "dog"
+        ],
+        [
+          "milestone",
+          "last shift"
+        ],
+        [
+          "milestone",
+          "married"
+        ],
+        [
+          "milestone",
+          "graduat"
+        ]
+      ],
+      "by": [
+        [
+          "school",
+          "Creighton"
+        ],
+        [
+          "place",
+          "Scottsdale",
+          "current"
+        ],
+        [
+          "relative",
+          "husband",
+          "Rob Whitfield"
+        ],
+        [
+          "degree",
+          "nurse practitioner"
+        ],
+        [
+          "milestone",
+          "married"
+        ],
+        [
+          "milestone",
+          "graduat"
+        ]
+      ],
+      "traps": [
+        "the friend visiting in the spring (a plan)",
+        "Joyce is the parent but the post doesn't say how she's related"
+      ]
+    }
+  ]
+}

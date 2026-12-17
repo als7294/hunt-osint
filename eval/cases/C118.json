@@ -1,0 +1,264 @@
+{
+ "id": "C118",
+ "kind": "match",
+ "person": "P118",
+ "typed": {
+  "names": [
+   "Elizabeth Williams",
+   "Elizabeth Kiara Williams"
+  ],
+  "dob": "1965-01-04",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "elizabethwilliamsxclzr@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kwilliams1997",
+   "site": "facebook",
+   "handle": "kwilliams1997",
+   "name": "Kellie Williams",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 546,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elizabethwilliams"
+   ]
+  },
+  {
+   "url": "https://x.example/elizabeth.williams1983",
+   "site": "x",
+   "handle": "elizabeth.williams1983",
+   "name": "Elizabeth Dorian Williams",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 576,
+   "posts": [
+    {
+     "posted_at": "2026-05-13",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2025-10-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@elizabethwilliams",
+   "site": "tiktok",
+   "handle": "elizabethwilliams",
+   "name": "Elizabeth Williams",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": "January 4",
+   "private": false,
+   "followers": 726,
+   "posts": [
+    {
+     "posted_at": "2026-05-31",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2025-08-20",
+     "text": "Dinner with Kellie Williams"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "New spot in Baltimore, would go again"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "New spot in Baltimore, would go again"
+    },
+    {
+     "posted_at": "2025-01-04",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-01-04",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kwilliams1997",
+    "https://facebook.example/jaimewilliams39",
+    "https://facebook.example/williamsq1985"
+   ]
+  },
+  {
+   "url": "https://facebook.example/williamse81",
+   "site": "facebook",
+   "handle": "williamse81",
+   "name": "Elizabeth Williams",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 827,
+   "posts": [
+    {
+     "posted_at": "2026-03-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-03",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jaimewilliams39",
+   "site": "facebook",
+   "handle": "jaimewilliams39",
+   "name": "Jaime Williams",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 635,
+   "posts": [
+    {
+     "posted_at": "2026-03-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-29",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elizabethwilliams"
+   ]
+  },
+  {
+   "url": "https://facebook.example/williamsq1985",
+   "site": "facebook",
+   "handle": "williamsq1985",
+   "name": "Quinn Williams",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 117,
+   "posts": [
+    {
+     "posted_at": "2026-01-14",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-08-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-07",
+     "text": "New spot in Wilmington, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elizabethwilliams"
+   ]
+  },
+  {
+   "url": "https://instagram.example/elizabethwilliams99",
+   "site": "instagram",
+   "handle": "elizabethwilliams99",
+   "name": "Elizabeth Williams",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 863,
+   "posts": [
+    {
+     "posted_at": "2026-11-27",
+     "text": "New spot in Washington, would go again"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "New spot in Washington, would go again"
+    },
+    {
+     "posted_at": "2025-04-25",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-27",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@elizabethwilliams",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@elizabethwilliams"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/elizabethwilliams99",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://x.example/elizabeth.williams1983",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/williamse81"
+  ],
+  "relatives": [
+   "https://facebook.example/kwilliams1997",
+   "https://facebook.example/jaimewilliams39",
+   "https://facebook.example/williamsq1985"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative, city, middle_name"
+}

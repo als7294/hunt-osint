@@ -1,0 +1,300 @@
+{
+ "id": "C106",
+ "kind": "match",
+ "person": "P106",
+ "typed": {
+  "names": [
+   "Mark Smith",
+   "Mark Christopher Smith"
+  ],
+  "dob": "1972-10-10",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "marksmitheqipq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/ssmith1973",
+   "site": "facebook",
+   "handle": "ssmith1973",
+   "name": "Sara Smith",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 264,
+   "posts": [
+    {
+     "posted_at": "2026-08-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-31",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2026-07-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/msmith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/veronica_smith7",
+   "site": "facebook",
+   "handle": "veronica_smith7",
+   "name": "Veronica Smith",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 876,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "New spot in Minneapolis, would go again"
+    },
+    {
+     "posted_at": "2026-09-17",
+     "text": "Sunday in Minneapolis"
+    },
+    {
+     "posted_at": "2024-07-30",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/msmith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/justinsmith93",
+   "site": "facebook",
+   "handle": "justinsmith93",
+   "name": "Justin Smith",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 211,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/msmith"
+   ]
+  },
+  {
+   "url": "https://instagram.example/smithm",
+   "site": "instagram",
+   "handle": "smithm",
+   "name": "Mark Smith",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "November 10",
+   "private": false,
+   "followers": 332,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-11-10",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-06-22",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-10",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-10-22",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/msmith",
+   "site": "facebook",
+   "handle": "msmith",
+   "name": "Mark Smith",
+   "bio": "Indianapolis | Parsons and Sons Inc",
+   "location": "Indianapolis, IN",
+   "birthday": "October 10",
+   "private": false,
+   "followers": 341,
+   "posts": [
+    {
+     "posted_at": "2026-11-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-09-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-17",
+     "text": "Dinner with Sara Smith"
+    },
+    {
+     "posted_at": "2026-07-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-10",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-07-23",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-02-12",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-01-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-10",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ssmith1973",
+    "https://facebook.example/veronica_smith7",
+    "https://facebook.example/justinsmith93"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@marksmith2001",
+   "site": "tiktok",
+   "handle": "marksmith2001",
+   "name": "Mark Abigail Smith",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 188,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-05-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/mark.smith36",
+   "site": "x",
+   "handle": "mark.smith36",
+   "name": "Mark Smith",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 294,
+   "posts": [
+    {
+     "posted_at": "2026-07-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/msmith",
+ "expect": {
+  "same": [
+   "https://facebook.example/msmith"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/smithm",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://tiktok.example/@marksmith2001",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://x.example/mark.smith36"
+  ],
+  "relatives": [
+   "https://facebook.example/ssmith1973",
+   "https://facebook.example/veronica_smith7",
+   "https://facebook.example/justinsmith93"
+  ]
+ },
+ "why": "one true facebook account; decoys: birthday, middle_name, relative"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "H088",
+ "kind": "abstain",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH088",
+ "typed": {
+  "names": [
+   "Frank Lucas",
+   "Frank Ronald Lucas"
+  ],
+  "dob": "1963-07-26",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "franklucaskzggq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/franklucas87",
+   "site": "facebook",
+   "handle": "franklucas87",
+   "name": "Frank Lucas",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 378,
+   "posts": [
+    {
+     "posted_at": "2026-09-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-14",
+     "text": "Quick trip to Los Angeles!"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "The only link to Los Angeles is one caption ('Quick trip to …'), the name is all else: not enough."
+}

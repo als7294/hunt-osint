@@ -1,0 +1,71 @@
+{
+ "id": "C187",
+ "kind": "next",
+ "person": "P187",
+ "typed": {
+  "names": [
+   "Erica Kim",
+   "Erica Wendy Kim"
+  ],
+  "dob": "1992-11-27",
+  "city": "Jacksonville, FL",
+  "handles": [],
+  "emails": [
+   "me@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/lindakim65",
+   "site": "facebook",
+   "handle": "lindakim65",
+   "name": "Linda Kim",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 588,
+   "posts": [
+    {
+     "posted_at": "2026-05-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Sunday in Providence"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-31",
+     "text": "Game night"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/angela.hall1994",
+    "https://instagram.example/andersont1998",
+    "https://instagram.example/cynthia_wu57",
+    "https://instagram.example/lees2004",
+    "https://instagram.example/brogers",
+    "https://instagram.example/vanessa.solomon"
+   ]
+  }
+ ],
+ "tried": [
+  "Erica Kim Jacksonville",
+  "me@mail.example",
+  "Linda Kim Providence"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/lindakim65",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

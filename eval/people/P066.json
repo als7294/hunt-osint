@@ -1,0 +1,59 @@
+{
+ "id": "P066",
+ "name": "Bryan White",
+ "first": "Bryan",
+ "middle": null,
+ "last": "White",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2003-01-11",
+ "age": 23,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "975 Stephanie Extension",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "2015-07-11",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Beth White",
+   "relation": "mother",
+   "age": 56,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Michael White",
+   "relation": "son",
+   "age": 76,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Ashley White",
+   "relation": "cousin",
+   "age": 54,
+   "city": "Jacksonville",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Cochran-Mullen Corp",
+   "title": "Nurse",
+   "from": "2025-10-09",
+   "to": null
+  }
+ ],
+ "emails": [
+  "bryan.whitem2v7b@mail.example"
+ ],
+ "phones": [
+  "+17622299583"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

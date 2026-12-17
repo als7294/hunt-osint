@@ -1,0 +1,73 @@
+{
+ "id": "P022",
+ "name": "Theresa Joyce",
+ "first": "Theresa",
+ "middle": null,
+ "last": "Joyce",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2002-09-13",
+ "age": 24,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "384 Byrd Road",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2017-03-25",
+   "to": null
+  },
+  {
+   "address": "20620 Watkins Shore Road",
+   "city": "San Francisco",
+   "state": "CA",
+   "from": "2014-05-08",
+   "to": "2017-03-25"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Christina Joyce",
+   "relation": "cousin",
+   "age": 21,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Eric Joyce",
+   "relation": "sister",
+   "age": 37,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "Matthew Joyce",
+   "relation": "brother",
+   "age": 29,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Ralph Joyce",
+   "relation": "mother",
+   "age": 55,
+   "city": "Portland",
+   "state": "OR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Taylor, Smith and Hudson LLC",
+   "title": "Security Guard",
+   "from": "2024-03-24",
+   "to": null
+  }
+ ],
+ "emails": [
+  "tjoyceeiuwj@mail.example"
+ ],
+ "phones": [
+  "+15754595442"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

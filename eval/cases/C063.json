@@ -1,0 +1,191 @@
+{
+ "id": "C063",
+ "kind": "match",
+ "person": "P063",
+ "typed": {
+  "names": [
+   "Robin Church",
+   "Robin Kelli Church"
+  ],
+  "dob": "1999-09-07",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "robinchurchuf452@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cassandrachurch",
+   "site": "facebook",
+   "handle": "cassandrachurch",
+   "name": "Cassandra Church",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 612,
+   "posts": [
+    {
+     "posted_at": "2026-04-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchurch"
+   ]
+  },
+  {
+   "url": "https://instagram.example/rchurch",
+   "site": "instagram",
+   "handle": "rchurch",
+   "name": "Robin K. Church",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "September 7",
+   "private": false,
+   "followers": 401,
+   "posts": [
+    {
+     "posted_at": "2026-07-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-07",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Dinner with Lisa Church"
+    },
+    {
+     "posted_at": "2025-05-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-07",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lisachurch31",
+    "https://facebook.example/cassandrachurch",
+    "https://facebook.example/tracy.church"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lisachurch31",
+   "site": "facebook",
+   "handle": "lisachurch31",
+   "name": "Lisa Church",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 687,
+   "posts": [
+    {
+     "posted_at": "2026-03-06",
+     "text": "Sunday in Oklahoma City"
+    },
+    {
+     "posted_at": "2025-12-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "New spot in Oklahoma City, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchurch"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tracy.church",
+   "site": "facebook",
+   "handle": "tracy.church",
+   "name": "Tracy Church",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 240,
+   "posts": [
+    {
+     "posted_at": "2026-03-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-13",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-05-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchurch"
+   ]
+  },
+  {
+   "url": "https://x.example/robin.church96",
+   "site": "x",
+   "handle": "robin.church96",
+   "name": "Robin Church",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 899,
+   "posts": [
+    {
+     "posted_at": "2026-06-03",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/rchurch",
+ "expect": {
+  "same": [
+   "https://instagram.example/rchurch"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/robin.church96"
+  ],
+  "relatives": [
+   "https://facebook.example/lisachurch31",
+   "https://facebook.example/cassandrachurch",
+   "https://facebook.example/tracy.church"
+  ]
+ },
+ "why": "one true instagram account; decoys: relative"
+}

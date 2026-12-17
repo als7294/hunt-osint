@@ -1,0 +1,185 @@
+{
+ "id": "H057",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH057",
+ "typed": {
+  "names": [
+   "Melissa Lee",
+   "Melissa Deborah Lee"
+  ],
+  "dob": "1992-11-06",
+  "city": "Little Rock, AR",
+  "handles": [],
+  "emails": [
+   "melissa.leejd15s@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kristen.lee39",
+   "site": "facebook",
+   "handle": "kristen.lee39",
+   "name": "Kristen Lee",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 253,
+   "posts": [
+    {
+     "posted_at": "2026-11-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mlee"
+   ]
+  },
+  {
+   "url": "https://instagram.example/melissalee",
+   "site": "instagram",
+   "handle": "melissalee",
+   "name": "Melissa Lee",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 133,
+   "posts": [
+    {
+     "posted_at": "2026-09-11",
+     "text": "Sunday in Little Rock"
+    },
+    {
+     "posted_at": "2025-12-06",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-10-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/mlee",
+   "site": "instagram",
+   "handle": "mlee",
+   "name": "Melissa Lee",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 136,
+   "posts": [
+    {
+     "posted_at": "2026-07-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-07",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tylerlee",
+    "https://facebook.example/kristen.lee39",
+    "https://facebook.example/klee"
+   ]
+  },
+  {
+   "url": "https://facebook.example/klee",
+   "site": "facebook",
+   "handle": "klee",
+   "name": "Keith Lee",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 616,
+   "posts": [
+    {
+     "posted_at": "2026-10-16",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2026-09-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-17",
+     "text": "Sunday in San Diego"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mlee"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tylerlee",
+   "site": "facebook",
+   "handle": "tylerlee",
+   "name": "Tyler Lee",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 208,
+   "posts": [
+    {
+     "posted_at": "2026-08-03",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-01-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mlee"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/mlee",
+ "expect": {
+  "same": [
+   "https://instagram.example/mlee"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/melissalee"
+  ],
+  "relatives": [
+   "https://facebook.example/tylerlee",
+   "https://facebook.example/kristen.lee39",
+   "https://facebook.example/klee"
+  ]
+ },
+ "why": "Birthday posts the day after November 6 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

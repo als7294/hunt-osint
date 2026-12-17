@@ -1,0 +1,154 @@
+{
+ "id": "H079",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH079",
+ "typed": {
+  "names": [
+   "Jordan Clarke",
+   "Jordan Shannon Clarke",
+   "Jordan Howard"
+  ],
+  "dob": "1978-02-05",
+  "city": "Portland, OR",
+  "handles": [],
+  "emails": [
+   "jordanclarkebqglm@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/randall.clarke26",
+   "site": "facebook",
+   "handle": "randall.clarke26",
+   "name": "Randall Clarke",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 633,
+   "posts": [
+    {
+     "posted_at": "2025-10-15",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-04-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jordanclarke88"
+   ]
+  },
+  {
+   "url": "https://facebook.example/amanda.clarke55",
+   "site": "facebook",
+   "handle": "amanda.clarke55",
+   "name": "Amanda Clarke",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 474,
+   "posts": [
+    {
+     "posted_at": "2026-11-29",
+     "text": "Sunday in Oklahoma City"
+    },
+    {
+     "posted_at": "2026-03-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-04",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jordanclarke88"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jordanclarke88",
+   "site": "facebook",
+   "handle": "jordanclarke88",
+   "name": "🌴 Jordan Clarke",
+   "bio": "Portladn 💯",
+   "location": "Portland, OR",
+   "birthday": "February 5",
+   "private": false,
+   "followers": 868,
+   "posts": [
+    {
+     "posted_at": "2026-11-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-17",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/randall.clarke26",
+    "https://facebook.example/tina.clarke",
+    "https://facebook.example/amanda.clarke55"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tina.clarke",
+   "site": "facebook",
+   "handle": "tina.clarke",
+   "name": "Tina Clarke",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 527,
+   "posts": [
+    {
+     "posted_at": "2026-05-26",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-07-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-04",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jordanclarke88"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/jordanclarke88",
+ "expect": {
+  "same": [
+   "https://facebook.example/jordanclarke88"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/randall.clarke26",
+   "https://facebook.example/tina.clarke",
+   "https://facebook.example/amanda.clarke55"
+  ]
+ },
+ "why": "'🌴 Jordan Clarke' and 'Portladn' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

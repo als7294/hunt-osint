@@ -1,0 +1,95 @@
+{
+ "id": "P215",
+ "name": "Gregory Reid",
+ "first": "Gregory",
+ "middle": "Jared",
+ "last": "Reid",
+ "maiden_name": null,
+ "aliases": [
+  "Gregory J Reid"
+ ],
+ "dob": "1968-04-12",
+ "age": 58,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "26 Hernandez Parkway",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2021-02-15",
+   "to": null
+  },
+  {
+   "address": "1189 Sharon Landing",
+   "city": "Columbus",
+   "state": "OH",
+   "from": "2017-01-31",
+   "to": "2021-02-15"
+  },
+  {
+   "address": "92668 Tammy Stream Road",
+   "city": "Tucson",
+   "state": "AZ",
+   "from": "2015-04-01",
+   "to": "2017-01-31"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "James Reid",
+   "relation": "daughter",
+   "age": 43,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Amber Reid",
+   "relation": "spouse",
+   "age": 32,
+   "city": "Omaha",
+   "state": "NE"
+  },
+  {
+   "name": "Sasha Reid",
+   "relation": "sister",
+   "age": 25,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Sandra Reid",
+   "relation": "cousin",
+   "age": 33,
+   "city": "Baltimore",
+   "state": "MD"
+  },
+  {
+   "name": "Lisa Reid",
+   "relation": "son",
+   "age": 22,
+   "city": "Houston",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Greene, Herman and Phelps Inc",
+   "title": "Retail Sales Associate",
+   "from": "2014-05-20",
+   "to": null
+  },
+  {
+   "name": "Walters and Sons Markets LLC",
+   "title": "Cook",
+   "from": "1986-10-15",
+   "to": "2014-05-20"
+  }
+ ],
+ "emails": [
+  "gregoryreidndyq3@mail.example"
+ ],
+ "phones": [
+  "+19517794270"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

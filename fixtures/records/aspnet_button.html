@@ -1,0 +1,5 @@
+<!-- An ASP.NET-style search that only answers when its own Search button is the one pressed (Harris County's recorder
+style): Enter in the box does nothing, a bare form submit names no button, and a Clear button comes first. Fictional. -->
+<html><body><form action="results_btn"><input id="txtNameOR" name="nm" placeholder="Last Name First - No Punctuation"
+onkeydown="if (event.key === 'Enter') event.preventDefault()">
+<input type="submit" name="btnClear" value="Clear"><input type="submit" name="btnSearch" value="Search"></form></body></html>

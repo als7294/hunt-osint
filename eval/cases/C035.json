@@ -1,0 +1,256 @@
+{
+ "id": "C035",
+ "kind": "match",
+ "person": "P035",
+ "typed": {
+  "names": [
+   "Catherine Johnson",
+   "Catherine Ashley Johnson"
+  ],
+  "dob": "2006-01-20",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "catherine.johnsonucjun@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cjohnson2002",
+   "site": "facebook",
+   "handle": "cjohnson2002",
+   "name": "Catherine A. Johnson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "January 20",
+   "private": false,
+   "followers": 476,
+   "posts": [
+    {
+     "posted_at": "2026-09-25",
+     "text": "Dinner with Joshua Johnson"
+    },
+    {
+     "posted_at": "2026-09-03",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2026-06-02",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2026-04-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-11-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-01-20",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/johnsonj75",
+    "https://facebook.example/lena.johnson73",
+    "https://facebook.example/ljohnson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lena.johnson73",
+   "site": "facebook",
+   "handle": "lena.johnson73",
+   "name": "Lena Johnson",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 124,
+   "posts": [
+    {
+     "posted_at": "2026-08-15",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2026-06-30",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2025-12-01",
+     "text": "Sunday in San Antonio"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cjohnson2002"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@catherinejohnson13",
+   "site": "tiktok",
+   "handle": "catherinejohnson13",
+   "name": "Catherine Barbara Johnson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 256,
+   "posts": [
+    {
+     "posted_at": "2026-08-29",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2026-08-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-13",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-06-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/johnsonj75",
+   "site": "facebook",
+   "handle": "johnsonj75",
+   "name": "Joshua Johnson",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 311,
+   "posts": [
+    {
+     "posted_at": "2026-11-17",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2026-11-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-11-10",
+     "text": "New spot in Houston, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cjohnson2002"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cjohnson",
+   "site": "facebook",
+   "handle": "cjohnson",
+   "name": "Catherine Johnson",
+   "bio": "16 y/o · Philadelphia",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 256,
+   "posts": [
+    {
+     "posted_at": "2026-06-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-04",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2025-04-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-16",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ljohnson",
+   "site": "facebook",
+   "handle": "ljohnson",
+   "name": "Lindsay Johnson",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 536,
+   "posts": [
+    {
+     "posted_at": "2026-06-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cjohnson2002"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/cjohnson2002",
+ "expect": {
+  "same": [
+   "https://facebook.example/cjohnson2002"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/cjohnson",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://tiktok.example/@catherinejohnson13",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/johnsonj75",
+   "https://facebook.example/lena.johnson73",
+   "https://facebook.example/ljohnson"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, middle_name"
+}

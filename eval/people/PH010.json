@@ -1,0 +1,95 @@
+{
+ "id": "PH010",
+ "name": "Elizabeth Beck",
+ "first": "Elizabeth",
+ "middle": "Deborah",
+ "last": "Beck",
+ "maiden_name": "Clarke",
+ "aliases": [
+  "Elizabeth D Beck"
+ ],
+ "dob": "1971-03-01",
+ "age": 55,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "263 Kenneth Harbor",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2023-09-11",
+   "to": null
+  },
+  {
+   "address": "8501 Price Corner Road",
+   "city": "Columbus",
+   "state": "OH",
+   "from": "2021-06-15",
+   "to": "2023-09-11"
+  },
+  {
+   "address": "8769 Clark Pass",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "1992-04-14",
+   "to": "2021-06-15"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Alicia Clarke",
+   "relation": "mother",
+   "age": 32,
+   "city": "Wichita",
+   "state": "KS"
+  },
+  {
+   "name": "Sergio Clarke",
+   "relation": "aunt",
+   "age": 39,
+   "city": "San Jose",
+   "state": "CA"
+  },
+  {
+   "name": "Colleen Beck",
+   "relation": "brother",
+   "age": 69,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Janice Beck",
+   "relation": "son",
+   "age": 50,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Samuel Clarke",
+   "relation": "father",
+   "age": 18,
+   "city": "Portland",
+   "state": "OR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Rodriguez-Smith LLC",
+   "title": "Carpenter",
+   "from": "2023-08-10",
+   "to": null
+  },
+  {
+   "name": "Woodward, Duran and Romero Products Inc",
+   "title": "Warehouse Worker",
+   "from": "1992-05-31",
+   "to": "2023-08-10"
+  }
+ ],
+ "emails": [
+  "elizabethbeckp2ybf@mail.example"
+ ],
+ "phones": [
+  "+16234193516"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

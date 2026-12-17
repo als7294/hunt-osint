@@ -1,0 +1,78 @@
+{
+ "id": "C134",
+ "kind": "abstain",
+ "person": "P134",
+ "typed": {
+  "names": [
+   "Donna Sheppard",
+   "Donna Robin Sheppard"
+  ],
+  "dob": "1958-03-30",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "donna.sheppardet305@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/donnasheppard1999",
+   "site": "instagram",
+   "handle": "donnasheppard1999",
+   "name": "Donna Sheppard",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 56,
+   "posts": [
+    {
+     "posted_at": "2026-05-19",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/sheppardd57",
+   "site": "facebook",
+   "handle": "sheppardd57",
+   "name": "Donna Sheppard",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 18,
+   "posts": [
+    {
+     "posted_at": "2026-01-08",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/dsheppard",
+   "site": "x",
+   "handle": "dsheppard",
+   "name": "Donna Sheppard",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 23,
+   "posts": [
+    {
+     "posted_at": "2025-08-23",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

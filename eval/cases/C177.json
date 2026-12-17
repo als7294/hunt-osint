@@ -1,0 +1,60 @@
+{
+ "id": "C177",
+ "kind": "abstain",
+ "person": "P177",
+ "typed": {
+  "names": [
+   "Janet Lewis",
+   "Janet Gina Lewis"
+  ],
+  "dob": "1996-06-02",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "janetlewisp5hkt@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@janet.lewis",
+   "site": "tiktok",
+   "handle": "janet.lewis",
+   "name": "Janet Lewis",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 19,
+   "posts": [
+    {
+     "posted_at": "2024-09-05",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/lewisj",
+   "site": "facebook",
+   "handle": "lewisj",
+   "name": "Janet Lewis",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 0,
+   "posts": [
+    {
+     "posted_at": "2025-03-20",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

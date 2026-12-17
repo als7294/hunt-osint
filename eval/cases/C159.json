@@ -1,0 +1,78 @@
+{
+ "id": "C159",
+ "kind": "abstain",
+ "person": "P159",
+ "typed": {
+  "names": [
+   "Brian Hernandez",
+   "Brian John Hernandez"
+  ],
+  "dob": "1984-09-17",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "brian.hernandezn8u7a@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@brian_hernandez42",
+   "site": "tiktok",
+   "handle": "brian_hernandez42",
+   "name": "Brian Hernandez",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 36,
+   "posts": [
+    {
+     "posted_at": "2025-01-05",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/brian.hernandez44",
+   "site": "instagram",
+   "handle": "brian.hernandez44",
+   "name": "Brian Hernandez",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 54,
+   "posts": [
+    {
+     "posted_at": "2026-08-07",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/brianhernandez1989",
+   "site": "x",
+   "handle": "brianhernandez1989",
+   "name": "Brian Hernandez",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 26,
+   "posts": [
+    {
+     "posted_at": "2025-08-24",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

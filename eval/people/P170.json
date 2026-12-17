@@ -1,0 +1,79 @@
+{
+ "id": "P170",
+ "name": "Ronald Fox",
+ "first": "Ronald",
+ "middle": null,
+ "last": "Fox",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1970-03-24",
+ "age": 56,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5732 Dawson Shoal Road",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2022-02-22",
+   "to": null
+  },
+  {
+   "address": "442 Travis Hill",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2018-07-18",
+   "to": "2022-02-22"
+  },
+  {
+   "address": "60129 Costa Garden",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2015-11-18",
+   "to": "2018-07-18"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Russell Fox",
+   "relation": "sister",
+   "age": 26,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "Robert Fox",
+   "relation": "mother",
+   "age": 31,
+   "city": "Charleston",
+   "state": "WV"
+  },
+  {
+   "name": "Scott Fox",
+   "relation": "brother",
+   "age": 44,
+   "city": "Boise",
+   "state": "ID"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Adams Inc",
+   "title": "Writer",
+   "from": "2018-07-26",
+   "to": null
+  },
+  {
+   "name": "Brown-Herman Community Services",
+   "title": "Graphic Designer",
+   "from": "1995-11-22",
+   "to": "2018-07-26"
+  }
+ ],
+ "emails": [
+  "ronaldfoximcr8@mail.example"
+ ],
+ "phones": [
+  "+19092972889"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

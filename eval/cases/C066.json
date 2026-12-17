@@ -1,0 +1,205 @@
+{
+ "id": "C066",
+ "kind": "match",
+ "person": "P066",
+ "typed": {
+  "names": [
+   "Bryan White"
+  ],
+  "dob": "2003-01-11",
+  "city": "El Paso, TX",
+  "handles": [],
+  "emails": [
+   "bryan.whitem2v7b@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/michael_white",
+   "site": "facebook",
+   "handle": "michael_white",
+   "name": "Michael White",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 696,
+   "posts": [
+    {
+     "posted_at": "2026-10-19",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2025-11-29",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2024-12-18",
+     "text": "Sunday in Seattle"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/whiteb1974"
+   ]
+  },
+  {
+   "url": "https://instagram.example/bryan_white22",
+   "site": "instagram",
+   "handle": "bryan_white22",
+   "name": "Bryan White",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 431,
+   "posts": [
+    {
+     "posted_at": "2026-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/bwhite",
+   "site": "facebook",
+   "handle": "bwhite",
+   "name": "Beth White",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 94,
+   "posts": [
+    {
+     "posted_at": "2026-02-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/whiteb1974"
+   ]
+  },
+  {
+   "url": "https://facebook.example/whiteb1974",
+   "site": "facebook",
+   "handle": "whiteb1974",
+   "name": "Bryan White",
+   "bio": "Family first · El Paso",
+   "location": "El Paso, TX",
+   "birthday": "January 11",
+   "private": false,
+   "followers": 763,
+   "posts": [
+    {
+     "posted_at": "2026-10-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-14",
+     "text": "Sunday in El Paso"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Dinner with Beth White"
+    },
+    {
+     "posted_at": "2026-01-21",
+     "text": "New spot in El Paso, would go again"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "New spot in El Paso, would go again"
+    },
+    {
+     "posted_at": "2025-01-11",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-01-11",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bwhite",
+    "https://facebook.example/michael_white",
+    "https://facebook.example/ashleywhite50"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ashleywhite50",
+   "site": "facebook",
+   "handle": "ashleywhite50",
+   "name": "Ashley White",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 216,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "New spot in Jacksonville, would go again"
+    },
+    {
+     "posted_at": "2026-02-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-30",
+     "text": "New spot in Jacksonville, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/whiteb1974"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/whiteb1974",
+ "expect": {
+  "same": [
+   "https://facebook.example/whiteb1974"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/bryan_white22",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/bwhite",
+   "https://facebook.example/michael_white",
+   "https://facebook.example/ashleywhite50"
+  ]
+ },
+ "why": "one true facebook account; decoys: city"
+}

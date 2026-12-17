@@ -1,0 +1,73 @@
+{
+ "id": "C163",
+ "kind": "abstain",
+ "person": "P163",
+ "typed": {
+  "names": [
+   "Steven Wright",
+   "Steven Jerry Wright"
+  ],
+  "dob": "1984-05-08",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "stevenwrightc47ym@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/steven.wright1994",
+   "site": "facebook",
+   "handle": "steven.wright1994",
+   "name": "Steven Wright",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 23,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/swright41",
+   "site": "x",
+   "handle": "swright41",
+   "name": "Steven Wright",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 4,
+   "posts": [
+    {
+     "posted_at": "2024-07-18",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/steven_wright",
+   "site": "instagram",
+   "handle": "steven_wright",
+   "name": "Steven Wright",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 55,
+   "posts": [
+    {
+     "posted_at": "2026-06-21",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

@@ -1,0 +1,217 @@
+{
+ "id": "C011",
+ "kind": "match",
+ "person": "P011",
+ "typed": {
+  "names": [
+   "Audrey Jones"
+  ],
+  "dob": "1992-04-13",
+  "city": "Memphis, TN",
+  "handles": [],
+  "emails": [
+   "audrey.jonesj5dcl@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jonesj",
+   "site": "facebook",
+   "handle": "jonesj",
+   "name": "Justin Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 220,
+   "posts": [
+    {
+     "posted_at": "2026-11-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@audrey_jones"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joness1965",
+   "site": "facebook",
+   "handle": "joness1965",
+   "name": "Scott Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 608,
+   "posts": [
+    {
+     "posted_at": "2026-07-18",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@audrey_jones"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@audrey_jones",
+   "site": "tiktok",
+   "handle": "audrey_jones",
+   "name": "Audrey Jones",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": "April 13",
+   "private": false,
+   "followers": 419,
+   "posts": [
+    {
+     "posted_at": "2026-01-20",
+     "text": "Dinner with Scott Jones"
+    },
+    {
+     "posted_at": "2025-09-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-28",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2025-08-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-09-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-04",
+     "text": "New spot in Memphis, would go again"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "New spot in Memphis, would go again"
+    },
+    {
+     "posted_at": "2024-07-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-04-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/joness1965",
+    "https://facebook.example/ljones49",
+    "https://facebook.example/jonesj"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ajones1984",
+   "site": "facebook",
+   "handle": "ajones1984",
+   "name": "Audrey Jones",
+   "bio": "16 y/o · Memphis",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 750,
+   "posts": [
+    {
+     "posted_at": "2026-04-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2025-02-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ljones49",
+   "site": "facebook",
+   "handle": "ljones49",
+   "name": "Lori Jones",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 782,
+   "posts": [
+    {
+     "posted_at": "2026-03-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@audrey_jones"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@audrey_jones",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@audrey_jones"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/ajones1984",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/joness1965",
+   "https://facebook.example/ljones49",
+   "https://facebook.example/jonesj"
+  ]
+ },
+ "why": "one true tiktok account; decoys: age"
+}

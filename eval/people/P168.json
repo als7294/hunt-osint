@@ -1,0 +1,96 @@
+{
+ "id": "P168",
+ "name": "Tara Odom",
+ "first": "Tara",
+ "middle": "Jessica",
+ "last": "Odom",
+ "maiden_name": null,
+ "aliases": [
+  "Tara J Odom"
+ ],
+ "dob": "1955-12-01",
+ "age": 71,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "641 Julie Branch",
+   "city": "New York",
+   "state": "NY",
+   "from": "2009-06-22",
+   "to": null
+  },
+  {
+   "address": "5397 Thompson Cove Road",
+   "city": "New Orleans",
+   "state": "LA",
+   "from": "1991-12-02",
+   "to": "2009-06-22"
+  },
+  {
+   "address": "1779 Brian Road",
+   "city": "Atlanta",
+   "state": "GA",
+   "from": "1982-02-16",
+   "to": "1991-12-02"
+  },
+  {
+   "address": "16770 Brewer Center Road",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "1979-04-05",
+   "to": "1982-02-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Megan Odom",
+   "relation": "cousin",
+   "age": 34,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Jennifer Odom",
+   "relation": "daughter",
+   "age": 59,
+   "city": "Bridgeport",
+   "state": "CT"
+  },
+  {
+   "name": "Kimberly Odom",
+   "relation": "spouse",
+   "age": 46,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Stephanie Odom",
+   "relation": "sister",
+   "age": 29,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Jeffery Odom",
+   "relation": "aunt",
+   "age": 64,
+   "city": "Milwaukee",
+   "state": "WI"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Butler-Smith Corp",
+   "title": "Cook",
+   "from": "2020-09-08",
+   "to": null
+  }
+ ],
+ "emails": [
+  "tara.odomo76e2@mail.example"
+ ],
+ "phones": [
+  "+18586547805"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

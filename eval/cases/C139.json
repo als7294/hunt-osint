@@ -1,0 +1,41 @@
+{
+ "id": "C139",
+ "kind": "abstain",
+ "person": "P139",
+ "typed": {
+  "names": [
+   "Wendy Pittman"
+  ],
+  "dob": "1968-04-08",
+  "city": "Minneapolis, MN",
+  "handles": [],
+  "emails": [
+   "wendypittmanqw1fk@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/wendy.pittman47",
+   "site": "x",
+   "handle": "wendy.pittman47",
+   "name": "Wendy Pittman",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 36,
+   "posts": [
+    {
+     "posted_at": "2024-08-08",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

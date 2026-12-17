@@ -1,0 +1,73 @@
+{
+ "id": "PH003",
+ "name": "Stephanie Wood",
+ "first": "Stephanie",
+ "middle": null,
+ "last": "Wood",
+ "maiden_name": "Evans",
+ "aliases": [],
+ "dob": "1969-07-17",
+ "age": 57,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "9276 Wayne Manor",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-08-04",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Monica Evans",
+   "relation": "father",
+   "age": 57,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Douglas Wood",
+   "relation": "brother",
+   "age": 33,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Bruce Evans",
+   "relation": "mother",
+   "age": 61,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "Shawn Wood",
+   "relation": "sister",
+   "age": 18,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Zachary Wood",
+   "relation": "spouse",
+   "age": 59,
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bowman Corp",
+   "title": "Software Engineer",
+   "from": "2023-03-12",
+   "to": null
+  }
+ ],
+ "emails": [
+  "stephaniewoodtlvh3@mail.example"
+ ],
+ "phones": [
+  "+13024754363"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

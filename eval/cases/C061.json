@@ -1,0 +1,219 @@
+{
+ "id": "C061",
+ "kind": "match",
+ "person": "P061",
+ "typed": {
+  "names": [
+   "Kevin Ortiz",
+   "Kevin Luis Ortiz"
+  ],
+  "dob": "2008-07-22",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "kevin.ortizzzwqv@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/richard_ortiz",
+   "site": "facebook",
+   "handle": "richard_ortiz",
+   "name": "Richard Ortiz",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 817,
+   "posts": [
+    {
+     "posted_at": "2026-06-12",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-19",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kortiz8"
+   ]
+  },
+  {
+   "url": "https://instagram.example/kortiz8",
+   "site": "instagram",
+   "handle": "kortiz8",
+   "name": "Kevin L. Ortiz",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "July 22",
+   "private": false,
+   "followers": 107,
+   "posts": [
+    {
+     "posted_at": "2026-10-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-07",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2026-06-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-27",
+     "text": "Dinner with Billy Ortiz"
+    },
+    {
+     "posted_at": "2026-05-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-25",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2026-01-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-22",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-22",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/billy_ortiz93",
+    "https://facebook.example/derek.ortiz51",
+    "https://facebook.example/richard_ortiz"
+   ]
+  },
+  {
+   "url": "https://x.example/ortizk90",
+   "site": "x",
+   "handle": "ortizk90",
+   "name": "Kevin Ortiz",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 301,
+   "posts": [
+    {
+     "posted_at": "2026-08-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2024-11-20",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2024-07-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/derek.ortiz51",
+   "site": "facebook",
+   "handle": "derek.ortiz51",
+   "name": "Derek Ortiz",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 84,
+   "posts": [
+    {
+     "posted_at": "2026-10-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "New spot in New Orleans, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kortiz8"
+   ]
+  },
+  {
+   "url": "https://facebook.example/billy_ortiz93",
+   "site": "facebook",
+   "handle": "billy_ortiz93",
+   "name": "Billy Ortiz",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 230,
+   "posts": [
+    {
+     "posted_at": "2026-05-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-01",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kortiz8"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/kortiz8",
+ "expect": {
+  "same": [
+   "https://instagram.example/kortiz8"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/ortizk90"
+  ],
+  "relatives": [
+   "https://facebook.example/billy_ortiz93",
+   "https://facebook.example/derek.ortiz51",
+   "https://facebook.example/richard_ortiz"
+  ]
+ },
+ "why": "one true instagram account; decoys: relative"
+}

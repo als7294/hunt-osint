@@ -1,0 +1,31 @@
+{
+ "id": "C207",
+ "kind": "next",
+ "person": "P207",
+ "typed": {
+  "names": [
+   "Matthew Robinson",
+   "Matthew Victor Robinson"
+  ],
+  "dob": "1993-01-07",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "mail@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Matthew Robinson New York",
+  "mail@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Bradley Robinson Seattle",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

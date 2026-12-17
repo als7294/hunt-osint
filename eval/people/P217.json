@@ -1,0 +1,89 @@
+{
+ "id": "P217",
+ "name": "Kevin Stokes",
+ "first": "Kevin",
+ "middle": "Ryan",
+ "last": "Stokes",
+ "maiden_name": null,
+ "aliases": [
+  "Kevin R Stokes"
+ ],
+ "dob": "1988-09-15",
+ "age": 38,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "94170 King Causeway",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2013-03-10",
+   "to": null
+  },
+  {
+   "address": "32400 Amy Club",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2011-01-25",
+   "to": "2013-03-10"
+  },
+  {
+   "address": "7923 Tucker Crossing",
+   "city": "Des Moines",
+   "state": "IA",
+   "from": "2004-12-27",
+   "to": "2011-01-25"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jennifer Stokes",
+   "relation": "brother",
+   "age": 34,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Karen Stokes",
+   "relation": "father",
+   "age": 22,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Judy Stokes",
+   "relation": "spouse",
+   "age": 26,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Steven Stokes",
+   "relation": "son",
+   "age": 52,
+   "city": "Jackson",
+   "state": "MS"
+  },
+  {
+   "name": "Erika Stokes",
+   "relation": "mother",
+   "age": 49,
+   "city": "Bridgeport",
+   "state": "CT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Montgomery Retail Inc",
+   "title": "Hair Stylist",
+   "from": "2000-06-04",
+   "to": "2014-02-08"
+  }
+ ],
+ "emails": [
+  "kevinstokesht549@mail.example"
+ ],
+ "phones": [
+  "+19733149161"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

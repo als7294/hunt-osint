@@ -1,0 +1,42 @@
+{
+ "id": "C124",
+ "kind": "abstain",
+ "person": "P124",
+ "typed": {
+  "names": [
+   "Kevin Snyder",
+   "Kevin Shawn Snyder"
+  ],
+  "dob": "1951-06-12",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "kevinsnydergn64a@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/kevin_snyder1976",
+   "site": "instagram",
+   "handle": "kevin_snyder1976",
+   "name": "Kevin Snyder",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 48,
+   "posts": [
+    {
+     "posted_at": "2024-09-20",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

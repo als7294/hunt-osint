@@ -1,0 +1,28 @@
+{
+ "id": "C218",
+ "kind": "next",
+ "person": "P218",
+ "typed": {
+  "names": [
+   "Paul Jones",
+   "Paul Ronald Jones"
+  ],
+  "dob": "2008-03-05",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "pauljonesf1psc@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "pauljonesf1psc",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle (name + city is common, so skipped)"
+}

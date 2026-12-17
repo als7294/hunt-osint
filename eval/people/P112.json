@@ -1,0 +1,82 @@
+{
+ "id": "P112",
+ "name": "Paul Morris",
+ "first": "Paul",
+ "middle": "Jeffrey",
+ "last": "Morris",
+ "maiden_name": null,
+ "aliases": [
+  "Paul J Morris"
+ ],
+ "dob": "1989-11-05",
+ "age": 37,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "620 Mcdonald Forge Road",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "from": "2020-09-23",
+   "to": null
+  },
+  {
+   "address": "18692 Galvez Vista",
+   "city": "Wichita",
+   "state": "KS",
+   "from": "2012-05-26",
+   "to": "2020-09-23"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Alicia Morris",
+   "relation": "brother",
+   "age": 36,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Brandon Morris",
+   "relation": "aunt",
+   "age": 18,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Michael Morris",
+   "relation": "mother",
+   "age": 76,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Debra Morris",
+   "relation": "cousin",
+   "age": 38,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Susan Morris",
+   "relation": "father",
+   "age": 49,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "George",
+   "title": "Teacher",
+   "from": "2025-10-08",
+   "to": null
+  }
+ ],
+ "emails": [
+  "paulmorriso22u9@mail.example"
+ ],
+ "phones": [
+  "+17144591031"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

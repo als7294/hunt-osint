@@ -1,0 +1,57 @@
+{"_": "Made-up posts from made-up accounts (no real people). Each case is one account's posts. truth.vehicles: [type, make, model, year, colour, event, date] (null = not said; event is what the post says happened: bought, sold, for sale, crashed, repaired, or null; date = the post's date). truth.plates: [text, state]. truth.routines: [what, day, time, place] (null = not checked).",
+ "dev": [
+  {"posts": [
+    {"url": "https://ig.example/p/a1", "posted_at": "2026-04-02", "text": "Finally picked up my new R6 today 🏍️ blue and black, couldn't be happier"},
+    {"url": "https://ig.example/p/a2", "posted_at": "2026-06-14", "text": "Sunday ride with the crew, the R6 is running perfect"},
+    {"url": "https://ig.example/p/a3", "posted_at": "2026-09-20", "text": "Laid the bike down on 528 last night. I'm ok, R6 not so much",
+     "image_text": [{"text": "QRT 58K", "role": "plate", "state": "Florida"}]}],
+   "truth": {"vehicles": [["motorcycle","Yamaha","R6",null,"blue","bought","2026-04-02"],["motorcycle","Yamaha","R6",null,null,"crashed","2026-09-20"]],
+             "plates": [["QRT 58K","Florida"]], "routines": [["ride","Sunday",null,null]]}},
+  {"posts": [
+    {"url": "https://tt.example/v/b1", "posted_at": "2025-11-03", "text": "Gym at 6 before work, every single day 💪"},
+    {"url": "https://tt.example/v/b2", "posted_at": "2026-01-15", "text": "5am crew at Iron Temple Fitness never misses", "location": "Iron Temple Fitness"},
+    {"url": "https://tt.example/v/b3", "posted_at": "2026-03-09", "text": "Leg day", "location": "Iron Temple Fitness"},
+    {"url": "https://tt.example/v/b4", "posted_at": "2026-05-22", "text": "PR on deadlift", "location": "Iron Temple Fitness"},
+    {"url": "https://tt.example/v/b5", "posted_at": "2026-06-01", "text": "Sold the '19 Civic, picked up a 2021 Tacoma TRD 🤘 silver"}],
+   "truth": {"vehicles": [["car","Honda","Civic","2019",null,"sold","2026-06-01"],["truck","Toyota","Tacoma","2021","silver","bought","2026-06-01"]],
+             "plates": [], "routines": [["gym",null,"6:00",null],["gym",null,"5:00","Iron Temple Fitness"],["visits",null,null,"Iron Temple Fitness"]]}},
+  {"posts": [
+    {"url": "https://fb.example/posts/c1", "posted_at": "2026-02-08", "text": "Church every Sunday at 10 with my girls at Grace Fellowship"},
+    {"url": "https://fb.example/posts/c2", "posted_at": "2026-03-01", "text": "Night shift again 7p-7a, 4 on 3 off. Coffee please"},
+    {"url": "https://fb.example/posts/c3", "posted_at": "2026-07-12", "text": "The old Silverado finally died. RIP 2008-2026"}],
+   "truth": {"vehicles": [["truck","Chevrolet","Silverado",null,null,null,"2026-07-12"]],
+             "plates": [], "routines": [["church","Sunday","10:00","Grace Fellowship"],["work shift",null,"19:00",null]]}},
+  {"posts": [
+    {"url": "https://ig.example/p/d1", "posted_at": "2026-05-05", "text": "Tuesday league night at Strike Zone Lanes 🎳"},
+    {"url": "https://ig.example/p/d2", "posted_at": "2026-08-30", "text": "Got the Harley back from the shop. Road King's purring again"},
+    {"url": "https://ig.example/p/d3", "posted_at": "2026-10-04", "text": "Coffee with my sister, nothing else today"}],
+   "truth": {"vehicles": [["motorcycle","Harley-Davidson","Road King",null,null,"repaired","2026-08-30"]],
+             "plates": [], "routines": [["league","Tuesday",null,"Strike Zone Lanes"]]}}
+ ],
+ "heldout": [
+  {"posts": [
+    {"url": "https://ig.example/p/e1", "posted_at": "2026-03-18", "text": "Traded in the Altima for a white 2023 Wrangler Rubicon 🙌"},
+    {"url": "https://ig.example/p/e2", "posted_at": "2026-04-11", "text": "Saturday mornings are for the farmers market downtown"},
+    {"url": "https://ig.example/p/e3", "posted_at": "2026-09-02", "text": "Jeep life", "image_text": [{"text": "JPR 4471", "role": "plate", "state": "Georgia"}]}],
+   "truth": {"vehicles": [["car","Nissan","Altima",null,null,"sold","2026-03-18"],["suv","Jeep","Wrangler","2023","white","bought","2026-03-18"]],
+             "plates": [["JPR 4471","Georgia"]], "routines": [["farmers market","Saturday",null,null]]}},
+  {"posts": [
+    {"url": "https://tt.example/v/f1", "posted_at": "2026-01-20", "text": "Working doubles at the warehouse all week, 6am to 6pm"},
+    {"url": "https://tt.example/v/f2", "posted_at": "2026-02-14", "text": "Rear ended in my F-150 on the way home, everyone's fine"},
+    {"url": "https://tt.example/v/f3", "posted_at": "2026-04-30", "text": "Pickup basketball every Thursday at 7 at Riverside Park"}],
+   "truth": {"vehicles": [["truck","Ford","F-150",null,null,"crashed","2026-02-14"]],
+             "plates": [], "routines": [["work shift",null,"6:00",null],["basketball","Thursday","7:00","Riverside Park"]]}},
+  {"posts": [
+    {"url": "https://fb.example/posts/g1", "posted_at": "2025-12-01", "text": "Brunch", "location": "Blue Door Cafe"},
+    {"url": "https://fb.example/posts/g2", "posted_at": "2026-02-07", "text": "Our spot", "location": "Blue Door Cafe"},
+    {"url": "https://fb.example/posts/g3", "posted_at": "2026-04-04", "text": "Same table as always", "location": "Blue Door Cafe"},
+    {"url": "https://fb.example/posts/g4", "posted_at": "2026-06-06", "text": "Just bought my first motorcycle!! 2018 Kawasaki Ninja 400, green of course"}],
+   "truth": {"vehicles": [["motorcycle","Kawasaki","Ninja 400","2018","green","bought","2026-06-06"]],
+             "plates": [], "routines": [["visits",null,null,"Blue Door Cafe"]]}},
+  {"posts": [
+    {"url": "https://ig.example/p/h1", "posted_at": "2026-07-07", "text": "Yoga at 5:30 every Monday and Wednesday at Lotus Studio"},
+    {"url": "https://ig.example/p/h2", "posted_at": "2026-08-19", "text": "Selling my black 2015 Camry, DM me"},
+    {"url": "https://ig.example/p/h3", "posted_at": "2026-09-01", "text": "Long day, home now"}],
+   "truth": {"vehicles": [["car","Toyota","Camry","2015","black","for sale","2026-08-19"]],
+             "plates": [], "routines": [["yoga","Monday","5:30","Lotus Studio"],["yoga","Wednesday","5:30","Lotus Studio"]]}}
+ ]}

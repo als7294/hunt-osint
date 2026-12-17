@@ -1,0 +1,184 @@
+{
+ "id": "H106",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH106",
+ "typed": {
+  "names": [
+   "Randall Wilson",
+   "Randall Glenn Wilson"
+  ],
+  "dob": "1993-09-16",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "randallwilsonrk5jq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/christinewilson58",
+   "site": "facebook",
+   "handle": "christinewilson58",
+   "name": "Christine Wilson",
+   "bio": "Sioux Falls, SD",
+   "location": "Sioux Falls, SD",
+   "birthday": null,
+   "private": false,
+   "followers": 819,
+   "posts": [
+    {
+     "posted_at": "2026-02-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/randall.wilson35"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christine_wilson92",
+   "site": "facebook",
+   "handle": "christine_wilson92",
+   "name": "Christine Wilson",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 861,
+   "posts": [
+    {
+     "posted_at": "2026-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-20",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-12-01",
+     "text": "Sunday in Dallas"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/randall.wilson35"
+   ]
+  },
+  {
+   "url": "https://instagram.example/randall.wilson35",
+   "site": "instagram",
+   "handle": "randall.wilson35",
+   "name": "Randall G. Wilson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "September 16",
+   "private": false,
+   "followers": 387,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-30",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christinewilson58",
+    "https://facebook.example/christine_wilson92",
+    "https://facebook.example/williamwilson94"
+   ]
+  },
+  {
+   "url": "https://x.example/randall.wilson86",
+   "site": "x",
+   "handle": "randall.wilson86",
+   "name": "Randall Grace Wilson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 381,
+   "posts": [
+    {
+     "posted_at": "2026-06-23",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2026-03-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/williamwilson94",
+   "site": "facebook",
+   "handle": "williamwilson94",
+   "name": "William Wilson",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 836,
+   "posts": [
+    {
+     "posted_at": "2026-06-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-07",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-06-23",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/randall.wilson35"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/randall.wilson35",
+ "expect": {
+  "same": [
+   "https://instagram.example/randall.wilson35"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/randall.wilson86",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/christinewilson58",
+   "https://facebook.example/christine_wilson92",
+   "https://facebook.example/williamwilson94"
+  ]
+ },
+ "why": "'Randall G. Wilson' fits Glenn by its initial, with relatives among its friends: same. 'Randall Grace Wilson' in the same city starts with the same letter but Grace is not Glenn: not same (middle_name)."
+}

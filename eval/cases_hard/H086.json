@@ -1,0 +1,52 @@
+{
+ "id": "H086",
+ "kind": "abstain",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH086",
+ "typed": {
+  "names": [
+   "Chad Atkins",
+   "Chad Christopher Atkins"
+  ],
+  "dob": "1998-01-17",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "chadatkinsouai8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/chadatkins11",
+   "site": "x",
+   "handle": "chadatkins11",
+   "name": "Chad Atkins",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 534,
+   "posts": [
+    {
+     "posted_at": "2026-08-09",
+     "text": "Quick trip to New York!"
+    },
+    {
+     "posted_at": "2026-08-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "The only link to New York is one caption ('Quick trip to …'), the name is all else: not enough."
+}

@@ -1,0 +1,75 @@
+{
+ "id": "P177",
+ "name": "Janet Lewis",
+ "first": "Janet",
+ "middle": "Gina",
+ "last": "Lewis",
+ "maiden_name": null,
+ "aliases": [
+  "Janet G Lewis"
+ ],
+ "dob": "1996-06-02",
+ "age": 30,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "901 Jennifer Alley",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2008-07-06",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Joan Lewis",
+   "relation": "sister",
+   "age": 51,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Alexandra Lewis",
+   "relation": "spouse",
+   "age": 21,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Theresa Lewis",
+   "relation": "daughter",
+   "age": 25,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "Marcus Lewis",
+   "relation": "cousin",
+   "age": 79,
+   "city": "Little Rock",
+   "state": "AR"
+  },
+  {
+   "name": "Rebecca Lewis",
+   "relation": "father",
+   "age": 78,
+   "city": "Baltimore",
+   "state": "MD"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Oneill, Brooks and Anderson LLC",
+   "title": "Hair Stylist",
+   "from": "2020-06-16",
+   "to": null
+  }
+ ],
+ "emails": [
+  "janetlewisp5hkt@mail.example"
+ ],
+ "phones": [
+  "+13204830915"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

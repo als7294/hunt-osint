@@ -1,0 +1,247 @@
+{
+ "id": "C100",
+ "kind": "match",
+ "person": "P100",
+ "typed": {
+  "names": [
+   "Cheryl Mathis"
+  ],
+  "dob": "1963-07-16",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "cmathisvfzl8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@mathisc",
+   "site": "tiktok",
+   "handle": "mathisc",
+   "name": "Cheryl Mathis",
+   "bio": "Boise, ID",
+   "location": "Boise, ID",
+   "birthday": null,
+   "private": false,
+   "followers": 450,
+   "posts": [
+    {
+     "posted_at": "2026-06-12",
+     "text": "New spot in Boise, would go again"
+    },
+    {
+     "posted_at": "2026-04-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-05",
+     "text": "New spot in Boise, would go again"
+    },
+    {
+     "posted_at": "2024-12-17",
+     "text": "New spot in Boise, would go again"
+    },
+    {
+     "posted_at": "2024-11-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-31",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jason_mathis",
+   "site": "facebook",
+   "handle": "jason_mathis",
+   "name": "Jason Mathis",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 302,
+   "posts": [
+    {
+     "posted_at": "2026-04-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-19",
+     "text": "Sunday in Austin"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cheryl_mathis76"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gabriel.mathis",
+   "site": "facebook",
+   "handle": "gabriel.mathis",
+   "name": "Gabriel Mathis",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 482,
+   "posts": [
+    {
+     "posted_at": "2026-02-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2024-10-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cheryl_mathis76"
+   ]
+  },
+  {
+   "url": "https://facebook.example/matthewmathis1991",
+   "site": "facebook",
+   "handle": "matthewmathis1991",
+   "name": "Matthew Mathis",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 138,
+   "posts": [
+    {
+     "posted_at": "2026-03-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-24",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cheryl_mathis76"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cheryl_mathis76",
+   "site": "facebook",
+   "handle": "cheryl_mathis76",
+   "name": "Cheryl Mathis",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "July 16",
+   "private": false,
+   "followers": 410,
+   "posts": [
+    {
+     "posted_at": "2026-07-30",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-05-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-11",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-07-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Dinner with Jason Mathis"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-16",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jason_mathis",
+    "https://facebook.example/matthewmathis1991",
+    "https://facebook.example/gabriel.mathis"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@mathisc1994",
+   "site": "tiktok",
+   "handle": "mathisc1994",
+   "name": "Cheryl Mathis",
+   "bio": "93 y/o · Indianapolis",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 651,
+   "posts": [
+    {
+     "posted_at": "2026-06-10",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-05-30",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-12-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Sunday in Indianapolis"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/cheryl_mathis76",
+ "expect": {
+  "same": [
+   "https://facebook.example/cheryl_mathis76"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@mathisc1994",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://tiktok.example/@mathisc",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jason_mathis",
+   "https://facebook.example/matthewmathis1991",
+   "https://facebook.example/gabriel.mathis"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, city"
+}

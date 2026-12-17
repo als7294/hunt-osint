@@ -1,0 +1,296 @@
+{
+ "id": "C014",
+ "kind": "match",
+ "person": "P014",
+ "typed": {
+  "names": [
+   "Richard Smith",
+   "Richard Anthony Smith"
+  ],
+  "dob": "1960-06-25",
+  "city": "San Antonio, TX",
+  "handles": [],
+  "emails": [
+   "rsmithas5eu@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@rsmith1983",
+   "site": "tiktok",
+   "handle": "rsmith1983",
+   "name": "Richard Smith",
+   "bio": "Family first · San Antonio",
+   "location": "San Antonio, TX",
+   "birthday": "June 25",
+   "private": false,
+   "followers": 680,
+   "posts": [
+    {
+     "posted_at": "2026-05-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-28",
+     "text": "Dinner with Susan Smith"
+    },
+    {
+     "posted_at": "2025-12-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/smiths1989",
+    "https://facebook.example/smitht",
+    "https://facebook.example/melaniesmith1966"
+   ]
+  },
+  {
+   "url": "https://x.example/richardsmith",
+   "site": "x",
+   "handle": "richardsmith",
+   "name": "Richard Smith",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": "July 25",
+   "private": false,
+   "followers": 574,
+   "posts": [
+    {
+     "posted_at": "2026-02-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-05-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-25",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/smiths1989",
+   "site": "facebook",
+   "handle": "smiths1989",
+   "name": "Susan Smith",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 815,
+   "posts": [
+    {
+     "posted_at": "2026-09-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rsmith1983"
+   ]
+  },
+  {
+   "url": "https://x.example/richard.smith",
+   "site": "x",
+   "handle": "richard.smith",
+   "name": "Richard Smith",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 454,
+   "posts": [
+    {
+     "posted_at": "2026-07-06",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2025-05-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-06",
+     "text": "Sunday in San Antonio"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/richard_smith70",
+   "site": "x",
+   "handle": "richard_smith70",
+   "name": "Richard Charlotte Smith",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 887,
+   "posts": [
+    {
+     "posted_at": "2026-11-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-10",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2026-02-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-26",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/smitht",
+   "site": "facebook",
+   "handle": "smitht",
+   "name": "Troy Smith",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 421,
+   "posts": [
+    {
+     "posted_at": "2025-11-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-03",
+     "text": "Sunday in San Diego"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rsmith1983"
+   ]
+  },
+  {
+   "url": "https://facebook.example/melaniesmith1966",
+   "site": "facebook",
+   "handle": "melaniesmith1966",
+   "name": "Melanie Smith",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 424,
+   "posts": [
+    {
+     "posted_at": "2025-04-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-15",
+     "text": "Sunday in Indianapolis"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rsmith1983"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@rsmith1983",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@rsmith1983"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/richardsmith",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://x.example/richard_smith70",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://x.example/richard.smith"
+  ],
+  "relatives": [
+   "https://facebook.example/smiths1989",
+   "https://facebook.example/smitht",
+   "https://facebook.example/melaniesmith1966"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, middle_name, relative"
+}

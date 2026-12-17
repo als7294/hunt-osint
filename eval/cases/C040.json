@@ -1,0 +1,282 @@
+{
+ "id": "C040",
+ "kind": "match",
+ "person": "P040",
+ "typed": {
+  "names": [
+   "Angela Bailey",
+   "Angela Michelle Bailey"
+  ],
+  "dob": "2008-08-03",
+  "city": "Billings, MT",
+  "handles": [],
+  "emails": [
+   "angelabaileygfib3@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cbailey",
+   "site": "facebook",
+   "handle": "cbailey",
+   "name": "Christopher Bailey",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 585,
+   "posts": [
+    {
+     "posted_at": "2026-08-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/angela_bailey"
+   ]
+  },
+  {
+   "url": "https://facebook.example/victoria_bailey",
+   "site": "facebook",
+   "handle": "victoria_bailey",
+   "name": "Victoria Bailey",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 771,
+   "posts": [
+    {
+     "posted_at": "2026-08-25",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2026-07-29",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Sunday in New Orleans"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/angela_bailey"
+   ]
+  },
+  {
+   "url": "https://instagram.example/angela_bailey",
+   "site": "instagram",
+   "handle": "angela_bailey",
+   "name": "Angela Bailey",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": "September 3",
+   "private": false,
+   "followers": 185,
+   "posts": [
+    {
+     "posted_at": "2026-05-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/angela.bailey1996",
+   "site": "x",
+   "handle": "angela.bailey1996",
+   "name": "Angela Dorian Bailey",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 221,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "New spot in Billings, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/angela_bailey",
+   "site": "facebook",
+   "handle": "angela_bailey",
+   "name": "Angela Bailey",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": "August 3",
+   "private": false,
+   "followers": 466,
+   "posts": [
+    {
+     "posted_at": "2026-10-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-03",
+     "text": "Dinner with Christopher Bailey"
+    },
+    {
+     "posted_at": "2025-08-03",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-03",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cbailey",
+    "https://facebook.example/victoria_bailey",
+    "https://facebook.example/lbailey9"
+   ]
+  },
+  {
+   "url": "https://instagram.example/angelabailey1981",
+   "site": "instagram",
+   "handle": "angelabailey1981",
+   "name": "Angela Bailey",
+   "bio": "16 y/o · Billings",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 534,
+   "posts": [
+    {
+     "posted_at": "2026-09-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-26",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-21",
+     "text": "New spot in Billings, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/lbailey9",
+   "site": "facebook",
+   "handle": "lbailey9",
+   "name": "Larry Bailey",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 318,
+   "posts": [
+    {
+     "posted_at": "2026-10-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-08-13",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/angela_bailey"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/angela_bailey",
+ "expect": {
+  "same": [
+   "https://facebook.example/angela_bailey"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/angelabailey1981",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://x.example/angela.bailey1996",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://instagram.example/angela_bailey",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/cbailey",
+   "https://facebook.example/victoria_bailey",
+   "https://facebook.example/lbailey9"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, middle_name, birthday"
+}

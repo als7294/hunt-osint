@@ -1,0 +1,42 @@
+{
+ "id": "C132",
+ "kind": "abstain",
+ "person": "P132",
+ "typed": {
+  "names": [
+   "Kevin Smith",
+   "Kevin Keith Smith"
+  ],
+  "dob": "1983-01-04",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "ksmithkdvlz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/ksmith1998",
+   "site": "instagram",
+   "handle": "ksmith1998",
+   "name": "Kevin Smith",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 38,
+   "posts": [
+    {
+     "posted_at": "2024-06-20",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

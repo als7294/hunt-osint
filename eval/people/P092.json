@@ -1,0 +1,89 @@
+{
+ "id": "P092",
+ "name": "Katherine Forbes",
+ "first": "Katherine",
+ "middle": "Denise",
+ "last": "Forbes",
+ "maiden_name": "Tucker",
+ "aliases": [
+  "Katherine D Forbes"
+ ],
+ "dob": "1947-09-05",
+ "age": 79,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "6414 Holden Valley",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2019-07-28",
+   "to": null
+  },
+  {
+   "address": "72545 Zachary Mountain Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "1998-09-09",
+   "to": "2019-07-28"
+  },
+  {
+   "address": "37892 Garcia Road",
+   "city": "Wilmington",
+   "state": "DE",
+   "from": "1977-02-09",
+   "to": "1998-09-09"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kendra Forbes",
+   "relation": "cousin",
+   "age": 37,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Monica Forbes",
+   "relation": "brother",
+   "age": 28,
+   "city": "San Jose",
+   "state": "CA"
+  },
+  {
+   "name": "James Forbes",
+   "relation": "spouse",
+   "age": 19,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Skyler Forbes",
+   "relation": "sister",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Kathleen Forbes",
+   "relation": "son",
+   "age": 32,
+   "city": "Bridgeport",
+   "state": "CT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bowman-Espinoza",
+   "title": "Fitness Trainer",
+   "from": "2026-11-23",
+   "to": null
+  }
+ ],
+ "emails": [
+  "katherineforbesrp93j@mail.example"
+ ],
+ "phones": [
+  "+16089459164"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

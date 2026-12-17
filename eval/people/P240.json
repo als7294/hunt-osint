@@ -1,0 +1,89 @@
+{
+ "id": "P240",
+ "name": "Scott Sexton",
+ "first": "Scott",
+ "middle": "Sean",
+ "last": "Sexton",
+ "maiden_name": null,
+ "aliases": [
+  "Scott S Sexton"
+ ],
+ "dob": "1992-01-22",
+ "age": 34,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "583 Ruiz Meadow Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2025-04-07",
+   "to": null
+  },
+  {
+   "address": "101 Hall Garden",
+   "city": "Billings",
+   "state": "MT",
+   "from": "2009-02-28",
+   "to": "2025-04-07"
+  },
+  {
+   "address": "422 Baker Ridge",
+   "city": "Wichita",
+   "state": "KS",
+   "from": "2008-10-07",
+   "to": "2009-02-28"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Rebecca Sexton",
+   "relation": "daughter",
+   "age": 37,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Erica Sexton",
+   "relation": "son",
+   "age": 26,
+   "city": "San Jose",
+   "state": "CA"
+  },
+  {
+   "name": "Richard Sexton",
+   "relation": "father",
+   "age": 79,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Cody Sexton",
+   "relation": "mother",
+   "age": 33,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Richard Sexton",
+   "relation": "sister",
+   "age": 79,
+   "city": "Louisville",
+   "state": "KY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Powell-Brown Civic Services Inc",
+   "title": "Editor",
+   "from": "1982-10-11",
+   "to": "2024-04-19"
+  }
+ ],
+ "emails": [
+  "scott.sextonvspy8@mail.example"
+ ],
+ "phones": [
+  "+17797436924"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

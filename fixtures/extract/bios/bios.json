@@ -1,0 +1,160 @@
+{
+ "dev": [
+  {
+   "site": "instagram",
+   "bio": "Web Developer - @vellworks.shop \ud83d\udcbb\nB.C.S in Film \ud83c\udfac\nTikTok 300k+ @dorian.makes\nVolunteer @tulsafoodbank\nwww.dorianvell.example",
+   "truth": [
+    [
+     "employer",
+     "vellworks.shop"
+    ],
+    [
+     "job_title",
+     "Web Developer"
+    ],
+    [
+     "degree",
+     "B.C.S"
+    ],
+    [
+     "account",
+     "tiktok:dorian.makes"
+    ],
+    [
+     "mention",
+     "tulsafoodbank"
+    ],
+    [
+     "link",
+     "dorianvell.example"
+    ]
+   ]
+  },
+  {
+   "site": "facebook",
+   "bio": "Works at Example Moving Co.\nStudied at Example State University\nStudies Nursing at Example Community College 2022 - Present\nWent to Broken Arrow High School\nLives in Tulsa, Oklahoma\nFrom Joplin, Missouri",
+   "truth": [
+    [
+     "employer",
+     "Example Moving Co."
+    ],
+    [
+     "school",
+     "Example State University|college"
+    ],
+    [
+     "school",
+     "Example Community College|college|2022"
+    ],
+    [
+     "school",
+     "Broken Arrow High School|high school"
+    ],
+    [
+     "place",
+     "Broken Arrow|school"
+    ],
+    [
+     "place",
+     "Tulsa|lives"
+    ],
+    [
+     "place",
+     "Joplin|from"
+    ]
+   ]
+  }
+ ],
+ "heldout": [
+  {
+   "site": "instagram",
+   "bio": "\ud83d\udcf8 Photographer @ Lumen Example Studio\nBFA Photography '19\nYT: kestrelshoots | snap: kes.amaro\nAmbassador for @trailsforall\nlinktr.ee/kestrel.amaro",
+   "truth": [
+    [
+     "employer",
+     "Lumen Example Studio"
+    ],
+    [
+     "job_title",
+     "Photographer"
+    ],
+    [
+     "degree",
+     "BFA"
+    ],
+    [
+     "account",
+     "youtube:kestrelshoots"
+    ],
+    [
+     "account",
+     "snapchat:kes.amaro"
+    ],
+    [
+     "mention",
+     "trailsforall"
+    ],
+    [
+     "link",
+     "linktr.ee/kestrel.amaro"
+    ]
+   ]
+  },
+  {
+   "site": "facebook",
+   "bio": "Dental Hygienist at Example Smiles\nStudied Dental Hygiene at Example State University\nWent to Coeur d'Alene High School\nClass of 2003\nLives in Boise, Idaho",
+   "truth": [
+    [
+     "employer",
+     "Example Smiles"
+    ],
+    [
+     "job_title",
+     "Dental Hygienist"
+    ],
+    [
+     "school",
+     "Example State University|college"
+    ],
+    [
+     "school",
+     "Coeur d'Alene High School|high school"
+    ],
+    [
+     "place",
+     "Coeur d'Alene|school"
+    ],
+    [
+     "place",
+     "Boise|lives"
+    ]
+   ]
+  },
+  {
+   "site": "tiktok",
+   "bio": "CEO & founder of @erinvhfitness\nMSN, RN \ud83e\ude7a | IG @erin.vh.pb\n\ud83c\udfd3 pickleball | Plano TX",
+   "truth": [
+    [
+     "employer",
+     "erinvhfitness"
+    ],
+    [
+     "job_title",
+     "CEO & founder"
+    ],
+    [
+     "degree",
+     "MSN"
+    ],
+    [
+     "account",
+     "instagram:erin.vh.pb"
+    ],
+    [
+     "place",
+     "Plano|mentioned"
+    ]
+   ]
+  }
+ ]
+}

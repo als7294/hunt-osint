@@ -1,0 +1,94 @@
+{
+ "id": "P176",
+ "name": "Brian Jones",
+ "first": "Brian",
+ "middle": "Michael",
+ "last": "Jones",
+ "maiden_name": null,
+ "aliases": [
+  "Brian M Jones"
+ ],
+ "dob": "1989-06-29",
+ "age": 37,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "33755 Crawford Hill",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2019-06-20",
+   "to": null
+  },
+  {
+   "address": "17115 Christian Trail",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2017-12-31",
+   "to": "2019-06-20"
+  },
+  {
+   "address": "45 Hart Creek",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2015-08-23",
+   "to": "2017-12-31"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Sierra Jones",
+   "relation": "father",
+   "age": 18,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Lori Jones",
+   "relation": "brother",
+   "age": 57,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Monica Jones",
+   "relation": "spouse",
+   "age": 57,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "David Jones",
+   "relation": "daughter",
+   "age": 27,
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Gibson, Ford and Marshall LLC",
+   "title": "General Laborer",
+   "from": "2025-10-28",
+   "to": null
+  },
+  {
+   "name": "Wright-Murphy Agriculture LLC",
+   "title": "Warehouse Worker",
+   "from": "2007-07-20",
+   "to": "2013-03-23"
+  },
+  {
+   "name": "Hunter-Willis Hotels Inc",
+   "title": "Cleaner",
+   "from": "2013-03-23",
+   "to": "2025-10-28"
+  }
+ ],
+ "emails": [
+  "brian.jonesrwvvq@mail.example"
+ ],
+ "phones": [
+  "+13024639040"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

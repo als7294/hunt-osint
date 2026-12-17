@@ -1,0 +1,179 @@
+{
+ "id": "C251",
+ "kind": "note",
+ "person": "P001",
+ "typed": {
+  "names": [
+   "Frank Lucas",
+   "Frank Ronald Lucas"
+  ],
+  "dob": "1963-07-26",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "franklucaskzggq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/homebox.lucas56",
+   "site": "instagram",
+   "handle": "homebox.lucas56",
+   "name": "Frank Lucas",
+   "bio": "Family first · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": "July 26",
+   "private": false,
+   "followers": 202,
+   "posts": [
+    {
+     "posted_at": "2026-09-27",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2026-08-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Dinner with Matthew Lucas"
+    },
+    {
+     "posted_at": "2025-10-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/matthewlucas1997",
+    "https://facebook.example/lucast",
+    "https://facebook.example/manuellucas2000"
+   ]
+  },
+  {
+   "url": "https://facebook.example/matthewlucas1997",
+   "site": "facebook",
+   "handle": "matthewlucas1997",
+   "name": "Matthew Lucas",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 238,
+   "posts": [
+    {
+     "posted_at": "2025-07-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-11",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/homebox.lucas56"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lucast",
+   "site": "facebook",
+   "handle": "lucast",
+   "name": "Tommy Lucas",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 420,
+   "posts": [
+    {
+     "posted_at": "2025-12-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-18",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/homebox.lucas56"
+   ]
+  },
+  {
+   "url": "https://facebook.example/manuellucas2000",
+   "site": "facebook",
+   "handle": "manuellucas2000",
+   "name": "Manuel Lucas",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 336,
+   "posts": [
+    {
+     "posted_at": "2026-02-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-13",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/homebox.lucas56"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/homebox.lucas56"
+ ],
+ "target": "https://instagram.example/homebox.lucas56",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

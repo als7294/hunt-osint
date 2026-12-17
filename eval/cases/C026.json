@@ -1,0 +1,199 @@
+{
+ "id": "C026",
+ "kind": "match",
+ "person": "P026",
+ "typed": {
+  "names": [
+   "Courtney Arnold",
+   "Courtney Elaine Arnold",
+   "Courtney Wright"
+  ],
+  "dob": "1995-01-24",
+  "city": "Portland, OR",
+  "handles": [],
+  "emails": [
+   "courtney.arnoldte8nv@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rwright31",
+   "site": "facebook",
+   "handle": "rwright31",
+   "name": "Ruth Wright",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 466,
+   "posts": [
+    {
+     "posted_at": "2026-09-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/arnoldc91"
+   ]
+  },
+  {
+   "url": "https://facebook.example/william.arnold",
+   "site": "facebook",
+   "handle": "william.arnold",
+   "name": "William Arnold",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 107,
+   "posts": [
+    {
+     "posted_at": "2026-05-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-11",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/arnoldc91"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jaredarnold76",
+   "site": "facebook",
+   "handle": "jaredarnold76",
+   "name": "Jared Arnold",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 653,
+   "posts": [
+    {
+     "posted_at": "2026-04-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-19",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/arnoldc91"
+   ]
+  },
+  {
+   "url": "https://facebook.example/carnold",
+   "site": "facebook",
+   "handle": "carnold",
+   "name": "Courtney Arnold",
+   "bio": "16 y/o · Portland",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 798,
+   "posts": [
+    {
+     "posted_at": "2026-03-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/arnoldc91",
+   "site": "instagram",
+   "handle": "arnoldc91",
+   "name": "Courtney Arnold",
+   "bio": "Portland | Rivera Resorts Inc",
+   "location": "Portland, OR",
+   "birthday": "January 24",
+   "private": false,
+   "followers": 308,
+   "posts": [
+    {
+     "posted_at": "2026-06-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-16",
+     "text": "Dinner with William Arnold"
+    },
+    {
+     "posted_at": "2025-07-26",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2025-06-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-24",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-09-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-01-24",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/william.arnold",
+    "https://facebook.example/rwright31",
+    "https://facebook.example/jaredarnold76"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/arnoldc91",
+ "expect": {
+  "same": [
+   "https://instagram.example/arnoldc91"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/carnold",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/william.arnold",
+   "https://facebook.example/rwright31",
+   "https://facebook.example/jaredarnold76"
+  ]
+ },
+ "why": "one true instagram account; decoys: age"
+}

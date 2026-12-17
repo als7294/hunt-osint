@@ -1,0 +1,81 @@
+{
+ "id": "P172",
+ "name": "Benjamin Wilson",
+ "first": "Benjamin",
+ "middle": "Terry",
+ "last": "Wilson",
+ "maiden_name": null,
+ "aliases": [
+  "Benjamin T Wilson"
+ ],
+ "dob": "1977-08-17",
+ "age": 49,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "3566 Joshua Street",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2012-04-26",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Anthony Wilson",
+   "relation": "son",
+   "age": 18,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Daniel Wilson",
+   "relation": "mother",
+   "age": 49,
+   "city": "Tucson",
+   "state": "AZ"
+  },
+  {
+   "name": "Sarah Wilson",
+   "relation": "father",
+   "age": 40,
+   "city": "Baltimore",
+   "state": "MD"
+  },
+  {
+   "name": "Jaime Wilson",
+   "relation": "brother",
+   "age": 78,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "Rowan Wilson",
+   "relation": "aunt",
+   "age": 39,
+   "city": "Nashville",
+   "state": "TN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Shaffer",
+   "title": "HR Specialist",
+   "from": "2022-07-22",
+   "to": null
+  },
+  {
+   "name": "Jones Care Inc",
+   "title": "Recruiter",
+   "from": "2004-11-28",
+   "to": "2022-07-22"
+  }
+ ],
+ "emails": [
+  "benjamin.wilsond2j5e@mail.example"
+ ],
+ "phones": [
+  "+14477551627"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

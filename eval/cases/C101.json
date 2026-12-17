@@ -1,0 +1,251 @@
+{
+ "id": "C101",
+ "kind": "match",
+ "person": "P101",
+ "typed": {
+  "names": [
+   "Jordan Rowland"
+  ],
+  "dob": "1992-05-28",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "jordan.rowlandsnkab@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jrowland57",
+   "site": "facebook",
+   "handle": "jrowland57",
+   "name": "Jordan Rowland",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "May 28",
+   "private": false,
+   "followers": 575,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-24",
+     "text": "Dinner with Paul Rowland"
+    },
+    {
+     "posted_at": "2026-03-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-16",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-05-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/prowland36",
+    "https://facebook.example/rowlandk1978",
+    "https://facebook.example/diane_rowland1992"
+   ]
+  },
+  {
+   "url": "https://facebook.example/prowland36",
+   "site": "facebook",
+   "handle": "prowland36",
+   "name": "Paul Rowland",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 130,
+   "posts": [
+    {
+     "posted_at": "2026-06-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-23",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-09-28",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jrowland57"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jrowland52",
+   "site": "tiktok",
+   "handle": "jrowland52",
+   "name": "Jordan Rowland",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "June 28",
+   "private": false,
+   "followers": 182,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-06-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/diane_rowland1992",
+   "site": "facebook",
+   "handle": "diane_rowland1992",
+   "name": "Diane Rowland",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 286,
+   "posts": [
+    {
+     "posted_at": "2026-06-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jrowland57"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rowlandk1978",
+   "site": "facebook",
+   "handle": "rowlandk1978",
+   "name": "Kristin Rowland",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 63,
+   "posts": [
+    {
+     "posted_at": "2025-08-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jrowland57"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jordan_rowland",
+   "site": "tiktok",
+   "handle": "jordan_rowland",
+   "name": "Jordan Rowland",
+   "bio": "56 y/o · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 165,
+   "posts": [
+    {
+     "posted_at": "2026-07-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-19",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-10-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/jrowland57",
+ "expect": {
+  "same": [
+   "https://facebook.example/jrowland57"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@jordan_rowland",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://tiktok.example/@jrowland52",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/prowland36",
+   "https://facebook.example/rowlandk1978",
+   "https://facebook.example/diane_rowland1992"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, birthday"
+}

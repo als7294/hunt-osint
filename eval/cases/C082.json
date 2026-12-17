@@ -1,0 +1,214 @@
+{
+ "id": "C082",
+ "kind": "match",
+ "person": "P082",
+ "typed": {
+  "names": [
+   "Stacey Gomez",
+   "Stacey Loretta Gomez"
+  ],
+  "dob": "1952-05-03",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "sgomeztjc7o@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/louis.gomez96",
+   "site": "facebook",
+   "handle": "louis.gomez96",
+   "name": "Louis Gomez",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 338,
+   "posts": [
+    {
+     "posted_at": "2026-10-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/stacey_gomez55"
+   ]
+  },
+  {
+   "url": "https://facebook.example/catherinegomez",
+   "site": "facebook",
+   "handle": "catherinegomez",
+   "name": "Catherine Gomez",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 877,
+   "posts": [
+    {
+     "posted_at": "2026-10-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-23",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/stacey_gomez55"
+   ]
+  },
+  {
+   "url": "https://facebook.example/shelly_gomez",
+   "site": "facebook",
+   "handle": "shelly_gomez",
+   "name": "Shelly Gomez",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 708,
+   "posts": [
+    {
+     "posted_at": "2025-08-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "New spot in Los Angeles, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/stacey_gomez55"
+   ]
+  },
+  {
+   "url": "https://instagram.example/stacey_gomez55",
+   "site": "instagram",
+   "handle": "stacey_gomez55",
+   "name": "Stacey L. Gomez",
+   "bio": "Houston | Williams, Freeman and Reed Inc",
+   "location": "Houston, TX",
+   "birthday": "May 3",
+   "private": false,
+   "followers": 645,
+   "posts": [
+    {
+     "posted_at": "2026-06-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-04",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-05-03",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Dinner with Louis Gomez"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-21",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2024-12-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-05-03",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/louis.gomez96",
+    "https://facebook.example/shelly_gomez",
+    "https://facebook.example/catherinegomez"
+   ]
+  },
+  {
+   "url": "https://x.example/stacey.gomez1963",
+   "site": "x",
+   "handle": "stacey.gomez1963",
+   "name": "Stacey Gomez",
+   "bio": "45 y/o · Houston",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 844,
+   "posts": [
+    {
+     "posted_at": "2025-08-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-20",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/stacey_gomez55",
+ "expect": {
+  "same": [
+   "https://instagram.example/stacey_gomez55"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/stacey.gomez1963",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/louis.gomez96",
+   "https://facebook.example/shelly_gomez",
+   "https://facebook.example/catherinegomez"
+  ]
+ },
+ "why": "one true instagram account; decoys: age"
+}

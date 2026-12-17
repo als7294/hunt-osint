@@ -1,0 +1,287 @@
+{
+ "id": "C048",
+ "kind": "match",
+ "person": "P048",
+ "typed": {
+  "names": [
+   "Jonathan Moore"
+  ],
+  "dob": "1954-03-13",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "jonathanmoorek68sr@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jessica_moore45",
+   "site": "facebook",
+   "handle": "jessica_moore45",
+   "name": "Jessica Moore",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 731,
+   "posts": [
+    {
+     "posted_at": "2026-01-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@moorej61"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jonathan.moore42",
+   "site": "tiktok",
+   "handle": "jonathan.moore42",
+   "name": "Jonathan Moore",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": "April 13",
+   "private": false,
+   "followers": 165,
+   "posts": [
+    {
+     "posted_at": "2025-08-18",
+     "text": "New spot in Oklahoma City, would go again"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "New spot in Oklahoma City, would go again"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-10-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-04-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@moorej61",
+   "site": "tiktok",
+   "handle": "moorej61",
+   "name": "Jonathan Moore",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": "March 13",
+   "private": false,
+   "followers": 571,
+   "posts": [
+    {
+     "posted_at": "2026-08-12",
+     "text": "Dinner with Jessica Moore"
+    },
+    {
+     "posted_at": "2026-07-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Sunday in Oklahoma City"
+    },
+    {
+     "posted_at": "2025-10-31",
+     "text": "New spot in Oklahoma City, would go again"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-02-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-03-13",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jessica_moore45",
+    "https://facebook.example/rmoore1977",
+    "https://facebook.example/kelly.moore"
+   ]
+  },
+  {
+   "url": "https://instagram.example/jonathan_moore35",
+   "site": "instagram",
+   "handle": "jonathan_moore35",
+   "name": "Jonathan Moore",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 279,
+   "posts": [
+    {
+     "posted_at": "2025-09-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "Sunday in Oklahoma City"
+    },
+    {
+     "posted_at": "2024-10-03",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/kelly.moore",
+   "site": "facebook",
+   "handle": "kelly.moore",
+   "name": "Kelly Moore",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 883,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "New spot in El Paso, would go again"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-31",
+     "text": "New spot in El Paso, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@moorej61"
+   ]
+  },
+  {
+   "url": "https://x.example/jonathan.moore1996",
+   "site": "x",
+   "handle": "jonathan.moore1996",
+   "name": "Jonathan Moore",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 665,
+   "posts": [
+    {
+     "posted_at": "2026-03-10",
+     "text": "New spot in San Jose, would go again"
+    },
+    {
+     "posted_at": "2026-01-21",
+     "text": "New spot in San Jose, would go again"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-13",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "New spot in San Jose, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/rmoore1977",
+   "site": "facebook",
+   "handle": "rmoore1977",
+   "name": "Raymond Moore",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 529,
+   "posts": [
+    {
+     "posted_at": "2025-08-15",
+     "text": "New spot in Columbia, would go again"
+    },
+    {
+     "posted_at": "2025-05-22",
+     "text": "Sunday in Columbia"
+    },
+    {
+     "posted_at": "2024-07-23",
+     "text": "Sunday in Columbia"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@moorej61"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@moorej61",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@moorej61"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/jonathan.moore1996",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://tiktok.example/@jonathan.moore42",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://instagram.example/jonathan_moore35"
+  ],
+  "relatives": [
+   "https://facebook.example/jessica_moore45",
+   "https://facebook.example/rmoore1977",
+   "https://facebook.example/kelly.moore"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city, birthday, relative"
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hunt Capture</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Hunt Capture</h1>
+    <p id="state" class="state" role="status">Off</p>
+  </header>
+
+  <section id="pairing" hidden>
+    <p>Pair with Hunt on this computer. In Hunt, open <b>Browser capture</b> and copy the pairing code.</p>
+    <form id="pair-form">
+      <label for="code">Pairing code</label>
+      <input id="code" autocomplete="off" inputmode="numeric" placeholder="53211-48271953" required>
+      <button type="submit">Pair</button>
+    </form>
+  </section>
+
+  <section id="main" hidden>
+    <p id="banner" class="banner" role="note" hidden></p>
+    <label for="case">Case</label>
+    <select id="case"><option value="">Choose a case…</option></select>
+
+    <button id="toggle" class="primary" type="button" disabled>Start capturing</button>
+
+    <fieldset>
+      <legend>Capture</legend>
+      <label><input type="radio" name="mode" value="auto"> Every page view I settle on</label>
+      <label><input type="radio" name="mode" value="manual"> Only when I press Capture this</label>
+    </fieldset>
+
+    <label class="check"><input type="checkbox" id="everyview"> Screenshots on every view</label>
+    <p class="hint">Without this, screenshots start once you click Hunt Capture (or press Alt+Shift+H) in a tab. Page archives are saved either way. Chrome will ask to let Hunt Capture read all sites; it still records only the sites above, and sends only to Hunt.</p>
+
+    <div class="actions">
+      <button id="capture" type="button" title="Alt+Shift+H">Capture this</button>
+      <button id="record" type="button">Record video</button>
+    </div>
+    <label class="check"><input type="checkbox" id="pause"> Pause this tab</label>
+
+    <h2>Guided</h2>
+    <button id="next" class="primary" type="button" title="Alt+Shift+N" disabled>Next</button>
+    <p id="coverage" class="coverage" aria-live="polite"></p>
+    <p class="hint">Each press does one step: one screen down the subject's grid, then the next post on Hunt's "open these" list. Nothing repeats; Next waits until the last step is recorded.</p>
+    <p class="hint">Hunt Capture records only pages you open yourself, and sends them only to Hunt on this computer. It never records LinkedIn, Strava or Snapchat.</p>
+
+    <h2>Checklist</h2>
+    <div id="checklist"><p class="hint">Confirm the subject's accounts in Hunt to see what to open.</p></div>
+
+    <p><button id="unpair" class="link" type="button">Unpair</button></p>
+  </section>
+
+  <p id="error" class="error" role="alert" hidden></p>
+  <script src="popup.js"></script>
+</body>
+</html>

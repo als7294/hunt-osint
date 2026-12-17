@@ -1,0 +1,37 @@
+{
+ "id": "C127",
+ "kind": "abstain",
+ "person": "P127",
+ "typed": {
+  "names": [
+   "Paul Curry",
+   "Paul Daniel Curry"
+  ],
+  "dob": "1982-10-10",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "pcurryyay6j@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@paul_curry1971",
+   "site": "tiktok",
+   "handle": "paul_curry1971",
+   "name": "Paul Curry",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 51,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

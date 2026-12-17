@@ -1,0 +1,218 @@
+{
+ "id": "C067",
+ "kind": "match",
+ "person": "P067",
+ "typed": {
+  "names": [
+   "John Smith",
+   "John Joshua Smith"
+  ],
+  "dob": "2004-07-20",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "john.smithjagve@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/smitha75",
+   "site": "facebook",
+   "handle": "smitha75",
+   "name": "April Smith",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 69,
+   "posts": [
+    {
+     "posted_at": "2026-04-16",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2026-02-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-21",
+     "text": "Sunday in Memphis"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/smithj"
+   ]
+  },
+  {
+   "url": "https://facebook.example/carolyn.smith1991",
+   "site": "facebook",
+   "handle": "carolyn.smith1991",
+   "name": "Carolyn Smith",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 833,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-20",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/smithj"
+   ]
+  },
+  {
+   "url": "https://x.example/john.smith1961",
+   "site": "x",
+   "handle": "john.smith1961",
+   "name": "John Smith",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "August 20",
+   "private": false,
+   "followers": 152,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-08-20",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-20",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/smithj",
+   "site": "instagram",
+   "handle": "smithj",
+   "name": "John Smith",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "July 20",
+   "private": false,
+   "followers": 367,
+   "posts": [
+    {
+     "posted_at": "2026-07-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-12",
+     "text": "Dinner with Carolyn Smith"
+    },
+    {
+     "posted_at": "2025-09-23",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-07-20",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-16",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2024-07-20",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-06-19",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/carolyn.smith1991",
+    "https://facebook.example/smithr1992",
+    "https://facebook.example/smitha75"
+   ]
+  },
+  {
+   "url": "https://facebook.example/smithr1992",
+   "site": "facebook",
+   "handle": "smithr1992",
+   "name": "Rachel Smith",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 165,
+   "posts": [
+    {
+     "posted_at": "2026-07-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-27",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2026-01-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/smithj"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/smithj",
+ "expect": {
+  "same": [
+   "https://instagram.example/smithj"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/john.smith1961",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/carolyn.smith1991",
+   "https://facebook.example/smithr1992",
+   "https://facebook.example/smitha75"
+  ]
+ },
+ "why": "one true instagram account; decoys: birthday"
+}

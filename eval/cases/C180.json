@@ -1,0 +1,42 @@
+{
+ "id": "C180",
+ "kind": "abstain",
+ "person": "P180",
+ "typed": {
+  "names": [
+   "Michael Wilcox",
+   "Michael David Wilcox"
+  ],
+  "dob": "1998-04-26",
+  "city": "San Antonio, TX",
+  "handles": [],
+  "emails": [
+   "mwilcoxgs9n3@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@michael_wilcox28",
+   "site": "tiktok",
+   "handle": "michael_wilcox28",
+   "name": "Michael Wilcox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 17,
+   "posts": [
+    {
+     "posted_at": "2024-07-10",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

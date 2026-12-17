@@ -1,0 +1,37 @@
+{
+ "id": "C146",
+ "kind": "abstain",
+ "person": "P146",
+ "typed": {
+  "names": [
+   "Sandra Koch",
+   "Sandra Shannon Koch"
+  ],
+  "dob": "1949-03-14",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "sandrakochxf696@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/skoch30",
+   "site": "facebook",
+   "handle": "skoch30",
+   "name": "Sandra Koch",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 25,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

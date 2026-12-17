@@ -1,0 +1,78 @@
+{
+ "id": "C137",
+ "kind": "abstain",
+ "person": "P137",
+ "typed": {
+  "names": [
+   "Mark Chandler",
+   "Mark Derrick Chandler"
+  ],
+  "dob": "2006-03-04",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "markchandlerwgu2e@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@chandlerm2003",
+   "site": "tiktok",
+   "handle": "chandlerm2003",
+   "name": "Mark Chandler",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 2,
+   "posts": [
+    {
+     "posted_at": "2026-02-13",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/mchandler",
+   "site": "facebook",
+   "handle": "mchandler",
+   "name": "Mark Chandler",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 18,
+   "posts": [
+    {
+     "posted_at": "2025-05-18",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/markchandler63",
+   "site": "instagram",
+   "handle": "markchandler63",
+   "name": "Mark Chandler",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 15,
+   "posts": [
+    {
+     "posted_at": "2025-12-15",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

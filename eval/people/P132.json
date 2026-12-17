@@ -1,0 +1,80 @@
+{
+ "id": "P132",
+ "name": "Kevin Smith",
+ "first": "Kevin",
+ "middle": "Keith",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "Kevin K Smith"
+ ],
+ "dob": "1983-01-04",
+ "age": 43,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "709 Holden Island Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2011-07-25",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kimberly Smith",
+   "relation": "aunt",
+   "age": 54,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "James Smith",
+   "relation": "cousin",
+   "age": 54,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Billy Smith",
+   "relation": "sister",
+   "age": 43,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Ricky Smith",
+   "relation": "father",
+   "age": 60,
+   "city": "Charlotte",
+   "state": "NC"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Robinson, Hoffman and Johnson",
+   "title": "Marketing Specialist",
+   "from": "2023-01-11",
+   "to": null
+  },
+  {
+   "name": "Johnson-Martin Capital LLC",
+   "title": "Real Estate Agent",
+   "from": "2009-09-24",
+   "to": "2013-04-18"
+  },
+  {
+   "name": "Garrett-Ortiz Finance Inc",
+   "title": "Real Estate Agent",
+   "from": "2013-04-18",
+   "to": "2023-01-11"
+  }
+ ],
+ "emails": [
+  "ksmithkdvlz@mail.example"
+ ],
+ "phones": [
+  "+19153980996"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

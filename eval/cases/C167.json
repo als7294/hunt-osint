@@ -1,0 +1,73 @@
+{
+ "id": "C167",
+ "kind": "abstain",
+ "person": "P167",
+ "typed": {
+  "names": [
+   "Alejandro Mcdonald",
+   "Alejandro James Mcdonald"
+  ],
+  "dob": "1989-05-25",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "alejandromcdonaldqzkoz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/alejandro.mcdonald99",
+   "site": "x",
+   "handle": "alejandro.mcdonald99",
+   "name": "Alejandro Mcdonald",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 57,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/mcdonalda",
+   "site": "instagram",
+   "handle": "mcdonalda",
+   "name": "Alejandro Mcdonald",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 31,
+   "posts": [
+    {
+     "posted_at": "2026-01-19",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@mcdonalda1966",
+   "site": "tiktok",
+   "handle": "mcdonalda1966",
+   "name": "Alejandro Mcdonald",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 56,
+   "posts": [
+    {
+     "posted_at": "2026-07-10",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

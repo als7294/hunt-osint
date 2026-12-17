@@ -1,0 +1,72 @@
+{
+ "id": "P043",
+ "name": "Brady Mercado",
+ "first": "Brady",
+ "middle": null,
+ "last": "Mercado",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1974-07-17",
+ "age": 52,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "7234 Williams Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2024-10-22",
+   "to": null
+  },
+  {
+   "address": "964 Cox Spur Road",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "from": "1992-02-19",
+   "to": "2024-10-22"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Mary Mercado",
+   "relation": "sister",
+   "age": 41,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Katie Mercado",
+   "relation": "spouse",
+   "age": 45,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Nathan Mercado",
+   "relation": "aunt",
+   "age": 61,
+   "city": "Columbus",
+   "state": "OH"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Hill, Lopez and Estrada LLC",
+   "title": "Truck Driver",
+   "from": "2024-03-28",
+   "to": null
+  },
+  {
+   "name": "Mendez-Walsh Products LLC",
+   "title": "Delivery Driver",
+   "from": "1992-08-07",
+   "to": "2024-03-28"
+  }
+ ],
+ "emails": [
+  "bradymercadoy3adc@mail.example"
+ ],
+ "phones": [
+  "+14142539891"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "H014",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH014",
+ "typed": {
+  "names": [
+   "Caroline Jones",
+   "Caroline Michelle Jones"
+  ],
+  "dob": "1976-01-10",
+  "city": "Wilmington, DE",
+  "handles": [],
+  "emails": [
+   "carolinejoneswohul@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@caroline.jones",
+   "site": "tiktok",
+   "handle": "caroline.jones",
+   "name": "C. Jones",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 828,
+   "posts": [
+    {
+     "posted_at": "2026-02-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-06",
+     "text": "Sunday in Wilmington"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/albert.jones23",
+   "site": "facebook",
+   "handle": "albert.jones23",
+   "name": "Albert Jones",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 506,
+   "posts": [
+    {
+     "posted_at": "2026-05-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "Sunday in Providence"
+    },
+    {
+     "posted_at": "2025-08-18",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/carolinejones"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jjones",
+   "site": "facebook",
+   "handle": "jjones",
+   "name": "Justin Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 271,
+   "posts": [
+    {
+     "posted_at": "2026-10-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-27",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/carolinejones"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lori.jones87",
+   "site": "facebook",
+   "handle": "lori.jones87",
+   "name": "Lori Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 588,
+   "posts": [
+    {
+     "posted_at": "2026-09-18",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-01-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/carolinejones"
+   ]
+  },
+  {
+   "url": "https://instagram.example/carolinejones",
+   "site": "instagram",
+   "handle": "carolinejones",
+   "name": "C. Jones",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": "January 10",
+   "private": false,
+   "followers": 165,
+   "posts": [
+    {
+     "posted_at": "2026-01-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-24",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-03-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jjones",
+    "https://facebook.example/lori.jones87",
+    "https://facebook.example/albert.jones23"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/carolinejones",
+ "expect": {
+  "same": [
+   "https://instagram.example/carolinejones"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@caroline.jones"
+  ],
+  "relatives": [
+   "https://facebook.example/jjones",
+   "https://facebook.example/lori.jones87",
+   "https://facebook.example/albert.jones23"
+  ]
+ },
+ "why": "'C. Jones' has their birthday (January 10) and relatives among its friends: same. The other 'C. Jones' in Wilmington has only the initial and the city: not enough."
+}

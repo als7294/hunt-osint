@@ -1,0 +1,100 @@
+{
+ "id": "P196",
+ "name": "John Smith",
+ "first": "John",
+ "middle": "Jerry",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "John J Smith"
+ ],
+ "dob": "1968-09-12",
+ "age": 58,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "56044 Hale Lake Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2015-10-06",
+   "to": null
+  },
+  {
+   "address": "1111 Brown Square",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2003-12-17",
+   "to": "2015-10-06"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Francisco Smith",
+   "relation": "son",
+   "age": 33,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michelle Smith",
+   "relation": "daughter",
+   "age": 58,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Jamie Smith",
+   "relation": "spouse",
+   "age": 37,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Beth Smith",
+   "relation": "aunt",
+   "age": 52,
+   "city": "Des Moines",
+   "state": "IA"
+  },
+  {
+   "name": "Angela Smith",
+   "relation": "cousin",
+   "age": 58,
+   "city": "San Jose",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Conley",
+   "title": "Customer Service Representative",
+   "from": "2021-12-09",
+   "to": null
+  },
+  {
+   "name": "Berry, Cruz and Martinez Retail Corp",
+   "title": "Waiter/Waitress",
+   "from": "1986-09-21",
+   "to": "1994-09-22"
+  },
+  {
+   "name": "Wolfe, Allen and Hahn Hotels LLC",
+   "title": "Hotel Desk Clerk",
+   "from": "1994-09-22",
+   "to": "2002-06-25"
+  },
+  {
+   "name": "Smith-Clark Retail Inc",
+   "title": "Bartender",
+   "from": "2002-06-25",
+   "to": "2021-12-09"
+  }
+ ],
+ "emails": [
+  "johnsmitho9png@mail.example"
+ ],
+ "phones": [
+  "+12319179702"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

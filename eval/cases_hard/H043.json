@@ -1,0 +1,153 @@
+{
+ "id": "H043",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH043",
+ "typed": {
+  "names": [
+   "Kenneth Hancock",
+   "Kenneth Brian Hancock"
+  ],
+  "dob": "2006-06-02",
+  "city": "Memphis, TN",
+  "handles": [],
+  "emails": [
+   "khancockx4z6k@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/anthony.hancock",
+   "site": "facebook",
+   "handle": "anthony.hancock",
+   "name": "Anthony Hancock",
+   "bio": "Honolulu, HI",
+   "location": "Honolulu, HI",
+   "birthday": null,
+   "private": false,
+   "followers": 355,
+   "posts": [
+    {
+     "posted_at": "2025-03-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-19",
+     "text": "Sunday in Honolulu"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/khancock"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ahancock",
+   "site": "facebook",
+   "handle": "ahancock",
+   "name": "Amanda Hancock",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 160,
+   "posts": [
+    {
+     "posted_at": "2025-05-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/khancock"
+   ]
+  },
+  {
+   "url": "https://facebook.example/khancock",
+   "site": "facebook",
+   "handle": "khancock",
+   "name": "Kenneth Hancock",
+   "bio": "16 y/o · Memphis",
+   "location": "Memphis, TN",
+   "birthday": "June 2",
+   "private": false,
+   "followers": 429,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2022-06-11",
+     "text": "first post!!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ahancock",
+    "https://facebook.example/bhancock13",
+    "https://facebook.example/anthony.hancock"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bhancock13",
+   "site": "facebook",
+   "handle": "bhancock13",
+   "name": "Brad Hancock",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 373,
+   "posts": [
+    {
+     "posted_at": "2025-07-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/khancock"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/khancock",
+ "expect": {
+  "same": [
+   "https://facebook.example/khancock"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/ahancock",
+   "https://facebook.example/bhancock13",
+   "https://facebook.example/anthony.hancock"
+  ]
+ },
+ "why": "'16 y/o' on an account whose first post is over four years old; they are 20 now: the bio was written at 16. Relatives among its friends and their birthday: same, not an age rule-out."
+}

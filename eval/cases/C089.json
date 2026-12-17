@@ -1,0 +1,214 @@
+{
+ "id": "C089",
+ "kind": "match",
+ "person": "P089",
+ "typed": {
+  "names": [
+   "Morgan Wilson",
+   "Morgan Small"
+  ],
+  "dob": "1992-10-25",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "morganwilsona2h1a@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/joshuawilson",
+   "site": "facebook",
+   "handle": "joshuawilson",
+   "name": "Joshua Wilson",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 695,
+   "posts": [
+    {
+     "posted_at": "2026-05-03",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2025-05-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/morgan_wilson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gail_wilson12",
+   "site": "facebook",
+   "handle": "gail_wilson12",
+   "name": "Gail Wilson",
+   "bio": "Birmingham, AL",
+   "location": "Birmingham, AL",
+   "birthday": null,
+   "private": false,
+   "followers": 731,
+   "posts": [
+    {
+     "posted_at": "2025-03-09",
+     "text": "Sunday in Birmingham"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/morgan_wilson"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@morganwilson",
+   "site": "tiktok",
+   "handle": "morganwilson",
+   "name": "Morgan Wilson",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 245,
+   "posts": [
+    {
+     "posted_at": "2026-08-15",
+     "text": "Sunday in San Francisco"
+    },
+    {
+     "posted_at": "2026-08-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-19",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/eric.wilson76",
+   "site": "facebook",
+   "handle": "eric.wilson76",
+   "name": "Eric Wilson",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 441,
+   "posts": [
+    {
+     "posted_at": "2026-06-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-19",
+     "text": "New spot in Los Angeles, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/morgan_wilson"
+   ]
+  },
+  {
+   "url": "https://instagram.example/morgan_wilson",
+   "site": "instagram",
+   "handle": "morgan_wilson",
+   "name": "Morgan Wilson",
+   "bio": "New York | Fry, Martinez and Ford Corp",
+   "location": "New York, NY",
+   "birthday": "October 25",
+   "private": false,
+   "followers": 241,
+   "posts": [
+    {
+     "posted_at": "2026-10-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-16",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-04-21",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-10-25",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-20",
+     "text": "Dinner with Eric Wilson"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-08-26",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/eric.wilson76",
+    "https://facebook.example/joshuawilson",
+    "https://facebook.example/gail_wilson12"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/morgan_wilson",
+ "expect": {
+  "same": [
+   "https://instagram.example/morgan_wilson"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@morganwilson",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/eric.wilson76",
+   "https://facebook.example/joshuawilson",
+   "https://facebook.example/gail_wilson12"
+  ]
+ },
+ "why": "one true instagram account; decoys: city"
+}

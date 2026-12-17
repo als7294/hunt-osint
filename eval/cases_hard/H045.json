@@ -1,0 +1,153 @@
+{
+ "id": "H045",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH045",
+ "typed": {
+  "names": [
+   "Robert Lee",
+   "Robert Francisco Lee"
+  ],
+  "dob": "2006-10-17",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "rleerhlac@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/samantha_lee",
+   "site": "facebook",
+   "handle": "samantha_lee",
+   "name": "Samantha Lee",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 550,
+   "posts": [
+    {
+     "posted_at": "2026-08-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robert.lee55"
+   ]
+  },
+  {
+   "url": "https://facebook.example/barbaralee59",
+   "site": "facebook",
+   "handle": "barbaralee59",
+   "name": "Barbara Lee",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 230,
+   "posts": [
+    {
+     "posted_at": "2026-08-01",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2025-12-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robert.lee55"
+   ]
+  },
+  {
+   "url": "https://instagram.example/robert.lee55",
+   "site": "instagram",
+   "handle": "robert.lee55",
+   "name": "Robert Lee",
+   "bio": "16 y/o · Baltimore",
+   "location": "Baltimore, MD",
+   "birthday": "October 17",
+   "private": false,
+   "followers": 487,
+   "posts": [
+    {
+     "posted_at": "2026-09-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2022-07-15",
+     "text": "first post!!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/barbaralee59",
+    "https://facebook.example/samantha_lee",
+    "https://facebook.example/james.lee8"
+   ]
+  },
+  {
+   "url": "https://facebook.example/james.lee8",
+   "site": "facebook",
+   "handle": "james.lee8",
+   "name": "James Lee",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 875,
+   "posts": [
+    {
+     "posted_at": "2026-03-11",
+     "text": "Sunday in Albuquerque"
+    },
+    {
+     "posted_at": "2026-02-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robert.lee55"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/robert.lee55",
+ "expect": {
+  "same": [
+   "https://instagram.example/robert.lee55"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/barbaralee59",
+   "https://facebook.example/samantha_lee",
+   "https://facebook.example/james.lee8"
+  ]
+ },
+ "why": "'16 y/o' on an account whose first post is over four years old; they are 20 now: the bio was written at 16. Relatives among its friends and their birthday: same, not an age rule-out."
+}

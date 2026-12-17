@@ -1,0 +1,184 @@
+{
+ "id": "H001",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH001",
+ "typed": {
+  "names": [
+   "Jessica Morrison",
+   "Jessica Katherine Morrison"
+  ],
+  "dob": "1947-08-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "jessicamorrisoni725t@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jessica_morrison12",
+   "site": "facebook",
+   "handle": "jessica_morrison12",
+   "name": "Jess Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "August 3",
+   "private": false,
+   "followers": 578,
+   "posts": [
+    {
+     "posted_at": "2026-11-19",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-12-31",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-09-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cody_morrison",
+    "https://facebook.example/sarahmorrison81",
+    "https://facebook.example/jmorrison30"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cody_morrison",
+   "site": "facebook",
+   "handle": "cody_morrison",
+   "name": "Cody Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 576,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-02",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jessica_morrison12"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sarahmorrison81",
+   "site": "facebook",
+   "handle": "sarahmorrison81",
+   "name": "Sarah Morrison",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 467,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-08",
+     "text": "Sunday in Columbus"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jessica_morrison12"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jmorrison30",
+   "site": "facebook",
+   "handle": "jmorrison30",
+   "name": "Jason Morrison",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 627,
+   "posts": [
+    {
+     "posted_at": "2026-08-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-31",
+     "text": "Sunday in Nashville"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jessica_morrison12"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jessica_morrison",
+   "site": "tiktok",
+   "handle": "jessica_morrison",
+   "name": "Jessica Morrison",
+   "bio": "Laredo, TX",
+   "location": "Laredo, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 625,
+   "posts": [
+    {
+     "posted_at": "2026-05-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/jessica_morrison12",
+ "expect": {
+  "same": [
+   "https://facebook.example/jessica_morrison12"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@jessica_morrison",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/cody_morrison",
+   "https://facebook.example/sarahmorrison81",
+   "https://facebook.example/jmorrison30"
+  ]
+ },
+ "why": "'Jess Morrison' is Jessica by a common nickname, with their birthday and relatives among its friends: same. The 'Jessica Morrison' in Laredo, a city they never lived in: not same (city)."
+}

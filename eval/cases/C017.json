@@ -1,0 +1,211 @@
+{
+ "id": "C017",
+ "kind": "match",
+ "person": "P017",
+ "typed": {
+  "names": [
+   "Annette Foster",
+   "Annette Christina Foster"
+  ],
+  "dob": "1972-09-18",
+  "city": "Austin, TX",
+  "handles": [],
+  "emails": [
+   "afostersfwh4@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@annettefoster43",
+   "site": "tiktok",
+   "handle": "annettefoster43",
+   "name": "Annette Foster",
+   "bio": "Austin | Gay, Long and Cohen Inc",
+   "location": "Austin, TX",
+   "birthday": "September 18",
+   "private": false,
+   "followers": 156,
+   "posts": [
+    {
+     "posted_at": "2026-08-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-14",
+     "text": "Dinner with Traci Foster"
+    },
+    {
+     "posted_at": "2026-05-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-18",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-07-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-03",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2024-10-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-18",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-08-22",
+     "text": "Sunday in Austin"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/fostert38",
+    "https://facebook.example/cfoster1960",
+    "https://facebook.example/ruth.foster1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/fostert38",
+   "site": "facebook",
+   "handle": "fostert38",
+   "name": "Traci Foster",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 562,
+   "posts": [
+    {
+     "posted_at": "2025-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-07",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-08-02",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@annettefoster43"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cfoster1960",
+   "site": "facebook",
+   "handle": "cfoster1960",
+   "name": "Christopher Foster",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 375,
+   "posts": [
+    {
+     "posted_at": "2026-10-20",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-08-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-27",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@annettefoster43"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ruth.foster1960",
+   "site": "facebook",
+   "handle": "ruth.foster1960",
+   "name": "Ruth Foster",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 282,
+   "posts": [
+    {
+     "posted_at": "2026-03-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-06",
+     "text": "New spot in Oklahoma City, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@annettefoster43"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@annette_foster1988",
+   "site": "tiktok",
+   "handle": "annette_foster1988",
+   "name": "Annette Foster",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 439,
+   "posts": [
+    {
+     "posted_at": "2025-06-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2024-12-28",
+     "text": "New spot in Austin, would go again"
+    },
+    {
+     "posted_at": "2024-09-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@annettefoster43",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@annettefoster43"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@annette_foster1988"
+  ],
+  "relatives": [
+   "https://facebook.example/fostert38",
+   "https://facebook.example/cfoster1960",
+   "https://facebook.example/ruth.foster1960"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative"
+}

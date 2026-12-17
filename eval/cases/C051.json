@@ -1,0 +1,244 @@
+{
+ "id": "C051",
+ "kind": "match",
+ "person": "P051",
+ "typed": {
+  "names": [
+   "Pamela Mack",
+   "Pamela Jennifer Mack"
+  ],
+  "dob": "1997-02-20",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "pamela.mackbt0v1@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tommy_mack",
+   "site": "facebook",
+   "handle": "tommy_mack",
+   "name": "Tommy Mack",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 582,
+   "posts": [
+    {
+     "posted_at": "2026-05-12",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-11-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mackp40"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mackc",
+   "site": "facebook",
+   "handle": "mackc",
+   "name": "Cassandra Mack",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 399,
+   "posts": [
+    {
+     "posted_at": "2025-07-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "Sunday in Washington"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mackp40"
+   ]
+  },
+  {
+   "url": "https://facebook.example/pmack46",
+   "site": "facebook",
+   "handle": "pmack46",
+   "name": "Pamela Mack",
+   "bio": "16 y/o · Chicago",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 669,
+   "posts": [
+    {
+     "posted_at": "2026-05-17",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2026-03-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/mackp16",
+   "site": "facebook",
+   "handle": "mackp16",
+   "name": "Pamela Mack",
+   "bio": "Jackson, MS",
+   "location": "Jackson, MS",
+   "birthday": null,
+   "private": false,
+   "followers": 325,
+   "posts": [
+    {
+     "posted_at": "2026-01-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-19",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@mackp40",
+   "site": "tiktok",
+   "handle": "mackp40",
+   "name": "Pamela J. Mack",
+   "bio": "Family first · Chicago",
+   "location": "Chicago, IL",
+   "birthday": "February 20",
+   "private": false,
+   "followers": 768,
+   "posts": [
+    {
+     "posted_at": "2026-10-31",
+     "text": "Dinner with Cassandra Mack"
+    },
+    {
+     "posted_at": "2026-08-25",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2026-06-17",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2026-05-29",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2026-04-13",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-07-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-06",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-20",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-02-20",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mackc",
+    "https://facebook.example/mackk1962",
+    "https://facebook.example/tommy_mack"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mackk1962",
+   "site": "facebook",
+   "handle": "mackk1962",
+   "name": "Kimberly Mack",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 337,
+   "posts": [
+    {
+     "posted_at": "2026-05-23",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2026-04-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mackp40"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@mackp40",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@mackp40"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/pmack46",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://facebook.example/mackp16",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mackc",
+   "https://facebook.example/mackk1962",
+   "https://facebook.example/tommy_mack"
+  ]
+ },
+ "why": "one true tiktok account; decoys: age, city"
+}

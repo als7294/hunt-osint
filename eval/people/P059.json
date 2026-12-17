@@ -1,0 +1,87 @@
+{
+ "id": "P059",
+ "name": "Tyler Galvez",
+ "first": "Tyler",
+ "middle": "Mark",
+ "last": "Galvez",
+ "maiden_name": null,
+ "aliases": [
+  "Tyler M Galvez"
+ ],
+ "dob": "1988-07-05",
+ "age": 38,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "6021 Mark Road",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2017-07-24",
+   "to": null
+  },
+  {
+   "address": "361 Blevins Mall",
+   "city": "Manchester",
+   "state": "NH",
+   "from": "2014-12-09",
+   "to": "2017-07-24"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "John Galvez",
+   "relation": "aunt",
+   "age": 53,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Lisa Galvez",
+   "relation": "sister",
+   "age": 23,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Stephanie Galvez",
+   "relation": "father",
+   "age": 18,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Susan Galvez",
+   "relation": "son",
+   "age": 64,
+   "city": "Miami",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Hayes, Collins and Moody",
+   "title": "Truck Driver",
+   "from": "2024-09-04",
+   "to": null
+  },
+  {
+   "name": "Barrett-Wilkerson Trading Corp",
+   "title": "Warehouse Worker",
+   "from": "2006-07-15",
+   "to": "2012-05-14"
+  },
+  {
+   "name": "Evans-Armstrong Industries Inc",
+   "title": "Delivery Driver",
+   "from": "2012-05-14",
+   "to": "2024-09-04"
+  }
+ ],
+ "emails": [
+  "tylergalvezfjqdp@mail.example"
+ ],
+ "phones": [
+  "+18189615432"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

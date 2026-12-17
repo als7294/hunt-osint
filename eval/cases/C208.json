@@ -1,0 +1,72 @@
+{
+ "id": "C208",
+ "kind": "next",
+ "person": "P208",
+ "typed": {
+  "names": [
+   "Abigail Davies",
+   "Abigail Monique Davies",
+   "Abigail Aguilar"
+  ],
+  "dob": "1960-01-04",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "home@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/daviesj1964",
+   "site": "facebook",
+   "handle": "daviesj1964",
+   "name": "Jay Davies",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 680,
+   "posts": [
+    {
+     "posted_at": "2026-01-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "New spot in Columbia, would go again"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/galvezb64",
+    "https://instagram.example/matthew_pierce48",
+    "https://instagram.example/zachary_simpson49",
+    "https://instagram.example/donnawhite1974",
+    "https://instagram.example/cfritz16",
+    "https://instagram.example/emily.gregory1963"
+   ]
+  }
+ ],
+ "tried": [
+  "Abigail Davies Houston",
+  "home@mail.example",
+  "Jay Davies Columbia"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/daviesj1964",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

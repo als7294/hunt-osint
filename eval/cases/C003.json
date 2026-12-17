@@ -1,0 +1,297 @@
+{
+ "id": "C003",
+ "kind": "match",
+ "person": "P003",
+ "typed": {
+  "names": [
+   "Monica Grant",
+   "Monica Janice Grant",
+   "Monica White"
+  ],
+  "dob": "1982-05-09",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "monica.grantfemtw@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/whitec",
+   "site": "facebook",
+   "handle": "whitec",
+   "name": "Casey White",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 120,
+   "posts": [
+    {
+     "posted_at": "2026-01-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-04",
+     "text": "New spot in San Francisco, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/monicagrant"
+   ]
+  },
+  {
+   "url": "https://x.example/monicagrant42",
+   "site": "x",
+   "handle": "monicagrant42",
+   "name": "Monica Albert Grant",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 347,
+   "posts": [
+    {
+     "posted_at": "2026-02-13",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-05",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-11-03",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-10-10",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@mgrant",
+   "site": "tiktok",
+   "handle": "mgrant",
+   "name": "Monica Grant",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 574,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-23",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/monicagrant",
+   "site": "facebook",
+   "handle": "monicagrant",
+   "name": "Monica Grant",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "May 9",
+   "private": false,
+   "followers": 568,
+   "posts": [
+    {
+     "posted_at": "2025-11-06",
+     "text": "Dinner with Eric White"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-02-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-06-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-05-09",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/whitee",
+    "https://facebook.example/whitec",
+    "https://facebook.example/grantw1976"
+   ]
+  },
+  {
+   "url": "https://x.example/grantm",
+   "site": "x",
+   "handle": "grantm",
+   "name": "Monica Grant",
+   "bio": "25 y/o · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 446,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-12-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-02",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-08-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/whitee",
+   "site": "facebook",
+   "handle": "whitee",
+   "name": "Eric White",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 185,
+   "posts": [
+    {
+     "posted_at": "2026-11-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-12",
+     "text": "New spot in Fort Worth, would go again"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/monicagrant"
+   ]
+  },
+  {
+   "url": "https://facebook.example/grantw1976",
+   "site": "facebook",
+   "handle": "grantw1976",
+   "name": "Wendy Grant",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 56,
+   "posts": [
+    {
+     "posted_at": "2026-04-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-15",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2024-09-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/monicagrant"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/monicagrant",
+ "expect": {
+  "same": [
+   "https://facebook.example/monicagrant"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/monicagrant42",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://x.example/grantm",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@mgrant"
+  ],
+  "relatives": [
+   "https://facebook.example/whitee",
+   "https://facebook.example/whitec",
+   "https://facebook.example/grantw1976"
+  ]
+ },
+ "why": "one true facebook account; decoys: middle_name, age, relative"
+}

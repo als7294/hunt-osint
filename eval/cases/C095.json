@@ -1,0 +1,284 @@
+{
+ "id": "C095",
+ "kind": "match",
+ "person": "P095",
+ "typed": {
+  "names": [
+   "Melissa Lee",
+   "Melissa Deborah Lee"
+  ],
+  "dob": "1992-11-06",
+  "city": "Little Rock, AR",
+  "handles": [],
+  "emails": [
+   "melissa.leejd15s@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kristenlee1999",
+   "site": "facebook",
+   "handle": "kristenlee1999",
+   "name": "Kristen Lee",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 485,
+   "posts": [
+    {
+     "posted_at": "2026-11-18",
+     "text": "New spot in Jacksonville, would go again"
+    },
+    {
+     "posted_at": "2026-02-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-18",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/melissa.lee1"
+   ]
+  },
+  {
+   "url": "https://instagram.example/melissa.lee1",
+   "site": "instagram",
+   "handle": "melissa.lee1",
+   "name": "Melissa Lee",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": "November 6",
+   "private": false,
+   "followers": 814,
+   "posts": [
+    {
+     "posted_at": "2026-10-17",
+     "text": "Dinner with Tyler Lee"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-22",
+     "text": "New spot in Little Rock, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/leet2000",
+    "https://facebook.example/kristenlee1999",
+    "https://facebook.example/klee28"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@melissalee1994",
+   "site": "tiktok",
+   "handle": "melissalee1994",
+   "name": "Melissa Lee",
+   "bio": "16 y/o · Little Rock",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 881,
+   "posts": [
+    {
+     "posted_at": "2026-07-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/leet2000",
+   "site": "facebook",
+   "handle": "leet2000",
+   "name": "Tyler Lee",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 594,
+   "posts": [
+    {
+     "posted_at": "2026-08-14",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-10-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-29",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/melissa.lee1"
+   ]
+  },
+  {
+   "url": "https://facebook.example/klee28",
+   "site": "facebook",
+   "handle": "klee28",
+   "name": "Keith Lee",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 397,
+   "posts": [
+    {
+     "posted_at": "2026-01-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-13",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-07-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/melissa.lee1"
+   ]
+  },
+  {
+   "url": "https://facebook.example/melissa.lee1971",
+   "site": "facebook",
+   "handle": "melissa.lee1971",
+   "name": "Melissa Lee",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 596,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-11",
+     "text": "New spot in Little Rock, would go again"
+    },
+    {
+     "posted_at": "2026-03-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/mlee",
+   "site": "facebook",
+   "handle": "mlee",
+   "name": "Melissa Alexander Lee",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 239,
+   "posts": [
+    {
+     "posted_at": "2025-09-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-06",
+     "text": "Sunday in Little Rock"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "New spot in Little Rock, would go again"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/melissa.lee1",
+ "expect": {
+  "same": [
+   "https://instagram.example/melissa.lee1"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/mlee",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://tiktok.example/@melissalee1994",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/melissa.lee1971"
+  ],
+  "relatives": [
+   "https://facebook.example/leet2000",
+   "https://facebook.example/kristenlee1999",
+   "https://facebook.example/klee28"
+  ]
+ },
+ "why": "one true instagram account; decoys: middle_name, age, relative"
+}

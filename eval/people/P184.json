@@ -1,0 +1,87 @@
+{
+ "id": "P184",
+ "name": "Joseph Valencia",
+ "first": "Joseph",
+ "middle": null,
+ "last": "Valencia",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2006-05-07",
+ "age": 20,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "807 Anthony Common",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2019-03-20",
+   "to": null
+  },
+  {
+   "address": "1174 Hart Drive",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2016-01-04",
+   "to": "2019-03-20"
+  },
+  {
+   "address": "89687 Alvarado Point",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2013-09-08",
+   "to": "2016-01-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Traci Valencia",
+   "relation": "aunt",
+   "age": 50,
+   "city": "Milwaukee",
+   "state": "WI"
+  },
+  {
+   "name": "Jimmy Valencia",
+   "relation": "cousin",
+   "age": 39,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Lauren Valencia",
+   "relation": "brother",
+   "age": 39,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Lena Valencia",
+   "relation": "father",
+   "age": 71,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Justin Valencia",
+   "relation": "sister",
+   "age": 47,
+   "city": "Burlington",
+   "state": "VT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Peterson-Russell Inc",
+   "title": "Cashier",
+   "from": "2024-06-05",
+   "to": null
+  }
+ ],
+ "emails": [
+  "jvalenciavnmef@mail.example"
+ ],
+ "phones": [
+  "+18056300390"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

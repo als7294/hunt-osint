@@ -1,0 +1,89 @@
+{
+ "id": "P237",
+ "name": "Brenda Turner",
+ "first": "Brenda",
+ "middle": "Jessica",
+ "last": "Turner",
+ "maiden_name": null,
+ "aliases": [
+  "Brenda J Turner"
+ ],
+ "dob": "1948-05-04",
+ "age": 78,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "256 Oconnell Highway",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2008-03-05",
+   "to": null
+  },
+  {
+   "address": "91244 Maria Knoll",
+   "city": "Boston",
+   "state": "MA",
+   "from": "1976-07-11",
+   "to": "2008-03-05"
+  },
+  {
+   "address": "705 Denise Run",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "1976-05-22",
+   "to": "1976-07-11"
+  },
+  {
+   "address": "900 Byrd Mount",
+   "city": "Birmingham",
+   "state": "AL",
+   "from": "1974-08-18",
+   "to": "1976-05-22"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Teresa Turner",
+   "relation": "brother",
+   "age": 31,
+   "city": "Little Rock",
+   "state": "AR"
+  },
+  {
+   "name": "Denise Turner",
+   "relation": "cousin",
+   "age": 38,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Sandra Turner",
+   "relation": "daughter",
+   "age": 40,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Monica Turner",
+   "relation": "sister",
+   "age": 28,
+   "city": "San Jose",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Daugherty, Vaughan and Clarke Markets",
+   "title": "Waiter/Waitress",
+   "from": "1993-11-07",
+   "to": "2003-06-22"
+  }
+ ],
+ "emails": [
+  "brenda.turnere5yuz@mail.example"
+ ],
+ "phones": [
+  "+13185977556"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

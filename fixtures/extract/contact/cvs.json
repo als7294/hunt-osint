@@ -1,0 +1,29 @@
+{"_": "Made-up résumés (no real people), each also saved as a PDF by scripts/extract_bench.py --contact (cv_<split>_<n>.pdf). truth: name, email, phone (E.164), employers [org, from, to] (to null = present), schools [name, from, to].",
+ "dev": [
+  {"text": "Dana R. Whitfield\nOrlando, FL | (407) 555-0188 | dana.whitfield@mail.example | linkedin.com/in/danawhitfield\n\nPROFESSIONAL EXPERIENCE\nSenior Claims Adjuster, Coastal Mutual Insurance — March 2021 – Present\n- Handle 60+ property claims a month\nClaims Adjuster, Bayline Insurance Group — June 2016 – February 2021\n- Field inspections across Central Florida\n\nEDUCATION\nUniversity of Central Florida — B.S. Finance, 2012 – 2016\nWinter Park High School, Winter Park, FL — Class of 2012\n\nSKILLS\nXactimate, customer service",
+   "truth": {"name": "Dana R. Whitfield", "email": "dana.whitfield@mail.example", "phone": "+14075550188",
+            "employers": [["Coastal Mutual Insurance", "2021", null], ["Bayline Insurance Group", "2016", "2021"]],
+            "schools": [["University of Central Florida", "2012", "2016"], ["Winter Park High School", null, "2012"]]}},
+  {"text": "MARCUS T. BELL\nmarcus.bell88@gmail.com · 312-555-0142 · Chicago, IL\n\nWork History\nLakeview Logistics | Chicago, IL | 2019 - Present\nWarehouse Supervisor\nFreshway Markets | Evanston, IL | 2015 - 2019\nStock Associate\n\nEducation\nOakton Community College | 2013 - 2015\nAssociate of Applied Science, Supply Chain",
+   "truth": {"name": "Marcus T. Bell", "email": "marcus.bell88@gmail.com", "phone": "+13125550142",
+            "employers": [["Lakeview Logistics", "2019", null], ["Freshway Markets", "2015", "2019"]],
+            "schools": [["Oakton Community College", "2013", "2015"]]}},
+  {"text": "Priya Natarajan\nAustin, TX\npriya.n@devmail.example\n(512) 555-0109\n\nExperience\n\nSoftware Engineer\nBright Pixel Studio, Austin, TX\nAugust 2022 – Present\n\nJunior Developer\nRedline Apps Inc.\nJan 2020 – July 2022\n\nEducation\n\nB.S. Computer Science\nTexas State University\n2016 – 2020",
+   "truth": {"name": "Priya Natarajan", "email": "priya.n@devmail.example", "phone": "+15125550109",
+            "employers": [["Bright Pixel Studio", "2022", null], ["Redline Apps Inc.", "2020", "2022"]],
+            "schools": [["Texas State University", "2016", "2020"]]}}
+ ],
+ "heldout": [
+  {"text": "Elena Sokolova, RN\nTampa, Florida • esokolova.rn@mail.example • 813.555.0166\n\nCLINICAL EXPERIENCE\nTampa General Hospital — Registered Nurse, ICU (2018–present)\nSt. Joseph's Hospital — Patient Care Technician (2014–2018)\n\nEDUCATION\nUniversity of South Florida, BSN, 2014–2018\nHillsborough High School, 2010–2014",
+   "truth": {"name": "Elena Sokolova", "email": "esokolova.rn@mail.example", "phone": "+18135550166",
+            "employers": [["Tampa General Hospital", "2018", null], ["St. Joseph's Hospital", "2014", "2018"]],
+            "schools": [["University of South Florida", "2014", "2018"], ["Hillsborough High School", "2010", "2014"]]}},
+  {"text": "JAMES O'CONNOR\nPhone: (617) 555-0123   Email: j.oconnor.work@mail.example\nBoston, MA 02118\n\nEMPLOYMENT\nHarbor Freight Movers, Boston, MA\nDriver / Mover, May 2017 to Present\nCityline Couriers, Cambridge, MA\nCourier, Sept 2013 to April 2017\n\nEDUCATION\nBunker Hill Community College, 2011 to 2013",
+   "truth": {"name": "James O'Connor", "email": "j.oconnor.work@mail.example", "phone": "+16175550123",
+            "employers": [["Harbor Freight Movers", "2017", null], ["Cityline Couriers", "2013", "2017"]],
+            "schools": [["Bunker Hill Community College", "2011", "2013"]]}},
+  {"text": "Tomás Herrera\nSan Diego, CA · tomas.herrera.design@mail.example · +1 619 555 0175 · tomasherrera.design\n\nExperience\nArt Director at Northwind Creative (2020 – now)\nGraphic Designer at Sol Print Co. (2016 – 2020)\n\nEducation\nSan Diego State University – BFA Graphic Design (2012 – 2016)",
+   "truth": {"name": "Tomás Herrera", "email": "tomas.herrera.design@mail.example", "phone": "+16195550175",
+            "employers": [["Northwind Creative", "2020", null], ["Sol Print Co.", "2016", "2020"]],
+            "schools": [["San Diego State University", "2012", "2016"]]}}
+ ]}

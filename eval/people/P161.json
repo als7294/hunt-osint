@@ -1,0 +1,81 @@
+{
+ "id": "P161",
+ "name": "Emma Ho",
+ "first": "Emma",
+ "middle": "Lauren",
+ "last": "Ho",
+ "maiden_name": null,
+ "aliases": [
+  "Emma L Ho"
+ ],
+ "dob": "1989-09-16",
+ "age": 37,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "70384 Judy Avenue",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "2012-06-11",
+   "to": null
+  },
+  {
+   "address": "94687 Roberts Spring Road",
+   "city": "Fargo",
+   "state": "ND",
+   "from": "2006-10-18",
+   "to": "2012-06-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Bradley Ho",
+   "relation": "cousin",
+   "age": 31,
+   "city": "Detroit",
+   "state": "MI"
+  },
+  {
+   "name": "Justin Ho",
+   "relation": "daughter",
+   "age": 69,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Kenneth Ho",
+   "relation": "aunt",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Norman Ho",
+   "relation": "sister",
+   "age": 55,
+   "city": "Indianapolis",
+   "state": "IN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Newman Corp",
+   "title": "Writer",
+   "from": "2024-11-11",
+   "to": null
+  },
+  {
+   "name": "Walker, Rivera and Lewis Media Inc",
+   "title": "Translator",
+   "from": "2012-06-22",
+   "to": "2024-11-11"
+  }
+ ],
+ "emails": [
+  "emmahoho1kg@mail.example"
+ ],
+ "phones": [
+  "+15106266374"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

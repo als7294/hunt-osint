@@ -1,0 +1,74 @@
+{
+ "id": "P220",
+ "name": "David Combs",
+ "first": "David",
+ "middle": "Charles",
+ "last": "Combs",
+ "maiden_name": null,
+ "aliases": [
+  "David C Combs"
+ ],
+ "dob": "1967-02-18",
+ "age": 59,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "55093 Alison Fork Road",
+   "city": "Honolulu",
+   "state": "HI",
+   "from": "2013-04-20",
+   "to": null
+  },
+  {
+   "address": "695 Nicole Port Road",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "1992-12-08",
+   "to": "2013-04-20"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "James Combs",
+   "relation": "brother",
+   "age": 46,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Jesse Combs",
+   "relation": "son",
+   "age": 62,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Jessica Combs",
+   "relation": "spouse",
+   "age": 29,
+   "city": "Miami",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Kelley-Fisher LLC",
+   "title": "Construction Worker",
+   "from": "2020-03-10",
+   "to": null
+  },
+  {
+   "name": "Rosales, Cisneros and Shea Hotels LLC",
+   "title": "Cleaner",
+   "from": "1985-09-22",
+   "to": "2020-03-10"
+  }
+ ],
+ "emails": [
+  "dcombszgw6i@mail.example"
+ ],
+ "phones": [
+  "+17075484337"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

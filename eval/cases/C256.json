@@ -1,0 +1,163 @@
+{
+ "id": "C256",
+ "kind": "note",
+ "person": "P006",
+ "typed": {
+  "names": [
+   "Glenda Lopez",
+   "Glenda Webster"
+  ],
+  "dob": "1979-04-05",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "glendalopezx2ew6@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/glopez",
+   "site": "instagram",
+   "handle": "glopez",
+   "name": "Glenda Lopez",
+   "bio": "Los Angeles | Lee-Hamilton Inc",
+   "location": "Los Angeles, CA",
+   "birthday": "April 5",
+   "private": false,
+   "followers": 135,
+   "posts": [
+    {
+     "posted_at": "2026-10-28",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2026-10-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-28",
+     "text": "Dinner with Shane Lopez"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-04-05",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lopezs97",
+    "https://facebook.example/michael.webster10",
+    "https://facebook.example/dlopez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lopezs97",
+   "site": "facebook",
+   "handle": "lopezs97",
+   "name": "Shane Lopez",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 549,
+   "posts": [
+    {
+     "posted_at": "2026-11-01",
+     "text": "New spot in Anchorage, would go again"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-14",
+     "text": "Sunday in Anchorage"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/glopez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.webster10",
+   "site": "facebook",
+   "handle": "michael.webster10",
+   "name": "Michael Webster",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 261,
+   "posts": [
+    {
+     "posted_at": "2026-10-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "Sunday in Atlanta"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/glopez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/dlopez",
+   "site": "facebook",
+   "handle": "dlopez",
+   "name": "Dakota Lopez",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 820,
+   "posts": [
+    {
+     "posted_at": "2026-09-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-07",
+     "text": "Sunday in Fargo"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/glopez"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/glopez"
+ ],
+ "target": "https://instagram.example/glopez",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

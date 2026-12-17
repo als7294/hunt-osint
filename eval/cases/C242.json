@@ -1,0 +1,167 @@
+{
+ "id": "C242",
+ "kind": "note",
+ "person": "P242",
+ "typed": {
+  "names": [
+   "James Roberts",
+   "James Jason Roberts"
+  ],
+  "dob": "1996-05-28",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "jrobertsq8wbe@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@robertsj1985",
+   "site": "tiktok",
+   "handle": "robertsj1985",
+   "name": "James J. Roberts",
+   "bio": "Family first · Chicago",
+   "location": "Chicago, IL",
+   "birthday": "May 28",
+   "private": false,
+   "followers": 794,
+   "posts": [
+    {
+     "posted_at": "2026-07-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-27",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2026-05-10",
+     "text": "Dinner with Melissa Roberts"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-02",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2024-05-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/robertsm",
+    "https://facebook.example/jenniferroberts38",
+    "https://facebook.example/christine.roberts65"
+   ]
+  },
+  {
+   "url": "https://facebook.example/robertsm",
+   "site": "facebook",
+   "handle": "robertsm",
+   "name": "Melissa Roberts",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 841,
+   "posts": [
+    {
+     "posted_at": "2026-06-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-12",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@robertsj1985"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jenniferroberts38",
+   "site": "facebook",
+   "handle": "jenniferroberts38",
+   "name": "Jennifer Roberts",
+   "bio": "Jackson, MS",
+   "location": "Jackson, MS",
+   "birthday": null,
+   "private": false,
+   "followers": 353,
+   "posts": [
+    {
+     "posted_at": "2026-09-01",
+     "text": "Sunday in Jackson"
+    },
+    {
+     "posted_at": "2026-04-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-20",
+     "text": "Sunday in Jackson"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@robertsj1985"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christine.roberts65",
+   "site": "facebook",
+   "handle": "christine.roberts65",
+   "name": "Christine Roberts",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 587,
+   "posts": [
+    {
+     "posted_at": "2025-07-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-02",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@robertsj1985"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://tiktok.example/@robertsj1985"
+ ],
+ "target": "https://tiktok.example/@robertsj1985",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

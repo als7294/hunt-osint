@@ -1,0 +1,75 @@
+{
+ "id": "P234",
+ "name": "David Porter",
+ "first": "David",
+ "middle": "Michael",
+ "last": "Porter",
+ "maiden_name": null,
+ "aliases": [
+  "David M Porter"
+ ],
+ "dob": "1999-09-06",
+ "age": 27,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "132 Daniel Alley",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2019-09-24",
+   "to": null
+  },
+  {
+   "address": "1603 Troy Mission Road",
+   "city": "Wichita",
+   "state": "KS",
+   "from": "2016-03-26",
+   "to": "2019-09-24"
+  },
+  {
+   "address": "2468 Michael Spring Road",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2014-04-21",
+   "to": "2016-03-26"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Karen Porter",
+   "relation": "brother",
+   "age": 19,
+   "city": "Birmingham",
+   "state": "AL"
+  },
+  {
+   "name": "Chad Porter",
+   "relation": "son",
+   "age": 18,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Jessica Porter",
+   "relation": "spouse",
+   "age": 41,
+   "city": "Boston",
+   "state": "MA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Preston, Perez and Thompson LLC",
+   "title": "Sales Manager",
+   "from": "2025-08-11",
+   "to": null
+  }
+ ],
+ "emails": [
+  "davidportermi6sp@mail.example"
+ ],
+ "phones": [
+  "+14195859161"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

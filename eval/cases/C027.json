@@ -1,0 +1,290 @@
+{
+ "id": "C027",
+ "kind": "match",
+ "person": "P027",
+ "typed": {
+  "names": [
+   "Heather Edwards",
+   "Heather Sandra Edwards"
+  ],
+  "dob": "1994-10-28",
+  "city": "Nashville, TN",
+  "handles": [],
+  "emails": [
+   "heatheredwardsqltcz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/hedwards1995",
+   "site": "facebook",
+   "handle": "hedwards1995",
+   "name": "Heather Edwards",
+   "bio": "16 y/o · Nashville",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 77,
+   "posts": [
+    {
+     "posted_at": "2026-08-31",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2024-08-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/rebekah.edwards48",
+   "site": "facebook",
+   "handle": "rebekah.edwards48",
+   "name": "Rebekah Edwards",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 182,
+   "posts": [
+    {
+     "posted_at": "2025-10-06",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-03-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-10",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@heather_edwards11"
+   ]
+  },
+  {
+   "url": "https://facebook.example/angel_edwards",
+   "site": "facebook",
+   "handle": "angel_edwards",
+   "name": "Angel Edwards",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 44,
+   "posts": [
+    {
+     "posted_at": "2025-06-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@heather_edwards11"
+   ]
+  },
+  {
+   "url": "https://facebook.example/heather_edwards",
+   "site": "facebook",
+   "handle": "heather_edwards",
+   "name": "Heather Edwards",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": "November 28",
+   "private": false,
+   "followers": 579,
+   "posts": [
+    {
+     "posted_at": "2026-08-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-28",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2025-09-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-24",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2024-11-28",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/edwardse",
+   "site": "facebook",
+   "handle": "edwardse",
+   "name": "Erika Edwards",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 416,
+   "posts": [
+    {
+     "posted_at": "2024-12-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-15",
+     "text": "New spot in Memphis, would go again"
+    },
+    {
+     "posted_at": "2024-10-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@heather_edwards11"
+   ]
+  },
+  {
+   "url": "https://facebook.example/edwardsh",
+   "site": "facebook",
+   "handle": "edwardsh",
+   "name": "Heather Edwards",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 396,
+   "posts": [
+    {
+     "posted_at": "2026-11-28",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2026-07-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-27",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@heather_edwards11",
+   "site": "tiktok",
+   "handle": "heather_edwards11",
+   "name": "Heather S. Edwards",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": "October 28",
+   "private": false,
+   "followers": 204,
+   "posts": [
+    {
+     "posted_at": "2026-08-08",
+     "text": "Dinner with Rebekah Edwards"
+    },
+    {
+     "posted_at": "2025-12-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-07-27",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Sunday in Nashville"
+    },
+    {
+     "posted_at": "2024-10-28",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-08-30",
+     "text": "New spot in Nashville, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rebekah.edwards48",
+    "https://facebook.example/angel_edwards",
+    "https://facebook.example/edwardse"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@heather_edwards11",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@heather_edwards11"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/heather_edwards",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://facebook.example/edwardsh",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://facebook.example/hedwards1995",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/rebekah.edwards48",
+   "https://facebook.example/angel_edwards",
+   "https://facebook.example/edwardse"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, city, age"
+}

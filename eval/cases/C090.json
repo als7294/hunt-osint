@@ -1,0 +1,282 @@
+{
+ "id": "C090",
+ "kind": "match",
+ "person": "P090",
+ "typed": {
+  "names": [
+   "William Baker",
+   "William Colin Baker"
+  ],
+  "dob": "2007-04-22",
+  "city": "Milwaukee, WI",
+  "handles": [],
+  "emails": [
+   "wbakerxa2pd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/patricia_baker2000",
+   "site": "facebook",
+   "handle": "patricia_baker2000",
+   "name": "Patricia Baker",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 690,
+   "posts": [
+    {
+     "posted_at": "2026-10-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/william_baker"
+   ]
+  },
+  {
+   "url": "https://x.example/william_baker81",
+   "site": "x",
+   "handle": "william_baker81",
+   "name": "William Baker",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": "May 22",
+   "private": false,
+   "followers": 178,
+   "posts": [
+    {
+     "posted_at": "2025-06-21",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2025-05-22",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-05-22",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/breanna_baker85",
+   "site": "facebook",
+   "handle": "breanna_baker85",
+   "name": "Breanna Baker",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 472,
+   "posts": [
+    {
+     "posted_at": "2026-07-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Sunday in Philadelphia"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/william_baker"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gbaker71",
+   "site": "facebook",
+   "handle": "gbaker71",
+   "name": "George Baker",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 403,
+   "posts": [
+    {
+     "posted_at": "2026-07-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-04",
+     "text": "New spot in El Paso, would go again"
+    },
+    {
+     "posted_at": "2025-05-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/william_baker"
+   ]
+  },
+  {
+   "url": "https://facebook.example/william_baker",
+   "site": "facebook",
+   "handle": "william_baker",
+   "name": "William Baker",
+   "bio": "Milwaukee | Wilkins Banking Inc",
+   "location": "Milwaukee, WI",
+   "birthday": "April 22",
+   "private": false,
+   "followers": 539,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Dinner with Breanna Baker"
+    },
+    {
+     "posted_at": "2025-09-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2025-04-22",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-18",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2024-04-22",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/breanna_baker85",
+    "https://facebook.example/patricia_baker2000",
+    "https://facebook.example/gbaker71"
+   ]
+  },
+  {
+   "url": "https://x.example/williambaker17",
+   "site": "x",
+   "handle": "williambaker17",
+   "name": "William Baker",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 672,
+   "posts": [
+    {
+     "posted_at": "2026-09-02",
+     "text": "New spot in El Paso, would go again"
+    },
+    {
+     "posted_at": "2026-01-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-27",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/williambaker7",
+   "site": "facebook",
+   "handle": "williambaker7",
+   "name": "William Baker",
+   "bio": "16 y/o · Milwaukee",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 807,
+   "posts": [
+    {
+     "posted_at": "2026-04-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/william_baker",
+ "expect": {
+  "same": [
+   "https://facebook.example/william_baker"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/williambaker7",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://x.example/william_baker81",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://x.example/williambaker17",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/breanna_baker85",
+   "https://facebook.example/patricia_baker2000",
+   "https://facebook.example/gbaker71"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, birthday, city"
+}

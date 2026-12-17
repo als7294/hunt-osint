@@ -1,0 +1,181 @@
+{
+ "id": "H020",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH020",
+ "typed": {
+  "names": [
+   "John Smith",
+   "John Joshua Smith"
+  ],
+  "dob": "2004-07-20",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "john.smithjagve@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rsmith72",
+   "site": "facebook",
+   "handle": "rsmith72",
+   "name": "Rachel Smith",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 711,
+   "posts": [
+    {
+     "posted_at": "2025-12-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-26",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2025-01-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/john.smith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/carolynsmith",
+   "site": "facebook",
+   "handle": "carolynsmith",
+   "name": "Carolyn Smith",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 204,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-06",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/john.smith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/aprilsmith",
+   "site": "facebook",
+   "handle": "aprilsmith",
+   "name": "April Smith",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 538,
+   "posts": [
+    {
+     "posted_at": "2026-05-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-15",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/john.smith"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@johnsmith",
+   "site": "tiktok",
+   "handle": "johnsmith",
+   "name": "J. Smith",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 382,
+   "posts": [
+    {
+     "posted_at": "2026-07-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/john.smith",
+   "site": "facebook",
+   "handle": "john.smith",
+   "name": "J. Smith",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "July 20",
+   "private": false,
+   "followers": 558,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/carolynsmith",
+    "https://facebook.example/rsmith72",
+    "https://facebook.example/aprilsmith"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/john.smith",
+ "expect": {
+  "same": [
+   "https://facebook.example/john.smith"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@johnsmith"
+  ],
+  "relatives": [
+   "https://facebook.example/carolynsmith",
+   "https://facebook.example/rsmith72",
+   "https://facebook.example/aprilsmith"
+  ]
+ },
+ "why": "'J. Smith' has their birthday (July 20) and relatives among its friends: same. The other 'J. Smith' in Houston has only the initial and the city: not enough."
+}

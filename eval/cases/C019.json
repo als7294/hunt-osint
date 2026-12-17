@@ -1,0 +1,244 @@
+{
+ "id": "C019",
+ "kind": "match",
+ "person": "P019",
+ "typed": {
+  "names": [
+   "Gerald Vega",
+   "Gerald Lance Vega"
+  ],
+  "dob": "1958-03-04",
+  "city": "Milwaukee, WI",
+  "handles": [],
+  "emails": [
+   "gvegamv3ua@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/vegag57",
+   "site": "facebook",
+   "handle": "vegag57",
+   "name": "Gerald Vega",
+   "bio": "46 y/o · Milwaukee",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 485,
+   "posts": [
+    {
+     "posted_at": "2026-11-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-08",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2025-11-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-18",
+     "text": "New spot in Milwaukee, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@gerald_vega2000",
+   "site": "tiktok",
+   "handle": "gerald_vega2000",
+   "name": "Gerald Vega",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": "March 4",
+   "private": false,
+   "followers": 71,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2026-07-14",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2025-11-23",
+     "text": "Dinner with Maria Vega"
+    },
+    {
+     "posted_at": "2025-08-30",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-04",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-10-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-03-04",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/maria_vega84",
+    "https://facebook.example/michael.vega15",
+    "https://facebook.example/aaron_vega54"
+   ]
+  },
+  {
+   "url": "https://facebook.example/aaron_vega54",
+   "site": "facebook",
+   "handle": "aaron_vega54",
+   "name": "Dorian Vega",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 443,
+   "posts": [
+    {
+     "posted_at": "2026-11-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-12",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@gerald_vega2000"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.vega15",
+   "site": "facebook",
+   "handle": "michael.vega15",
+   "name": "Michael Vega",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 872,
+   "posts": [
+    {
+     "posted_at": "2025-10-16",
+     "text": "Sunday in Columbus"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Sunday in Columbus"
+    },
+    {
+     "posted_at": "2025-03-07",
+     "text": "Sunday in Columbus"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@gerald_vega2000"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gvega1991",
+   "site": "facebook",
+   "handle": "gvega1991",
+   "name": "Gerald Vega",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": "April 4",
+   "private": false,
+   "followers": 54,
+   "posts": [
+    {
+     "posted_at": "2026-08-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-04-04",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/maria_vega84",
+   "site": "facebook",
+   "handle": "maria_vega84",
+   "name": "Maria Vega",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 125,
+   "posts": [
+    {
+     "posted_at": "2025-06-11",
+     "text": "New spot in San Francisco, would go again"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-30",
+     "text": "Sunday in San Francisco"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@gerald_vega2000"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@gerald_vega2000",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@gerald_vega2000"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/vegag57",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://facebook.example/gvega1991",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/maria_vega84",
+   "https://facebook.example/michael.vega15",
+   "https://facebook.example/aaron_vega54"
+  ]
+ },
+ "why": "one true tiktok account; decoys: age, birthday"
+}

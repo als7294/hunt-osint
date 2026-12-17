@@ -1,0 +1,125 @@
+{
+ "id": "H027",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH027",
+ "typed": {
+  "names": [
+   "Deanna Nelson",
+   "Deanna Brenda Nelson",
+   "Deanna Russo"
+  ],
+  "dob": "1985-08-20",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "deannanelsonbb0an@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@dnelson66",
+   "site": "tiktok",
+   "handle": "dnelson66",
+   "name": "Deanna Nelson",
+   "bio": "Salem, OR",
+   "location": "Salem, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 249,
+   "posts": [
+    {
+     "posted_at": "2026-01-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-10",
+     "text": "Sunday in Salem"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "Sunday in Salem"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/william.russo",
+   "site": "facebook",
+   "handle": "william.russo",
+   "name": "William Russo",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 837,
+   "posts": [
+    {
+     "posted_at": "2026-07-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-13",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/deanna_nelson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/deanna_nelson",
+   "site": "facebook",
+   "handle": "deanna_nelson",
+   "name": "Deanna Russo",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": "August 20",
+   "private": false,
+   "followers": 288,
+   "posts": [
+    {
+     "posted_at": "2026-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/william.russo"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/deanna_nelson",
+ "expect": {
+  "same": [
+   "https://facebook.example/deanna_nelson"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@dnelson66",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/william.russo"
+  ]
+ },
+ "why": "Her account under her maiden name Russo, her mother's side among its friends and her birthday on it: same. 'Deanna Nelson' in Salem, never lived there: not same (city)."
+}

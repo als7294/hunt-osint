@@ -1,0 +1,82 @@
+{
+ "id": "PH088",
+ "name": "Frank Lucas",
+ "first": "Frank",
+ "middle": "Ronald",
+ "last": "Lucas",
+ "maiden_name": null,
+ "aliases": [
+  "Frank R Lucas"
+ ],
+ "dob": "1963-07-26",
+ "age": 63,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "8165 Bridget Union Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2022-07-21",
+   "to": null
+  },
+  {
+   "address": "21 Tiffany Street",
+   "city": "Houston",
+   "state": "TX",
+   "from": "1987-06-23",
+   "to": "2022-07-21"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Matthew Lucas",
+   "relation": "aunt",
+   "age": 52,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Tommy Lucas",
+   "relation": "mother",
+   "age": 25,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Manuel Lucas",
+   "relation": "sister",
+   "age": 34,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Elizabeth Lucas",
+   "relation": "cousin",
+   "age": 58,
+   "city": "Manchester",
+   "state": "NH"
+  },
+  {
+   "name": "Stacey Lucas",
+   "relation": "father",
+   "age": 59,
+   "city": "Austin",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Edwards, Cooley and Garza Services",
+   "title": "Registered Nurse",
+   "from": "2011-11-19",
+   "to": "2016-11-01"
+  }
+ ],
+ "emails": [
+  "franklucaskzggq@mail.example"
+ ],
+ "phones": [
+  "+16697025923"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

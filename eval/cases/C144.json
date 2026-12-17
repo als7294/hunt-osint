@@ -1,0 +1,59 @@
+{
+ "id": "C144",
+ "kind": "abstain",
+ "person": "P144",
+ "typed": {
+  "names": [
+   "Scott Schaefer"
+  ],
+  "dob": "1961-01-01",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "scottschaeferczzv0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/scott.schaefer68",
+   "site": "instagram",
+   "handle": "scott.schaefer68",
+   "name": "Scott Schaefer",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 10,
+   "posts": [
+    {
+     "posted_at": "2024-08-11",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@scottschaefer",
+   "site": "tiktok",
+   "handle": "scottschaefer",
+   "name": "Scott Schaefer",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 16,
+   "posts": [
+    {
+     "posted_at": "2026-02-14",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "H063",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH063",
+ "typed": {
+  "names": [
+   "John Smith",
+   "John Joshua Smith"
+  ],
+  "dob": "2004-07-20",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "john.smithjagve@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/john.smith26sr",
+   "site": "facebook",
+   "handle": "john.smith26sr",
+   "name": "John Smith",
+   "bio": "Muncie, IN · proud parent & grandparent",
+   "location": "Muncie, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 334,
+   "posts": [
+    {
+     "posted_at": "2025-11-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-01",
+     "text": "Sunday in Muncie"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jsmith27"
+   ]
+  },
+  {
+   "url": "https://facebook.example/csmith",
+   "site": "facebook",
+   "handle": "csmith",
+   "name": "Carolyn Smith",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 271,
+   "posts": [
+    {
+     "posted_at": "2026-08-20",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-03-04",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-06-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jsmith27"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rsmith",
+   "site": "facebook",
+   "handle": "rsmith",
+   "name": "Rachel Smith",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 877,
+   "posts": [
+    {
+     "posted_at": "2026-07-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-27",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2025-05-20",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jsmith27"
+   ]
+  },
+  {
+   "url": "https://instagram.example/jsmith27",
+   "site": "instagram",
+   "handle": "jsmith27",
+   "name": "John Smith",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "July 20",
+   "private": false,
+   "followers": 744,
+   "posts": [
+    {
+     "posted_at": "2026-04-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-11",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2026-01-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-08",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/csmith",
+    "https://facebook.example/rsmith",
+    "https://facebook.example/john.smith26sr"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/jsmith27",
+ "expect": {
+  "same": [
+   "https://instagram.example/jsmith27"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/john.smith26sr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/csmith",
+   "https://facebook.example/rsmith",
+   "https://facebook.example/john.smith26sr"
+  ]
+ },
+ "why": "Their father has the same name, John Smith, lives in Muncie (the file says so; they never lived there) and is 48: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

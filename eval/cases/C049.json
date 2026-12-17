@@ -1,0 +1,275 @@
+{
+ "id": "C049",
+ "kind": "match",
+ "person": "P049",
+ "typed": {
+  "names": [
+   "Timothy Douglas"
+  ],
+  "dob": "1996-01-28",
+  "city": "Detroit, MI",
+  "handles": [],
+  "emails": [
+   "tdouglashdthu@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jdouglas",
+   "site": "facebook",
+   "handle": "jdouglas",
+   "name": "Jennifer Douglas",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 512,
+   "posts": [
+    {
+     "posted_at": "2026-01-14",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-10-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@douglast"
+   ]
+  },
+  {
+   "url": "https://x.example/douglast72",
+   "site": "x",
+   "handle": "douglast72",
+   "name": "Timothy Douglas",
+   "bio": "16 y/o · Detroit",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 755,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-27",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-08-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-18",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jdouglas81",
+   "site": "facebook",
+   "handle": "jdouglas81",
+   "name": "Jason Douglas",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 481,
+   "posts": [
+    {
+     "posted_at": "2026-08-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-26",
+     "text": "Sunday in Providence"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@douglast"
+   ]
+  },
+  {
+   "url": "https://facebook.example/roy_douglas26",
+   "site": "facebook",
+   "handle": "roy_douglas26",
+   "name": "Roy Douglas",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 559,
+   "posts": [
+    {
+     "posted_at": "2026-06-10",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2026-01-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@douglast"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@douglast42",
+   "site": "tiktok",
+   "handle": "douglast42",
+   "name": "Timothy Douglas",
+   "bio": "Detroit, MI",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 492,
+   "posts": [
+    {
+     "posted_at": "2025-12-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-09",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@douglast",
+   "site": "tiktok",
+   "handle": "douglast",
+   "name": "Timothy Douglas",
+   "bio": "Detroit, MI",
+   "location": "Detroit, MI",
+   "birthday": "January 28",
+   "private": false,
+   "followers": 477,
+   "posts": [
+    {
+     "posted_at": "2026-07-11",
+     "text": "Dinner with Jason Douglas"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "Sunday in Detroit"
+    },
+    {
+     "posted_at": "2026-01-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-28",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-12-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-01-28",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jdouglas81",
+    "https://facebook.example/jdouglas",
+    "https://facebook.example/roy_douglas26"
+   ]
+  },
+  {
+   "url": "https://instagram.example/timothydouglas97",
+   "site": "instagram",
+   "handle": "timothydouglas97",
+   "name": "Timothy Douglas",
+   "bio": "Detroit, MI",
+   "location": "Detroit, MI",
+   "birthday": "February 28",
+   "private": false,
+   "followers": 720,
+   "posts": [
+    {
+     "posted_at": "2026-03-08",
+     "text": "Sunday in Detroit"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-24",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-06-20",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-02-28",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-01-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-02-28",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@douglast",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@douglast"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/douglast72",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://instagram.example/timothydouglas97",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@douglast42"
+  ],
+  "relatives": [
+   "https://facebook.example/jdouglas81",
+   "https://facebook.example/jdouglas",
+   "https://facebook.example/roy_douglas26"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative, age, birthday"
+}

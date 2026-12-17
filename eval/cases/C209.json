@@ -1,0 +1,29 @@
+{
+ "id": "C209",
+ "kind": "next",
+ "person": "P209",
+ "typed": {
+  "names": [
+   "Rebecca Ballard"
+  ],
+  "dob": "1959-06-25",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "rebeccaballarde3elk@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Rebecca Ballard Baltimore"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "rebeccaballarde3elk",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

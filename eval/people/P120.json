@@ -1,0 +1,73 @@
+{
+ "id": "P120",
+ "name": "Michael Garrison",
+ "first": "Michael",
+ "middle": null,
+ "last": "Garrison",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1953-03-01",
+ "age": 73,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "2546 Nichols Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2011-07-28",
+   "to": null
+  },
+  {
+   "address": "9264 John Forge Road",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "1996-05-24",
+   "to": "2011-07-28"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Barbara Garrison",
+   "relation": "mother",
+   "age": 60,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Patricia Garrison",
+   "relation": "spouse",
+   "age": 24,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Jonathan Garrison",
+   "relation": "cousin",
+   "age": 52,
+   "city": "Columbia",
+   "state": "SC"
+  },
+  {
+   "name": "Christine Garrison",
+   "relation": "father",
+   "age": 28,
+   "city": "San Diego",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Miller-Smith Corp",
+   "title": "Administrative Assistant",
+   "from": "2023-07-03",
+   "to": null
+  }
+ ],
+ "emails": [
+  "michael.garrisonrrscy@mail.example"
+ ],
+ "phones": [
+  "+14102978457"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

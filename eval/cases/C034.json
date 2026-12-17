@@ -1,0 +1,254 @@
+{
+ "id": "C034",
+ "kind": "match",
+ "person": "P034",
+ "typed": {
+  "names": [
+   "Kenneth Hancock",
+   "Kenneth Brian Hancock"
+  ],
+  "dob": "1979-02-16",
+  "city": "Memphis, TN",
+  "handles": [],
+  "emails": [
+   "khancockx4z6k@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kenneth_hancock",
+   "site": "facebook",
+   "handle": "kenneth_hancock",
+   "name": "Kenneth Hancock",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 333,
+   "posts": [
+    {
+     "posted_at": "2026-10-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-16",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ahancock25",
+   "site": "facebook",
+   "handle": "ahancock25",
+   "name": "Anthony Hancock",
+   "bio": "Honolulu, HI",
+   "location": "Honolulu, HI",
+   "birthday": null,
+   "private": false,
+   "followers": 741,
+   "posts": [
+    {
+     "posted_at": "2026-03-27",
+     "text": "New spot in Honolulu, would go again"
+    },
+    {
+     "posted_at": "2025-09-29",
+     "text": "Sunday in Honolulu"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@kenneth.hancock"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@hancockk1975",
+   "site": "tiktok",
+   "handle": "hancockk1975",
+   "name": "Kenneth Hancock",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 219,
+   "posts": [
+    {
+     "posted_at": "2026-02-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-02-10",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2024-11-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/brad.hancock1982",
+   "site": "facebook",
+   "handle": "brad.hancock1982",
+   "name": "Brad Hancock",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 753,
+   "posts": [
+    {
+     "posted_at": "2026-04-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@kenneth.hancock"
+   ]
+  },
+  {
+   "url": "https://facebook.example/amanda_hancock",
+   "site": "facebook",
+   "handle": "amanda_hancock",
+   "name": "Amanda Hancock",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 616,
+   "posts": [
+    {
+     "posted_at": "2026-06-28",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-05-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@kenneth.hancock"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@kenneth.hancock",
+   "site": "tiktok",
+   "handle": "kenneth.hancock",
+   "name": "Kenneth Hancock",
+   "bio": "Family first · Memphis",
+   "location": "Memphis, TN",
+   "birthday": "February 16",
+   "private": false,
+   "followers": 184,
+   "posts": [
+    {
+     "posted_at": "2026-06-14",
+     "text": "New spot in Memphis, would go again"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Dinner with Amanda Hancock"
+    },
+    {
+     "posted_at": "2025-11-28",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2025-11-20",
+     "text": "New spot in Memphis, would go again"
+    },
+    {
+     "posted_at": "2025-09-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-11-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-02-16",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/amanda_hancock",
+    "https://facebook.example/brad.hancock1982",
+    "https://facebook.example/ahancock25"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@kenneth.hancock",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@kenneth.hancock"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@hancockk1975",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/kenneth_hancock"
+  ],
+  "relatives": [
+   "https://facebook.example/amanda_hancock",
+   "https://facebook.example/brad.hancock1982",
+   "https://facebook.example/ahancock25"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative, city"
+}

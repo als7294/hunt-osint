@@ -1,0 +1,28 @@
+{
+ "id": "C214",
+ "kind": "next",
+ "person": "P214",
+ "typed": {
+  "names": [
+   "Shannon Martinez",
+   "Shannon Angela Martinez"
+  ],
+  "dob": "1962-06-30",
+  "city": "Providence, RI",
+  "handles": [],
+  "emails": [
+   "shannonmartinezq6d20@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Shannon Martinez Providence",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

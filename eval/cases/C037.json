@@ -1,0 +1,202 @@
+{
+ "id": "C037",
+ "kind": "match",
+ "person": "P037",
+ "typed": {
+  "names": [
+   "Heather Newton",
+   "Heather Watkins"
+  ],
+  "dob": "1968-02-05",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "heathernewtonorq8t@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/knewton",
+   "site": "facebook",
+   "handle": "knewton",
+   "name": "Katrina Newton",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 480,
+   "posts": [
+    {
+     "posted_at": "2025-10-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/newtonh1975"
+   ]
+  },
+  {
+   "url": "https://facebook.example/heathernewton59",
+   "site": "facebook",
+   "handle": "heathernewton59",
+   "name": "Heather Newton",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 683,
+   "posts": [
+    {
+     "posted_at": "2026-08-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-20",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/newtonh1975",
+   "site": "facebook",
+   "handle": "newtonh1975",
+   "name": "Heather Newton",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": "February 5",
+   "private": false,
+   "followers": 649,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-05",
+     "text": "Dinner with Rachel Watkins"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-02-05",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rachelwatkins39",
+    "https://facebook.example/knewton",
+    "https://facebook.example/carla_newton70"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rachelwatkins39",
+   "site": "facebook",
+   "handle": "rachelwatkins39",
+   "name": "Rachel Watkins",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 802,
+   "posts": [
+    {
+     "posted_at": "2026-09-15",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-02-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/newtonh1975"
+   ]
+  },
+  {
+   "url": "https://facebook.example/carla_newton70",
+   "site": "facebook",
+   "handle": "carla_newton70",
+   "name": "Carla Newton",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 144,
+   "posts": [
+    {
+     "posted_at": "2026-05-25",
+     "text": "Sunday in Cleveland"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-16",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/newtonh1975"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/newtonh1975",
+ "expect": {
+  "same": [
+   "https://facebook.example/newtonh1975"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/heathernewton59",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/rachelwatkins39",
+   "https://facebook.example/knewton",
+   "https://facebook.example/carla_newton70"
+  ]
+ },
+ "why": "one true facebook account; decoys: city"
+}

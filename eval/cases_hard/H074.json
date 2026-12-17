@@ -1,0 +1,152 @@
+{
+ "id": "H074",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH074",
+ "typed": {
+  "names": [
+   "Judith Park"
+  ],
+  "dob": "2006-04-17",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "judithparkp81u8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jason.park55",
+   "site": "facebook",
+   "handle": "jason.park55",
+   "name": "Jason Park",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 779,
+   "posts": [
+    {
+     "posted_at": "2026-06-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-04",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/judith.park3"
+   ]
+  },
+  {
+   "url": "https://facebook.example/judith.park3",
+   "site": "facebook",
+   "handle": "judith.park3",
+   "name": "Jduith Park",
+   "bio": "Los Angelse 💯",
+   "location": "Los Angeles, CA",
+   "birthday": "April 17",
+   "private": false,
+   "followers": 860,
+   "posts": [
+    {
+     "posted_at": "2025-12-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-18",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/howard_park",
+    "https://facebook.example/jason.park55",
+    "https://facebook.example/juliepark"
+   ]
+  },
+  {
+   "url": "https://facebook.example/howard_park",
+   "site": "facebook",
+   "handle": "howard_park",
+   "name": "Howard Park",
+   "bio": "Omaha, NE",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 667,
+   "posts": [
+    {
+     "posted_at": "2026-03-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "Sunday in Omaha"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/judith.park3"
+   ]
+  },
+  {
+   "url": "https://facebook.example/juliepark",
+   "site": "facebook",
+   "handle": "juliepark",
+   "name": "Julie Park",
+   "bio": "Manchester, NH",
+   "location": "Manchester, NH",
+   "birthday": null,
+   "private": false,
+   "followers": 145,
+   "posts": [
+    {
+     "posted_at": "2026-09-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Sunday in Manchester"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/judith.park3"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/judith.park3",
+ "expect": {
+  "same": [
+   "https://facebook.example/judith.park3"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/howard_park",
+   "https://facebook.example/jason.park55",
+   "https://facebook.example/juliepark"
+  ]
+ },
+ "why": "'Jduith Park' and 'Los Angelse' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

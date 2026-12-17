@@ -1,0 +1,180 @@
+{
+ "id": "C245",
+ "kind": "note",
+ "person": "P245",
+ "typed": {
+  "names": [
+   "Lena Sanford",
+   "Lena Sandra Sanford",
+   "Lena Johnson"
+  ],
+  "dob": "1996-07-16",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "lsanfordhvodn@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@laura_sanford24",
+   "site": "tiktok",
+   "handle": "laura_sanford24",
+   "name": "Lena Sanford",
+   "bio": "San Diego | Lucas-Wright LLC",
+   "location": "San Diego, CA",
+   "birthday": "July 16",
+   "private": false,
+   "followers": 544,
+   "posts": [
+    {
+     "posted_at": "2026-03-20",
+     "text": "Dinner with Stacey Sanford"
+    },
+    {
+     "posted_at": "2026-03-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-16",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-07-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-05-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-31",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-16",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-06-28",
+     "text": "Sunday in San Diego"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ssanford",
+    "https://facebook.example/tracy.johnson1988",
+    "https://facebook.example/kristi.sanford57"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ssanford",
+   "site": "facebook",
+   "handle": "ssanford",
+   "name": "Stacey Sanford",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 165,
+   "posts": [
+    {
+     "posted_at": "2026-08-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "New spot in San Antonio, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@laura_sanford24"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tracy.johnson1988",
+   "site": "facebook",
+   "handle": "tracy.johnson1988",
+   "name": "Tracy Johnson",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 390,
+   "posts": [
+    {
+     "posted_at": "2025-12-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@laura_sanford24"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kristi.sanford57",
+   "site": "facebook",
+   "handle": "kristi.sanford57",
+   "name": "Kristi Sanford",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 720,
+   "posts": [
+    {
+     "posted_at": "2026-10-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-28",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2025-04-15",
+     "text": "New spot in Boston, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@laura_sanford24"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://tiktok.example/@laura_sanford24"
+ ],
+ "target": "https://tiktok.example/@laura_sanford24",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

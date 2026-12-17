@@ -1,0 +1,74 @@
+{
+ "id": "P174",
+ "name": "Chad Patterson",
+ "first": "Chad",
+ "middle": "Cody",
+ "last": "Patterson",
+ "maiden_name": null,
+ "aliases": [
+  "Chad C Patterson"
+ ],
+ "dob": "1980-03-04",
+ "age": 46,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "27452 Mcneil Knoll",
+   "city": "New York",
+   "state": "NY",
+   "from": "2024-01-27",
+   "to": null
+  },
+  {
+   "address": "5812 Lisa Mission Road",
+   "city": "Billings",
+   "state": "MT",
+   "from": "1999-11-20",
+   "to": "2024-01-27"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jennifer Patterson",
+   "relation": "cousin",
+   "age": 79,
+   "city": "Boise",
+   "state": "ID"
+  },
+  {
+   "name": "Jared Patterson",
+   "relation": "mother",
+   "age": 57,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Andrew Patterson",
+   "relation": "daughter",
+   "age": 18,
+   "city": "Seattle",
+   "state": "WA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Williams Group LLC",
+   "title": "Security Guard",
+   "from": "2018-02-20",
+   "to": null
+  },
+  {
+   "name": "Garrison-Luna Partners Inc",
+   "title": "Security Guard",
+   "from": "1998-06-15",
+   "to": "2018-02-20"
+  }
+ ],
+ "emails": [
+  "chad.pattersonxhpik@mail.example"
+ ],
+ "phones": [
+  "+14094065982"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

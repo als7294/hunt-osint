@@ -1,0 +1,202 @@
+{
+ "id": "C075",
+ "kind": "match",
+ "person": "P075",
+ "typed": {
+  "names": [
+   "John Tucker",
+   "John Kyle Tucker"
+  ],
+  "dob": "1951-10-13",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "john.tuckern17e3@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/john.tucker1971",
+   "site": "facebook",
+   "handle": "john.tucker1971",
+   "name": "John Tucker",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "October 13",
+   "private": false,
+   "followers": 674,
+   "posts": [
+    {
+     "posted_at": "2026-10-15",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2026-01-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Dinner with Maxwell Tucker"
+    },
+    {
+     "posted_at": "2025-10-13",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-06-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-02",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2024-10-13",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/maxwelltucker1995",
+    "https://facebook.example/reneetucker1981",
+    "https://facebook.example/christopher.tucker"
+   ]
+  },
+  {
+   "url": "https://facebook.example/maxwelltucker1995",
+   "site": "facebook",
+   "handle": "maxwelltucker1995",
+   "name": "Maxwell Tucker",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 443,
+   "posts": [
+    {
+     "posted_at": "2026-05-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/john.tucker1971"
+   ]
+  },
+  {
+   "url": "https://facebook.example/reneetucker1981",
+   "site": "facebook",
+   "handle": "reneetucker1981",
+   "name": "Renee Tucker",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 408,
+   "posts": [
+    {
+     "posted_at": "2025-03-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-31",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/john.tucker1971"
+   ]
+  },
+  {
+   "url": "https://x.example/john.tucker",
+   "site": "x",
+   "handle": "john.tucker",
+   "name": "John Tucker",
+   "bio": "51 y/o · Houston",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 805,
+   "posts": [
+    {
+     "posted_at": "2026-09-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/christopher.tucker",
+   "site": "facebook",
+   "handle": "christopher.tucker",
+   "name": "Christopher Tucker",
+   "bio": "Honolulu, HI",
+   "location": "Honolulu, HI",
+   "birthday": null,
+   "private": false,
+   "followers": 166,
+   "posts": [
+    {
+     "posted_at": "2026-03-21",
+     "text": "Sunday in Honolulu"
+    },
+    {
+     "posted_at": "2025-07-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/john.tucker1971"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/john.tucker1971",
+ "expect": {
+  "same": [
+   "https://facebook.example/john.tucker1971"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/john.tucker",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/maxwelltucker1995",
+   "https://facebook.example/reneetucker1981",
+   "https://facebook.example/christopher.tucker"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

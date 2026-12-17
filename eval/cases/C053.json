@@ -1,0 +1,287 @@
+{
+ "id": "C053",
+ "kind": "match",
+ "person": "P053",
+ "typed": {
+  "names": [
+   "Annette Robinson"
+  ],
+  "dob": "2001-10-21",
+  "city": "Albuquerque, NM",
+  "handles": [],
+  "emails": [
+   "annetterobinsonw9797@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/arobinson4",
+   "site": "instagram",
+   "handle": "arobinson4",
+   "name": "Annette Robinson",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 518,
+   "posts": [
+    {
+     "posted_at": "2026-06-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ricky.robinson1990",
+   "site": "facebook",
+   "handle": "ricky.robinson1990",
+   "name": "Ricky Robinson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 204,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-19",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@annetterobinson1978"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@annetterobinson1978",
+   "site": "tiktok",
+   "handle": "annetterobinson1978",
+   "name": "Annette Robinson",
+   "bio": "Family first · Albuquerque",
+   "location": "Albuquerque, NM",
+   "birthday": "October 21",
+   "private": false,
+   "followers": 105,
+   "posts": [
+    {
+     "posted_at": "2026-10-30",
+     "text": "Dinner with Ricky Robinson"
+    },
+    {
+     "posted_at": "2026-10-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-21",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-09-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-07",
+     "text": "Sunday in Albuquerque"
+    },
+    {
+     "posted_at": "2024-10-21",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-23",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ricky.robinson1990",
+    "https://facebook.example/stephanierobinson2001",
+    "https://facebook.example/jrobinson6"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jrobinson6",
+   "site": "facebook",
+   "handle": "jrobinson6",
+   "name": "Justin Robinson",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 177,
+   "posts": [
+    {
+     "posted_at": "2026-08-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-27",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@annetterobinson1978"
+   ]
+  },
+  {
+   "url": "https://facebook.example/stephanierobinson2001",
+   "site": "facebook",
+   "handle": "stephanierobinson2001",
+   "name": "Stephanie Robinson",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 763,
+   "posts": [
+    {
+     "posted_at": "2026-02-16",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-12-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@annetterobinson1978"
+   ]
+  },
+  {
+   "url": "https://instagram.example/robinsona",
+   "site": "instagram",
+   "handle": "robinsona",
+   "name": "Annette Robinson",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": "November 21",
+   "private": false,
+   "followers": 51,
+   "posts": [
+    {
+     "posted_at": "2026-09-18",
+     "text": "Sunday in Albuquerque"
+    },
+    {
+     "posted_at": "2026-09-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "New spot in Albuquerque, would go again"
+    },
+    {
+     "posted_at": "2025-11-21",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-21",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/annette.robinson24",
+   "site": "facebook",
+   "handle": "annette.robinson24",
+   "name": "Annette Robinson",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 69,
+   "posts": [
+    {
+     "posted_at": "2026-08-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-06-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@annetterobinson1978",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@annetterobinson1978"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/annette.robinson24",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://instagram.example/robinsona",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://instagram.example/arobinson4"
+  ],
+  "relatives": [
+   "https://facebook.example/ricky.robinson1990",
+   "https://facebook.example/stephanierobinson2001",
+   "https://facebook.example/jrobinson6"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city, relative, birthday"
+}

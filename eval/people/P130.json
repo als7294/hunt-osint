@@ -1,0 +1,82 @@
+{
+ "id": "P130",
+ "name": "George Tucker",
+ "first": "George",
+ "middle": "Bradley",
+ "last": "Tucker",
+ "maiden_name": null,
+ "aliases": [
+  "George B Tucker"
+ ],
+ "dob": "2008-05-08",
+ "age": 18,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "1324 Angelica Brook Road",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2023-07-22",
+   "to": null
+  },
+  {
+   "address": "86607 Amanda Road",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "2020-05-05",
+   "to": "2023-07-22"
+  },
+  {
+   "address": "656 Mackenzie Way",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2016-10-10",
+   "to": "2020-05-05"
+  },
+  {
+   "address": "476 Susan Island Road",
+   "city": "Fargo",
+   "state": "ND",
+   "from": "2014-06-15",
+   "to": "2016-10-10"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Melissa Tucker",
+   "relation": "brother",
+   "age": 31,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "David Tucker",
+   "relation": "mother",
+   "age": 56,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Robin Tucker",
+   "relation": "cousin",
+   "age": 40,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Rojas, Parks and Schneider",
+   "title": "Cook",
+   "from": "2026-03-28",
+   "to": null
+  }
+ ],
+ "emails": [
+  "georgetuckerpyp8s@mail.example"
+ ],
+ "phones": [
+  "+15208520732"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

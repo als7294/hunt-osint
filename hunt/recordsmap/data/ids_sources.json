@@ -1,0 +1,1130 @@
+[
+ {
+  "state": "NJ",
+  "county": null,
+  "type": "license",
+  "name": "New Jersey Consumer Affairs verification (about 50 boards)",
+  "platform": "MyLicense eGov",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number",
+   "city"
+  ],
+  "url": "https://newjersey.mylicense.com/verification/Search.aspx",
+  "how": "form",
+  "returns": "name, licence number, profession, type, status, city",
+  "verified": true,
+  "notes": "read by ids_boards",
+  "source": "https://newjersey.mylicense.com/verification/Search.aspx",
+  "checked": "2026-12-05",
+  "human_check": false,
+  "finder": "reads",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "RI",
+  "county": null,
+  "type": "license",
+  "name": "Rhode Island Health licence verification (every health profession)",
+  "platform": "MyLicense eGov",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://healthri.mylicense.com/verification/Search.aspx",
+  "how": "form",
+  "returns": "name, licence number, profession, type, status, city",
+  "verified": true,
+  "notes": "read by ids_boards",
+  "source": "https://healthri.mylicense.com/verification/Search.aspx",
+  "checked": "2026-12-05",
+  "human_check": false,
+  "finder": "reads",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "IN",
+  "county": null,
+  "type": "license",
+  "name": "Indiana PLA eVerification (every PLA board)",
+  "platform": "MyLicense eGov",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number",
+   "city"
+  ],
+  "url": "https://mylicense.in.gov/EVerification/Search.aspx",
+  "how": "form",
+  "returns": "name, licence number, profession, status, city",
+  "verified": true,
+  "notes": "reCAPTCHA on the form (probe 2026-12-05)",
+  "source": "https://mylicense.in.gov/EVerification/Search.aspx",
+  "checked": "2026-12-05",
+  "human_check": true
+ },
+ {
+  "state": "GA",
+  "county": null,
+  "type": "license",
+  "name": "Georgia Composite Medical Board verification",
+  "platform": "GL Suite Gateway",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://gateway.medicalboard.georgia.gov/verification/search.aspx",
+  "how": "form",
+  "returns": "name, licence number, status, discipline",
+  "verified": true,
+  "notes": "reCAPTCHA",
+  "source": "https://gateway.medicalboard.georgia.gov/verification/search.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "AL",
+  "county": null,
+  "type": "license",
+  "name": "Alabama Board of Medical Examiners verification",
+  "platform": "GL Suite Gateway",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://dashboard.albme.gov/Verification/search.aspx",
+  "how": "form",
+  "returns": "name, licence number, status, discipline",
+  "verified": true,
+  "notes": "roster loaded by ids_bulk (al-bme, daily, 61,604 active licences)",
+  "source": "https://dashboard.albme.gov/Verification/search.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "ids_bulk",
+   "npi"
+  ]
+ },
+ {
+  "state": "MS",
+  "county": null,
+  "type": "license",
+  "name": "Mississippi Board of Medical Licensure verification",
+  "platform": "GL Suite Gateway",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://gateway.msbml.ms.gov/verification/search.aspx",
+  "how": "form",
+  "returns": "name, licence number, status",
+  "verified": true,
+  "notes": "reCAPTCHA",
+  "source": "https://gateway.msbml.ms.gov/verification/search.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "MS",
+  "county": null,
+  "type": "license",
+  "name": "Mississippi Board of Nursing verification",
+  "platform": "GL Suite Gateway",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://gateway.licensure.msbn.ms.gov/Verification/search.aspx",
+  "how": "form",
+  "returns": "name, licence number, status",
+  "verified": true,
+  "notes": "reCAPTCHA",
+  "source": "https://gateway.licensure.msbn.ms.gov/Verification/search.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "NC",
+  "county": null,
+  "type": "license",
+  "name": "North Carolina Medical Board verification",
+  "platform": "GL Suite Gateway",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://portal.ncmedboard.org/verification/search.aspx",
+  "how": "form",
+  "returns": "name, licence number, status, discipline",
+  "verified": true,
+  "notes": "reCAPTCHA",
+  "source": "https://portal.ncmedboard.org/verification/search.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "Nursys QuickConfirm (nurses, most states)",
+  "platform": "Nursys",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number",
+   "state"
+  ],
+  "url": "https://www.nursys.com/LQC/LQCSearch.aspx",
+  "how": "form",
+  "returns": "name, licence number per state, status, expiry, discipline",
+  "verified": true,
+  "notes": "reCAPTCHA",
+  "source": "https://www.nursys.com/LQC/LQCSearch.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "FINRA BrokerCheck and SEC adviser search",
+  "platform": "FINRA API",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name"
+  ],
+  "url": "https://brokercheck.finra.org/",
+  "how": "api",
+  "returns": "CRD number, middle name, other names, firms, branch city, registration dates",
+  "verified": true,
+  "notes": "read by ids_national",
+  "source": "https://brokercheck.finra.org/",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "inmate",
+  "name": "Federal Bureau of Prisons inmate locator",
+  "platform": "BOP API",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name",
+   "register_number"
+  ],
+  "url": "https://www.bop.gov/inmateloc/",
+  "how": "api",
+  "returns": "register number, age, race, sex, facility, release date",
+  "verified": true,
+  "notes": "read by ids_national",
+  "source": "https://www.bop.gov/inmateloc/",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "NPPES NPI Registry",
+  "platform": "NPI API",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name"
+  ],
+  "url": "https://npiregistry.cms.hhs.gov/",
+  "how": "api",
+  "returns": "NPI, practice address, phone, specialty, state licence numbers",
+  "verified": true,
+  "notes": "read by npi",
+  "source": "https://npiregistry.cms.hhs.gov/",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "FMCSA motor-carrier census",
+  "platform": "Socrata",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name"
+  ],
+  "url": "https://data.transportation.gov/",
+  "how": "form",
+  "returns": "USDOT number, address, phone, officers",
+  "verified": true,
+  "notes": "read by fmcsa",
+  "source": "https://data.transportation.gov/",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "FAA airmen certification (releasable file)",
+  "platform": "FAA file",
+  "access": "bulk_free",
+  "cost": "",
+  "search_by": [
+   "name"
+  ],
+  "url": "https://www.faa.gov/licenses_certificates/airmen_certification/releasable_airmen_download",
+  "how": "form",
+  "returns": "name, street address, city, certificate type, medical date",
+  "verified": true,
+  "notes": "free monthly zip; not loaded yet (backlog)",
+  "source": "https://www.faa.gov/licenses_certificates/airmen_certification/releasable_airmen_download",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "FCC ULS licences (amateur radio and others)",
+  "platform": "FCC file",
+  "access": "bulk_free",
+  "cost": "",
+  "search_by": [
+   "name",
+   "callsign"
+  ],
+  "url": "https://www.fcc.gov/uls/transactions/daily-weekly",
+  "how": "form",
+  "returns": "call sign, name, street address, grant and expiry dates",
+  "verified": true,
+  "notes": "free bulk zip, 193 MB amateur file; not loaded yet (backlog)",
+  "source": "https://www.fcc.gov/uls/transactions/daily-weekly",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "NMLS Consumer Access (mortgage loan originators)",
+  "platform": "NMLS",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "nmls_id"
+  ],
+  "url": "https://www.nmlsconsumeraccess.org/",
+  "how": "form",
+  "returns": "NMLS ID, employers, state licences",
+  "verified": true,
+  "notes": "a human check per search",
+  "source": "https://www.nmlsconsumeraccess.org/",
+  "checked": "2026-12-05",
+  "human_check": true
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "sex_offender",
+  "name": "NSOPW national sex offender search",
+  "platform": "NSOPW",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name"
+  ],
+  "url": "https://www.nsopw.gov/",
+  "how": "form",
+  "returns": "each state registry's entry, address, photo",
+  "verified": true,
+  "notes": "terms page and a check before each search",
+  "source": "https://www.nsopw.gov/",
+  "checked": "2026-12-05",
+  "human_check": true
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "ATF federal firearms licensees list",
+  "platform": "ATF file",
+  "access": "none",
+  "cost": "",
+  "search_by": [
+   "name"
+  ],
+  "url": "https://www.atf.gov/firearms/listing-federal-firearms-licensees",
+  "how": "form",
+  "returns": "licence number, business and premises address",
+  "verified": true,
+  "notes": "answers scripts with 403 (Akamai); by hand",
+  "source": "https://www.atf.gov/firearms/listing-federal-firearms-licensees",
+  "checked": "2026-12-05",
+  "human_check": false
+ },
+ {
+  "state": "TX",
+  "county": null,
+  "type": "license",
+  "name": "Texas Board of Nursing verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.bon.texas.gov/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.bon.texas.gov/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "licences"
+  ]
+ },
+ {
+  "state": "AL",
+  "county": null,
+  "type": "license",
+  "name": "Alabama Board of Nursing verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://abn.alabama.gov/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: https://abn.alabama.gov/docs/mail_label.xlsx",
+  "source": "https://abn.alabama.gov/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": []
+ },
+ {
+  "state": "LA",
+  "county": null,
+  "type": "license",
+  "name": "Louisiana State Board of Medical Examiners verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://apps.lsbme.la.gov/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: https://www.lsbme.la.gov/content/verifications (monthly PDF list)",
+  "source": "https://apps.lsbme.la.gov/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "LA",
+  "county": null,
+  "type": "license",
+  "name": "Louisiana State Board of Nursing verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.lsbn.state.la.us/license-lookup/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.lsbn.state.la.us/license-lookup/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "MD",
+  "county": null,
+  "type": "license",
+  "name": "Maryland Board of Physicians practitioner profile",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.mbp.state.md.us/bpqapp/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.mbp.state.md.us/bpqapp/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "ids_bulk"
+  ]
+ },
+ {
+  "state": "MD",
+  "county": null,
+  "type": "license",
+  "name": "Maryland Labor occupational licence search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.dllr.state.md.us/cgi-bin/ElectronicLicensing/OP_Search/OP_search.cgi",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.dllr.state.md.us/cgi-bin/ElectronicLicensing/OP_Search/OP_search.cgi",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": []
+ },
+ {
+  "state": "MD",
+  "county": null,
+  "type": "license",
+  "name": "Maryland Board of Nursing licence lookup",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://mbon.maryland.gov/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://mbon.maryland.gov/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "MI",
+  "county": null,
+  "type": "license",
+  "name": "Michigan LARA verify a licence",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://aca-prod.accela.com/MILARA/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: https://www.michigan.gov/lara/bureau-list/bpl/license-lists-and-reports",
+  "source": "https://aca-prod.accela.com/MILARA/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "human check",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "MO",
+  "county": null,
+  "type": "license",
+  "name": "MOPRO licence search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://mopro.mo.gov/license/s/license-search",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: https://mopro.mo.gov/license/s/license-downloads",
+  "source": "https://mopro.mo.gov/license/s/license-search",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "wants more than a name (a profession list)",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "OH",
+  "county": null,
+  "type": "license",
+  "name": "Ohio eLicense verification (medical, nursing)",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://elicense.ohio.gov/oh_verifylicense",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx (OCILB)",
+  "source": "https://elicense.ohio.gov/oh_verifylicense",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "human check (F5 bot wall)",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "KS",
+  "county": null,
+  "type": "license",
+  "name": "Kansas Board of Nursing verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.kansas.gov/ksbn-verifications/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.kansas.gov/ksbn-verifications/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "KS",
+  "county": null,
+  "type": "license",
+  "name": "Kansas Board of Healing Arts verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.kansas.gov/ssrv-ksbhada/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.kansas.gov/ssrv-ksbhada/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "KS",
+  "county": null,
+  "type": "license",
+  "name": "Kansas Real Estate Commission verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://licensing.ks.gov/verification_krec",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: Accela KANSAS Reports → Licensee Data",
+  "source": "https://licensing.ks.gov/verification_krec",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": []
+ },
+ {
+  "state": "NC",
+  "county": null,
+  "type": "license",
+  "name": "North Carolina Board of Nursing verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.ncbon.com/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.ncbon.com/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "NC",
+  "county": null,
+  "type": "license",
+  "name": "North Carolina general contractors licence search",
+  "platform": "",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://portal.nclbgc.org/Public/Search",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "the board's own search page has no human check (2026-12-05); read by the source-finder",
+  "source": "https://nclbgc.org/",
+  "checked": "2026-12-05",
+  "human_check": false,
+  "alternative": [],
+  "finder": "wants more",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "PA",
+  "county": null,
+  "type": "license",
+  "name": "PALS professional licence search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.pals.pa.gov/#/page/search",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.pals.pa.gov/#/page/search",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "human check",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "OR",
+  "county": null,
+  "type": "license",
+  "name": "Oregon Medical Board search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://omb.oregon.gov/search",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://omb.oregon.gov/search",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "OR",
+  "county": null,
+  "type": "license",
+  "name": "Oregon Board of Nursing licence lookup",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://osbn.boardsofnursing.org/licenselookup",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://osbn.boardsofnursing.org/licenselookup",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "UT",
+  "county": null,
+  "type": "license",
+  "name": "Utah DOPL licence lookup",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://secure.utah.gov/llv/search/index.html",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://secure.utah.gov/llv/search/index.html",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "human check",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "WY",
+  "county": null,
+  "type": "license",
+  "name": "Wyoming Board of Medicine licensee lookup",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://my.wyomedboard.wyo.gov/licensee_lookup_and_verification_empty_layout",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://my.wyomedboard.wyo.gov/licensee_lookup_and_verification_empty_layout",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "AZ",
+  "county": null,
+  "type": "license",
+  "name": "Arizona Registrar of Contractors search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://azroc.my.site.com/AZRoc/s/contractor-search",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "free check-free route not built yet: https://roc.az.gov/posting-list (Cloudflare)",
+  "source": "https://azroc.my.site.com/AZRoc/s/contractor-search",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": []
+ },
+ {
+  "state": "AZ",
+  "county": null,
+  "type": "license",
+  "name": "Arizona Medical Board doctor search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.azmd.gov/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.azmd.gov/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "AZ",
+  "county": null,
+  "type": "license",
+  "name": "Arizona Board of Nursing licence verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.azbn.gov/license-verification",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.azbn.gov/license-verification",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "WI",
+  "county": null,
+  "type": "license",
+  "name": "Wisconsin DSPS credential search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://licensesearch.wi.gov/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://licensesearch.wi.gov/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "dead link, no replacement found",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "HI",
+  "county": null,
+  "type": "license",
+  "name": "Hawaii PVL licence search",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://mypvl.dcca.hawaii.gov/public-license-search/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://mypvl.dcca.hawaii.gov/public-license-search/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ]
+ },
+ {
+  "state": "NH",
+  "county": null,
+  "type": "license",
+  "name": "New Hampshire OPLC licence verification",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://forms.nh.gov/licenseverification/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://forms.nh.gov/licenseverification/",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "npi"
+  ],
+  "finder": "human check",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "CO",
+  "county": null,
+  "type": "license",
+  "name": "Colorado DORA licence lookup",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://apps.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://apps.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "licences"
+  ],
+  "finder": "human check",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "CT",
+  "county": null,
+  "type": "license",
+  "name": "Connecticut eLicense lookup",
+  "platform": "",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "licences"
+  ],
+  "finder": "human check",
+  "finder_checked": "2026-12-05"
+ },
+ {
+  "state": "US",
+  "county": null,
+  "type": "license",
+  "name": "Insurance producer licences (state insurance departments)",
+  "platform": "",
+  "access": "free",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://sbs.naic.org/solar-external-lookup/",
+  "how": "form",
+  "returns": "licence number, name, status, dates",
+  "verified": false,
+  "notes": "",
+  "source": "https://sbs.naic.org/solar-external-lookup/",
+  "checked": "2026-12-05",
+  "human_check": false,
+  "alternative": [
+   "ids_insurance"
+  ]
+ },
+ {
+  "state": "OH",
+  "county": null,
+  "type": "license",
+  "name": "Ohio construction contractors (OCILB) verification",
+  "platform": "Tyler eLicense",
+  "access": "captcha",
+  "cost": "",
+  "search_by": [
+   "name",
+   "license_number"
+  ],
+  "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx",
+  "how": "form",
+  "returns": "licence number, name, company, address, county, dates",
+  "verified": true,
+  "notes": "its lookup sits in eLicense behind a check; the free roster is loaded by ids_bulk (oh-ocilb, 12,489)",
+  "source": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx",
+  "checked": "2026-12-05",
+  "human_check": true,
+  "alternative": [
+   "ids_bulk"
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "id": "C128",
+ "kind": "abstain",
+ "person": "P128",
+ "typed": {
+  "names": [
+   "April Maddox",
+   "April Latoya Maddox"
+  ],
+  "dob": "1986-02-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "amaddoxviium@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/april_maddox",
+   "site": "x",
+   "handle": "april_maddox",
+   "name": "April Maddox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 34,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

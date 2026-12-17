@@ -1,0 +1,71 @@
+{
+ "id": "C188",
+ "kind": "next",
+ "person": "P188",
+ "typed": {
+  "names": [
+   "Krystal Mitchell",
+   "Krystal Julie Mitchell"
+  ],
+  "dob": "1969-05-24",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "home@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kaitlinmitchell1972",
+   "site": "facebook",
+   "handle": "kaitlinmitchell1972",
+   "name": "Kaitlin Mitchell",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 112,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-16",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-07-15",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-09-02",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/susanwashington32",
+    "https://instagram.example/kellysteele1977",
+    "https://instagram.example/jocelynknight1996",
+    "https://instagram.example/angela.johnson",
+    "https://instagram.example/nelsona1987",
+    "https://instagram.example/jesse_phillips29"
+   ]
+  }
+ ],
+ "tried": [
+  "Krystal Mitchell San Diego",
+  "home@mail.example",
+  "Kaitlin Mitchell San Diego"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/kaitlinmitchell1972",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

@@ -1,0 +1,184 @@
+{
+ "id": "H104",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH104",
+ "typed": {
+  "names": [
+   "Alexis Baker",
+   "Alexis Mary Baker"
+  ],
+  "dob": "1976-08-17",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "alexis.bakerfman4@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kent.baker86",
+   "site": "facebook",
+   "handle": "kent.baker86",
+   "name": "Kent Baker",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 200,
+   "posts": [
+    {
+     "posted_at": "2026-05-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-01",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@alexis_baker83"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@alexisbaker",
+   "site": "tiktok",
+   "handle": "alexisbaker",
+   "name": "Alexis Marvin Baker",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 781,
+   "posts": [
+    {
+     "posted_at": "2026-09-23",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-05-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@alexis_baker83",
+   "site": "tiktok",
+   "handle": "alexis_baker83",
+   "name": "Alexis M. Baker",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": "August 17",
+   "private": false,
+   "followers": 728,
+   "posts": [
+    {
+     "posted_at": "2026-08-24",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2026-08-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kent.baker86",
+    "https://facebook.example/christopher_baker20",
+    "https://facebook.example/daniel.baker"
+   ]
+  },
+  {
+   "url": "https://facebook.example/daniel.baker",
+   "site": "facebook",
+   "handle": "daniel.baker",
+   "name": "Daniel Baker",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 485,
+   "posts": [
+    {
+     "posted_at": "2026-11-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@alexis_baker83"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christopher_baker20",
+   "site": "facebook",
+   "handle": "christopher_baker20",
+   "name": "Christopher Baker",
+   "bio": "Portland, ME",
+   "location": "Portland, ME",
+   "birthday": null,
+   "private": false,
+   "followers": 745,
+   "posts": [
+    {
+     "posted_at": "2026-01-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@alexis_baker83"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@alexis_baker83",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@alexis_baker83"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@alexisbaker",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/kent.baker86",
+   "https://facebook.example/christopher_baker20",
+   "https://facebook.example/daniel.baker"
+  ]
+ },
+ "why": "'Alexis M. Baker' fits Mary by its initial, with relatives among its friends: same. 'Alexis Marvin Baker' in the same city starts with the same letter but Marvin is not Mary: not same (middle_name)."
+}

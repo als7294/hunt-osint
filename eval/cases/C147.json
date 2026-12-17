@@ -1,0 +1,55 @@
+{
+ "id": "C147",
+ "kind": "abstain",
+ "person": "P147",
+ "typed": {
+  "names": [
+   "Tracey Gardner",
+   "Tracey Angel Gardner"
+  ],
+  "dob": "1963-07-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "traceygardnerumqy9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/traceygardner83",
+   "site": "x",
+   "handle": "traceygardner83",
+   "name": "Tracey Gardner",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 20,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@tracey_gardner1962",
+   "site": "tiktok",
+   "handle": "tracey_gardner1962",
+   "name": "Tracey Gardner",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 43,
+   "posts": [
+    {
+     "posted_at": "2026-02-24",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

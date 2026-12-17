@@ -1,0 +1,66 @@
+{
+ "id": "P205",
+ "name": "Judith Park",
+ "first": "Judith",
+ "middle": null,
+ "last": "Park",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2006-04-17",
+ "age": 20,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "89236 Steven Isle",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2012-05-14",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Howard Park",
+   "relation": "father",
+   "age": 60,
+   "city": "Omaha",
+   "state": "NE"
+  },
+  {
+   "name": "Jason Park",
+   "relation": "son",
+   "age": 19,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Julie Park",
+   "relation": "daughter",
+   "age": 72,
+   "city": "Manchester",
+   "state": "NH"
+  },
+  {
+   "name": "Maxwell Park",
+   "relation": "spouse",
+   "age": 75,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bryant and Sons Inc",
+   "title": "Administrative Assistant",
+   "from": "2023-07-01",
+   "to": null
+  }
+ ],
+ "emails": [
+  "judithparkp81u8@mail.example"
+ ],
+ "phones": [
+  "+16694916536"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

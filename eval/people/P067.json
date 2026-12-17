@@ -1,0 +1,89 @@
+{
+ "id": "P067",
+ "name": "John Smith",
+ "first": "John",
+ "middle": "Joshua",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "John J Smith"
+ ],
+ "dob": "2004-07-20",
+ "age": 22,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "1093 Andrew Lake Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2023-11-27",
+   "to": null
+  },
+  {
+   "address": "41819 Reid Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2022-05-31",
+   "to": "2023-11-27"
+  },
+  {
+   "address": "115 Young Junction",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2020-04-11",
+   "to": "2022-05-31"
+  },
+  {
+   "address": "425 Jason Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2017-01-16",
+   "to": "2020-04-11"
+  },
+  {
+   "address": "5354 Jennifer Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2014-03-11",
+   "to": "2017-01-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Carolyn Smith",
+   "relation": "sister",
+   "age": 36,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Rachel Smith",
+   "relation": "son",
+   "age": 38,
+   "city": "Portland",
+   "state": "OR"
+  },
+  {
+   "name": "April Smith",
+   "relation": "spouse",
+   "age": 18,
+   "city": "Memphis",
+   "state": "TN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Acevedo Inc",
+   "title": "Waiter/Waitress",
+   "from": "2024-03-26",
+   "to": null
+  }
+ ],
+ "emails": [
+  "john.smithjagve@mail.example"
+ ],
+ "phones": [
+  "+18473090692"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

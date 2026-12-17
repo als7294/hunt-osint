@@ -1,0 +1,65 @@
+{
+ "id": "P243",
+ "name": "Jocelyn Murray",
+ "first": "Jocelyn",
+ "middle": null,
+ "last": "Murray",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1976-03-26",
+ "age": 50,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "652 Michael Port Road",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2012-03-10",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kathleen Murray",
+   "relation": "son",
+   "age": 24,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Patricia Murray",
+   "relation": "father",
+   "age": 24,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Nicole Murray",
+   "relation": "spouse",
+   "age": 18,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Johnson LLC",
+   "title": "Bus Driver",
+   "from": "2017-06-22",
+   "to": null
+  },
+  {
+   "name": "Avery and Sons Products",
+   "title": "Delivery Driver",
+   "from": "1994-03-31",
+   "to": "2017-06-22"
+  }
+ ],
+ "emails": [
+  "jmurrayngi0h@mail.example"
+ ],
+ "phones": [
+  "+17607314921"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

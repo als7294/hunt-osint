@@ -1,0 +1,179 @@
+{
+ "id": "C227",
+ "kind": "note",
+ "person": "P227",
+ "typed": {
+  "names": [
+   "Benjamin Flores",
+   "Benjamin Juan Flores"
+  ],
+  "dob": "2000-09-03",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "benjaminfloresg0204@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/benjamin.flores41",
+   "site": "facebook",
+   "handle": "benjamin.flores41",
+   "name": "Benjamin J. Flores",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "September 3",
+   "private": false,
+   "followers": 349,
+   "posts": [
+    {
+     "posted_at": "2026-09-14",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2026-03-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-05",
+     "text": "Dinner with Steve Flores"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2024-12-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-06-19",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sflores",
+    "https://facebook.example/aflores34",
+    "https://facebook.example/nathanflores80"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sflores",
+   "site": "facebook",
+   "handle": "sflores",
+   "name": "Steve Flores",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 663,
+   "posts": [
+    {
+     "posted_at": "2026-09-13",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "New spot in Wilmington, would go again"
+    },
+    {
+     "posted_at": "2024-12-25",
+     "text": "New spot in Wilmington, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/benjamin.flores41"
+   ]
+  },
+  {
+   "url": "https://facebook.example/aflores34",
+   "site": "facebook",
+   "handle": "aflores34",
+   "name": "Alexander Flores",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 584,
+   "posts": [
+    {
+     "posted_at": "2026-03-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-13",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/benjamin.flores41"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nathanflores80",
+   "site": "facebook",
+   "handle": "nathanflores80",
+   "name": "Nathan Flores",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 503,
+   "posts": [
+    {
+     "posted_at": "2026-03-22",
+     "text": "New spot in Jacksonville, would go again"
+    },
+    {
+     "posted_at": "2025-06-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-06-29",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/benjamin.flores41"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/benjamin.flores41"
+ ],
+ "target": "https://facebook.example/benjamin.flores41",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

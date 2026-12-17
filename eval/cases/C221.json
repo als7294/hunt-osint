@@ -1,0 +1,167 @@
+{
+ "id": "C221",
+ "kind": "note",
+ "person": "P221",
+ "typed": {
+  "names": [
+   "Caroline Jones",
+   "Caroline Michelle Jones"
+  ],
+  "dob": "1976-01-10",
+  "city": "Wilmington, DE",
+  "handles": [],
+  "emails": [
+   "carolinejoneswohul@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/caroline.jones1989",
+   "site": "facebook",
+   "handle": "caroline.jones1989",
+   "name": "Caroline Jones",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": "January 10",
+   "private": false,
+   "followers": 816,
+   "posts": [
+    {
+     "posted_at": "2026-11-26",
+     "text": "New spot in Wilmington, would go again"
+    },
+    {
+     "posted_at": "2025-09-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-01",
+     "text": "New spot in Wilmington, would go again"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Dinner with Justin Jones"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-01-10",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jonesj1974",
+    "https://facebook.example/lorijones",
+    "https://facebook.example/jonesa1999"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jonesj1974",
+   "site": "facebook",
+   "handle": "jonesj1974",
+   "name": "Justin Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 447,
+   "posts": [
+    {
+     "posted_at": "2026-09-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-25",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-08-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/caroline.jones1989"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lorijones",
+   "site": "facebook",
+   "handle": "lorijones",
+   "name": "Lori Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 514,
+   "posts": [
+    {
+     "posted_at": "2026-06-15",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-09-07",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/caroline.jones1989"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jonesa1999",
+   "site": "facebook",
+   "handle": "jonesa1999",
+   "name": "Albert Jones",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 403,
+   "posts": [
+    {
+     "posted_at": "2025-12-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/caroline.jones1989"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/caroline.jones1989"
+ ],
+ "target": "https://facebook.example/caroline.jones1989",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

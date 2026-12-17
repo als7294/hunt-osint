@@ -1,0 +1,75 @@
+{
+ "id": "PH036",
+ "name": "Gerald Vega",
+ "first": "Gerald",
+ "middle": "Lance",
+ "last": "Vega",
+ "maiden_name": null,
+ "aliases": [
+  "Gerald L Vega"
+ ],
+ "dob": "1958-03-04",
+ "age": 68,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "1090 Jason Trace",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2015-02-20",
+   "to": null
+  },
+  {
+   "address": "32232 Kathleen Cliff",
+   "city": "Little Rock",
+   "state": "AR",
+   "from": "2010-01-14",
+   "to": "2015-02-20"
+  },
+  {
+   "address": "3611 Tracy Valley",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2005-12-03",
+   "to": "2010-01-14"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Maria Vega",
+   "relation": "mother",
+   "age": 51,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Michael Vega",
+   "relation": "spouse",
+   "age": 23,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Dorian Vega",
+   "relation": "aunt",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Martinez LLC",
+   "title": "General Laborer",
+   "from": "2025-05-22",
+   "to": null
+  }
+ ],
+ "emails": [
+  "gvegamv3ua@mail.example"
+ ],
+ "phones": [
+  "+16417553920"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

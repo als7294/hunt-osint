@@ -1,0 +1,183 @@
+{
+ "id": "H008",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH008",
+ "typed": {
+  "names": [
+   "Theresa Joyce"
+  ],
+  "dob": "2002-09-13",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "tjoyceeiuwj@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/christina_joyce48",
+   "site": "facebook",
+   "handle": "christina_joyce48",
+   "name": "Christina Joyce",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 352,
+   "posts": [
+    {
+     "posted_at": "2026-04-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-28",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-06-18",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@theresajoyce"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@theresajoyce",
+   "site": "tiktok",
+   "handle": "theresajoyce",
+   "name": "Tess Joyce",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": "September 13",
+   "private": false,
+   "followers": 443,
+   "posts": [
+    {
+     "posted_at": "2026-10-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-04",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2025-02-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christina_joyce48",
+    "https://facebook.example/ericjoyce",
+    "https://facebook.example/matthewjoyce"
+   ]
+  },
+  {
+   "url": "https://facebook.example/matthewjoyce",
+   "site": "facebook",
+   "handle": "matthewjoyce",
+   "name": "Matthew Joyce",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 878,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@theresajoyce"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@theresa_joyce",
+   "site": "tiktok",
+   "handle": "theresa_joyce",
+   "name": "Theresa Joyce",
+   "bio": "Duluth, MN",
+   "location": "Duluth, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 604,
+   "posts": [
+    {
+     "posted_at": "2026-11-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-28",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ericjoyce",
+   "site": "facebook",
+   "handle": "ericjoyce",
+   "name": "Eric Joyce",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 474,
+   "posts": [
+    {
+     "posted_at": "2026-04-16",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2025-12-20",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@theresajoyce"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@theresajoyce",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@theresajoyce"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@theresa_joyce",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/christina_joyce48",
+   "https://facebook.example/ericjoyce",
+   "https://facebook.example/matthewjoyce"
+  ]
+ },
+ "why": "'Tess Joyce' is Theresa by a common nickname, with their birthday and relatives among its friends: same. The 'Theresa Joyce' in Duluth, a city they never lived in: not same (city)."
+}

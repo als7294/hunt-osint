@@ -1,0 +1,210 @@
+{
+ "id": "C039",
+ "kind": "match",
+ "person": "P039",
+ "typed": {
+  "names": [
+   "Breanna Alvarado",
+   "Breanna Kristin Alvarado"
+  ],
+  "dob": "1984-04-01",
+  "city": "Milwaukee, WI",
+  "handles": [],
+  "emails": [
+   "breannaalvaradoj7wm0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/breannaalvarado81",
+   "site": "instagram",
+   "handle": "breannaalvarado81",
+   "name": "Breanna Alvarado",
+   "bio": "22 y/o · Milwaukee",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 102,
+   "posts": [
+    {
+     "posted_at": "2026-04-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-26",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/aaronalvarado",
+   "site": "facebook",
+   "handle": "aaronalvarado",
+   "name": "Dorian Alvarado",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 586,
+   "posts": [
+    {
+     "posted_at": "2026-11-29",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-11-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-13",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/breannaalvarado1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alvaradol49",
+   "site": "facebook",
+   "handle": "alvaradol49",
+   "name": "Luis Alvarado",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 233,
+   "posts": [
+    {
+     "posted_at": "2026-10-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/breannaalvarado1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/breannaalvarado1991",
+   "site": "facebook",
+   "handle": "breannaalvarado1991",
+   "name": "Breanna Alvarado",
+   "bio": "Family first · Milwaukee",
+   "location": "Milwaukee, WI",
+   "birthday": "April 1",
+   "private": false,
+   "followers": 509,
+   "posts": [
+    {
+     "posted_at": "2026-11-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-29",
+     "text": "Dinner with Jocelyn Alvarado"
+    },
+    {
+     "posted_at": "2026-07-20",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2026-04-02",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-04-01",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jocelynalvarado",
+    "https://facebook.example/alvaradol49",
+    "https://facebook.example/aaronalvarado"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jocelynalvarado",
+   "site": "facebook",
+   "handle": "jocelynalvarado",
+   "name": "Jocelyn Alvarado",
+   "bio": "Honolulu, HI",
+   "location": "Honolulu, HI",
+   "birthday": null,
+   "private": false,
+   "followers": 462,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Sunday in Honolulu"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "New spot in Honolulu, would go again"
+    },
+    {
+     "posted_at": "2024-10-02",
+     "text": "New spot in Honolulu, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/breannaalvarado1991"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/breannaalvarado1991",
+ "expect": {
+  "same": [
+   "https://facebook.example/breannaalvarado1991"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/breannaalvarado81",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jocelynalvarado",
+   "https://facebook.example/alvaradol49",
+   "https://facebook.example/aaronalvarado"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "H089",
+ "kind": "match",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH089",
+ "typed": {
+  "names": [
+   "Tracey Gardner",
+   "Tracey Angel Gardner"
+  ],
+  "dob": "1963-07-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "traceygardnerumqy9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/traceygardner40",
+   "site": "instagram",
+   "handle": "traceygardner40",
+   "name": "Tracey Gardner",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "July 3",
+   "private": false,
+   "followers": 630,
+   "posts": [
+    {
+     "posted_at": "2026-08-31",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-29",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/douglas_gardner25",
+    "https://facebook.example/justin.gardner",
+    "https://facebook.example/mitchell.gardner"
+   ]
+  },
+  {
+   "url": "https://instagram.example/tgardner",
+   "site": "instagram",
+   "handle": "tgardner",
+   "name": "Tracey Gardner",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 440,
+   "posts": [
+    {
+     "posted_at": "2026-08-31",
+     "text": "Quick trip to New York!"
+    },
+    {
+     "posted_at": "2025-10-03",
+     "text": "Sunday vibes"
+    },
+    {
+     "posted_at": "2025-02-25",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/douglas_gardner25",
+   "site": "facebook",
+   "handle": "douglas_gardner25",
+   "name": "Douglas Gardner",
+   "bio": "Omaha, NE",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 333,
+   "posts": [
+    {
+     "posted_at": "2026-08-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-14",
+     "text": "Sunday in Omaha"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/traceygardner40"
+   ]
+  },
+  {
+   "url": "https://facebook.example/justin.gardner",
+   "site": "facebook",
+   "handle": "justin.gardner",
+   "name": "Justin Gardner",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 429,
+   "posts": [
+    {
+     "posted_at": "2026-07-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-01",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/traceygardner40"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mitchell.gardner",
+   "site": "facebook",
+   "handle": "mitchell.gardner",
+   "name": "Mitchell Gardner",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 56,
+   "posts": [
+    {
+     "posted_at": "2025-12-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/traceygardner40"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/traceygardner40",
+ "expect": {
+  "same": [
+   "https://instagram.example/traceygardner40"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/tgardner"
+  ],
+  "relatives": [
+   "https://facebook.example/douglas_gardner25",
+   "https://facebook.example/justin.gardner",
+   "https://facebook.example/mitchell.gardner"
+  ]
+ },
+ "why": "A namesake whose only link to New York is one caption: not enough. The account with their birthday and relatives: same."
+}

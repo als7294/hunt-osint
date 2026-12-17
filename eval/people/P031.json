@@ -1,0 +1,80 @@
+{
+ "id": "P031",
+ "name": "Robert Peterson",
+ "first": "Robert",
+ "middle": null,
+ "last": "Peterson",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1989-08-15",
+ "age": 37,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "358 Galvez Crescent",
+   "city": "Portland",
+   "state": "OR",
+   "from": "2022-09-19",
+   "to": null
+  },
+  {
+   "address": "888 Rebecca Ford Road",
+   "city": "Fort Worth",
+   "state": "TX",
+   "from": "2009-06-13",
+   "to": "2022-09-19"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "James Peterson",
+   "relation": "father",
+   "age": 34,
+   "city": "Anchorage",
+   "state": "AK"
+  },
+  {
+   "name": "Steven Peterson",
+   "relation": "sister",
+   "age": 62,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Dominique Peterson",
+   "relation": "aunt",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michael Peterson",
+   "relation": "brother",
+   "age": 58,
+   "city": "Anchorage",
+   "state": "AK"
+  },
+  {
+   "name": "Maria Peterson",
+   "relation": "son",
+   "age": 51,
+   "city": "Washington",
+   "state": "DC"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Kennedy-King LLC",
+   "title": "Waiter/Waitress",
+   "from": "2019-10-24",
+   "to": null
+  }
+ ],
+ "emails": [
+  "robertpetersonfh74b@mail.example"
+ ],
+ "phones": [
+  "+15809139205"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

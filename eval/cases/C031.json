@@ -1,0 +1,255 @@
+{
+ "id": "C031",
+ "kind": "match",
+ "person": "P031",
+ "typed": {
+  "names": [
+   "Robert Peterson"
+  ],
+  "dob": "1989-08-15",
+  "city": "Portland, OR",
+  "handles": [],
+  "emails": [
+   "robertpetersonfh74b@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/steven.peterson",
+   "site": "facebook",
+   "handle": "steven.peterson",
+   "name": "Steven Peterson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 581,
+   "posts": [
+    {
+     "posted_at": "2026-04-19",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-30",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@robertpeterson1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/robert_peterson2003",
+   "site": "facebook",
+   "handle": "robert_peterson2003",
+   "name": "Robert Peterson",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": "September 15",
+   "private": false,
+   "followers": 673,
+   "posts": [
+    {
+     "posted_at": "2026-11-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-15",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-08-29",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2024-09-15",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@robertpeterson1991",
+   "site": "tiktok",
+   "handle": "robertpeterson1991",
+   "name": "Robert Peterson",
+   "bio": "Family first · Portland",
+   "location": "Portland, OR",
+   "birthday": "August 15",
+   "private": false,
+   "followers": 692,
+   "posts": [
+    {
+     "posted_at": "2026-08-03",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2026-05-18",
+     "text": "Dinner with James Peterson"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-07-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-23",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2024-08-23",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2024-08-15",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-19",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/james_peterson",
+    "https://facebook.example/steven.peterson",
+    "https://facebook.example/petersond"
+   ]
+  },
+  {
+   "url": "https://facebook.example/james_peterson",
+   "site": "facebook",
+   "handle": "james_peterson",
+   "name": "James Peterson",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 152,
+   "posts": [
+    {
+     "posted_at": "2026-02-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-20",
+     "text": "New spot in Anchorage, would go again"
+    },
+    {
+     "posted_at": "2024-12-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@robertpeterson1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/petersond",
+   "site": "facebook",
+   "handle": "petersond",
+   "name": "Dominique Peterson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 521,
+   "posts": [
+    {
+     "posted_at": "2026-08-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-01",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@robertpeterson1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rpeterson",
+   "site": "facebook",
+   "handle": "rpeterson",
+   "name": "Robert Peterson",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 724,
+   "posts": [
+    {
+     "posted_at": "2026-09-11",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2026-08-25",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-07-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-30",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2024-12-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@robertpeterson1991",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@robertpeterson1991"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/rpeterson",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://facebook.example/robert_peterson2003",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/james_peterson",
+   "https://facebook.example/steven.peterson",
+   "https://facebook.example/petersond"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city, birthday"
+}

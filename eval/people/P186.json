@@ -1,0 +1,81 @@
+{
+ "id": "P186",
+ "name": "Mark Bryan",
+ "first": "Mark",
+ "middle": "Benjamin",
+ "last": "Bryan",
+ "maiden_name": null,
+ "aliases": [
+  "Mark B Bryan"
+ ],
+ "dob": "1973-03-27",
+ "age": 53,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "3602 James Isle",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2010-03-09",
+   "to": null
+  },
+  {
+   "address": "9297 Allen Street",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "1993-03-12",
+   "to": "2010-03-09"
+  },
+  {
+   "address": "5090 Russell Cape",
+   "city": "Detroit",
+   "state": "MI",
+   "from": "1989-02-18",
+   "to": "1993-03-12"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Robert Bryan",
+   "relation": "cousin",
+   "age": 31,
+   "city": "Charleston",
+   "state": "WV"
+  },
+  {
+   "name": "Christopher Bryan",
+   "relation": "sister",
+   "age": 32,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Jessica Bryan",
+   "relation": "aunt",
+   "age": 61,
+   "city": "Nashville",
+   "state": "TN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Mccarthy, Carter and Davis Inc",
+   "title": "Retail Sales Associate",
+   "from": "2025-03-08",
+   "to": null
+  },
+  {
+   "name": "Long Finance",
+   "title": "Customer Service Representative",
+   "from": "1991-10-09",
+   "to": "2025-03-08"
+  }
+ ],
+ "emails": [
+  "markbryanq3srl@mail.example"
+ ],
+ "phones": [
+  "+15126228343"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

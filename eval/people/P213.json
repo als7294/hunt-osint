@@ -1,0 +1,89 @@
+{
+ "id": "P213",
+ "name": "Kathryn Oconnor",
+ "first": "Kathryn",
+ "middle": "Heather",
+ "last": "Oconnor",
+ "maiden_name": null,
+ "aliases": [
+  "Kathryn H Oconnor"
+ ],
+ "dob": "2000-04-23",
+ "age": 26,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "662 Horne Fork Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2022-07-13",
+   "to": null
+  },
+  {
+   "address": "385 Nichols Branch",
+   "city": "New York",
+   "state": "NY",
+   "from": "2018-10-17",
+   "to": "2022-07-13"
+  },
+  {
+   "address": "188 Burke Forge Road",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2016-06-06",
+   "to": "2018-10-17"
+  },
+  {
+   "address": "61212 Roberts Wall",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-11-23",
+   "to": "2016-06-06"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "William Oconnor",
+   "relation": "aunt",
+   "age": 46,
+   "city": "Minneapolis",
+   "state": "MN"
+  },
+  {
+   "name": "Andrew Oconnor",
+   "relation": "sister",
+   "age": 39,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "Matthew Oconnor",
+   "relation": "cousin",
+   "age": 77,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Roger Oconnor",
+   "relation": "daughter",
+   "age": 63,
+   "city": "Austin",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Ramos-Austin Works LLC",
+   "title": "Warehouse Worker",
+   "from": "2006-10-05",
+   "to": "2011-03-03"
+  }
+ ],
+ "emails": [
+  "kathrynoconnorsyrcw@mail.example"
+ ],
+ "phones": [
+  "+16124879651"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

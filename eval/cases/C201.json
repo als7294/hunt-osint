@@ -1,0 +1,30 @@
+{
+ "id": "C201",
+ "kind": "next",
+ "person": "P201",
+ "typed": {
+  "names": [
+   "Timothy Nunez"
+  ],
+  "dob": "1998-09-28",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "home@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Timothy Nunez Baltimore",
+  "home@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Brian Nunez New York",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

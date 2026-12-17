@@ -1,0 +1,68 @@
+{
+ "id": "P082",
+ "name": "Stacey Gomez",
+ "first": "Stacey",
+ "middle": "Loretta",
+ "last": "Gomez",
+ "maiden_name": null,
+ "aliases": [
+  "Stacey L Gomez"
+ ],
+ "dob": "1952-05-03",
+ "age": 74,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "72670 Sheila Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2017-03-15",
+   "to": null
+  },
+  {
+   "address": "151 Martin Spur Road",
+   "city": "Minneapolis",
+   "state": "MN",
+   "from": "2003-11-02",
+   "to": "2017-03-15"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Louis Gomez",
+   "relation": "sister",
+   "age": 61,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Shelly Gomez",
+   "relation": "brother",
+   "age": 27,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Catherine Gomez",
+   "relation": "father",
+   "age": 38,
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Williams, Freeman and Reed Inc",
+   "title": "Warehouse Worker",
+   "from": "2015-01-23",
+   "to": null
+  }
+ ],
+ "emails": [
+  "sgomeztjc7o@mail.example"
+ ],
+ "phones": [
+  "+18477151904"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,292 @@
+{
+ "id": "C025",
+ "kind": "match",
+ "person": "P025",
+ "typed": {
+  "names": [
+   "Michael Sanders",
+   "Michael Carlos Sanders"
+  ],
+  "dob": "1970-11-12",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "michael.sandersw6mzs@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/stevensanders64",
+   "site": "facebook",
+   "handle": "stevensanders64",
+   "name": "Steven Sanders",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 182,
+   "posts": [
+    {
+     "posted_at": "2026-08-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-23",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/michaelsanders"
+   ]
+  },
+  {
+   "url": "https://x.example/michael_sanders",
+   "site": "x",
+   "handle": "michael_sanders",
+   "name": "Michael Alan Sanders",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 516,
+   "posts": [
+    {
+     "posted_at": "2025-02-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-11",
+     "text": "New spot in Indianapolis, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@michaelsanders",
+   "site": "tiktok",
+   "handle": "michaelsanders",
+   "name": "Michael Sanders",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 315,
+   "posts": [
+    {
+     "posted_at": "2026-07-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-12-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-13",
+     "text": "New spot in Indianapolis, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/sanderss1996",
+   "site": "facebook",
+   "handle": "sanderss1996",
+   "name": "Shannon Sanders",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 701,
+   "posts": [
+    {
+     "posted_at": "2025-09-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/michaelsanders"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alison.sanders1976",
+   "site": "facebook",
+   "handle": "alison.sanders1976",
+   "name": "Alison Sanders",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 781,
+   "posts": [
+    {
+     "posted_at": "2026-05-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/michaelsanders"
+   ]
+  },
+  {
+   "url": "https://instagram.example/michaelsanders",
+   "site": "instagram",
+   "handle": "michaelsanders",
+   "name": "Michael C. Sanders",
+   "bio": "Indianapolis | Mora-Dunn LLC",
+   "location": "Indianapolis, IN",
+   "birthday": "November 12",
+   "private": false,
+   "followers": 499,
+   "posts": [
+    {
+     "posted_at": "2026-11-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-05",
+     "text": "Dinner with Shannon Sanders"
+    },
+    {
+     "posted_at": "2026-03-24",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-12-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-12",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-07-19",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2024-12-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-07",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2024-11-12",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-10-20",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2024-07-30",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sanderss1996",
+    "https://facebook.example/alison.sanders1976",
+    "https://facebook.example/stevensanders64"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael_sanders32",
+   "site": "facebook",
+   "handle": "michael_sanders32",
+   "name": "Michael Sanders",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "December 12",
+   "private": false,
+   "followers": 654,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-12",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-09-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-12",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/michaelsanders",
+ "expect": {
+  "same": [
+   "https://instagram.example/michaelsanders"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/michael_sanders",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://facebook.example/michael_sanders32",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@michaelsanders"
+  ],
+  "relatives": [
+   "https://facebook.example/sanderss1996",
+   "https://facebook.example/alison.sanders1976",
+   "https://facebook.example/stevensanders64"
+  ]
+ },
+ "why": "one true instagram account; decoys: middle_name, relative, birthday"
+}

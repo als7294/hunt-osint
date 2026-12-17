@@ -1,0 +1,157 @@
+{
+ "id": "H066",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH066",
+ "typed": {
+  "names": [
+   "Parker Graham"
+  ],
+  "dob": "2005-04-12",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "parker.grahamy5tmq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/parker.graham",
+   "site": "facebook",
+   "handle": "parker.graham",
+   "name": "Parker Graham",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "April 12",
+   "private": false,
+   "followers": 591,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-20",
+     "text": "Sunday in Dallas"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/margaret.graham56",
+    "https://facebook.example/jose.graham44",
+    "https://facebook.example/pgrahamsr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/margaret.graham56",
+   "site": "facebook",
+   "handle": "margaret.graham56",
+   "name": "Margaret Graham",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 200,
+   "posts": [
+    {
+     "posted_at": "2026-11-13",
+     "text": "Sunday in San Francisco"
+    },
+    {
+     "posted_at": "2026-08-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-09",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/parker.graham"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jose.graham44",
+   "site": "facebook",
+   "handle": "jose.graham44",
+   "name": "Jose Graham",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 100,
+   "posts": [
+    {
+     "posted_at": "2026-09-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-13",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/parker.graham"
+   ]
+  },
+  {
+   "url": "https://facebook.example/pgrahamsr",
+   "site": "facebook",
+   "handle": "pgrahamsr",
+   "name": "Parker Graham",
+   "bio": "Abilene, TX · proud parent & grandparent",
+   "location": "Abilene, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 186,
+   "posts": [
+    {
+     "posted_at": "2026-08-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-31",
+     "text": "Sunday in Abilene"
+    },
+    {
+     "posted_at": "2026-03-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/parker.graham"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/parker.graham",
+ "expect": {
+  "same": [
+   "https://facebook.example/parker.graham"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/pgrahamsr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/margaret.graham56",
+   "https://facebook.example/jose.graham44",
+   "https://facebook.example/pgrahamsr"
+  ]
+ },
+ "why": "Their mother has the same name, Parker Graham, lives in Abilene (the file says so; they never lived there) and is 48: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

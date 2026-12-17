@@ -1,0 +1,171 @@
+{
+ "id": "C250",
+ "kind": "note",
+ "person": "P250",
+ "typed": {
+  "names": [
+   "Daniel Mason",
+   "Daniel Jonathan Mason"
+  ],
+  "dob": "1991-04-24",
+  "city": "Fargo, ND",
+  "handles": [],
+  "emails": [
+   "dmasontzmt3@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/masond",
+   "site": "instagram",
+   "handle": "masond",
+   "name": "Daniel J. Mason",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": "April 24",
+   "private": false,
+   "followers": 699,
+   "posts": [
+    {
+     "posted_at": "2026-10-17",
+     "text": "New spot in Fargo, would go again"
+    },
+    {
+     "posted_at": "2026-06-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-19",
+     "text": "Sunday in Fargo"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Dinner with Brandon Mason"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-04-24",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/brandon_mason",
+    "https://facebook.example/bmason50",
+    "https://facebook.example/patrickmason1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/brandon_mason",
+   "site": "facebook",
+   "handle": "brandon_mason",
+   "name": "Brandon Mason",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 865,
+   "posts": [
+    {
+     "posted_at": "2026-09-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/masond"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bmason50",
+   "site": "facebook",
+   "handle": "bmason50",
+   "name": "Brandon Mason",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 313,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-11-15",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2024-10-18",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/masond"
+   ]
+  },
+  {
+   "url": "https://facebook.example/patrickmason1964",
+   "site": "facebook",
+   "handle": "patrickmason1964",
+   "name": "Patrick Mason",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 296,
+   "posts": [
+    {
+     "posted_at": "2026-10-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-31",
+     "text": "New spot in Salt Lake City, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/masond"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/masond"
+ ],
+ "target": "https://instagram.example/masond",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

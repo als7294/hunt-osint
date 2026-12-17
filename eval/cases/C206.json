@@ -1,0 +1,28 @@
+{
+ "id": "C206",
+ "kind": "next",
+ "person": "P206",
+ "typed": {
+  "names": [
+   "Michelle Johnston",
+   "Michelle Stefanie Johnston"
+  ],
+  "dob": "2008-04-19",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "mjohnstonmfmjb@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Michelle Johnston Phoenix",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

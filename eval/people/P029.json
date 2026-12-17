@@ -1,0 +1,68 @@
+{
+ "id": "P029",
+ "name": "Brian Smith",
+ "first": "Brian",
+ "middle": "Johnny",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "Brian J Smith"
+ ],
+ "dob": "2004-12-09",
+ "age": 21,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "938 David Rapid Road",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2009-01-13",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Elizabeth Smith",
+   "relation": "cousin",
+   "age": 68,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Tammie Smith",
+   "relation": "brother",
+   "age": 64,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Amy Smith",
+   "relation": "daughter",
+   "age": 75,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Parker Smith",
+   "relation": "spouse",
+   "age": 60,
+   "city": "Fargo",
+   "state": "ND"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Chen-Hall LLC",
+   "title": "Cook",
+   "from": "2023-11-21",
+   "to": null
+  }
+ ],
+ "emails": [
+  "bsmithl20q5@mail.example"
+ ],
+ "phones": [
+  "+12677352728"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

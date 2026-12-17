@@ -1,0 +1,77 @@
+{
+ "id": "C170",
+ "kind": "abstain",
+ "person": "P170",
+ "typed": {
+  "names": [
+   "Ronald Fox"
+  ],
+  "dob": "1970-03-24",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "ronaldfoximcr8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/foxr52",
+   "site": "x",
+   "handle": "foxr52",
+   "name": "Ronald Fox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 58,
+   "posts": [
+    {
+     "posted_at": "2026-02-09",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/foxr65",
+   "site": "instagram",
+   "handle": "foxr65",
+   "name": "Ronald Fox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 19,
+   "posts": [
+    {
+     "posted_at": "2025-03-28",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@foxr68",
+   "site": "tiktok",
+   "handle": "foxr68",
+   "name": "Ronald Fox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 20,
+   "posts": [
+    {
+     "posted_at": "2026-01-18",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

@@ -1,0 +1,93 @@
+{
+ "id": "P121",
+ "name": "Erica Davis",
+ "first": "Erica",
+ "middle": "Amy",
+ "last": "Davis",
+ "maiden_name": null,
+ "aliases": [
+  "Erica A Davis"
+ ],
+ "dob": "1966-07-07",
+ "age": 60,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "96561 Kristina Common",
+   "city": "Jacksonville",
+   "state": "FL",
+   "from": "2018-06-17",
+   "to": null
+  },
+  {
+   "address": "3890 Michelle Inlet",
+   "city": "Columbus",
+   "state": "OH",
+   "from": "1992-12-13",
+   "to": "2018-06-17"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Adam Davis",
+   "relation": "mother",
+   "age": 46,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Julie Davis",
+   "relation": "spouse",
+   "age": 72,
+   "city": "Manchester",
+   "state": "NH"
+  },
+  {
+   "name": "Alfred Davis",
+   "relation": "daughter",
+   "age": 26,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Robert Davis",
+   "relation": "brother",
+   "age": 59,
+   "city": "Anchorage",
+   "state": "AK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Moore Corp",
+   "title": "Security Guard",
+   "from": "2014-01-18",
+   "to": null
+  },
+  {
+   "name": "Miller, Johnson and Cooper Stores Corp",
+   "title": "Security Guard",
+   "from": "1984-07-27",
+   "to": "1991-08-18"
+  },
+  {
+   "name": "Jones-Gibson Health Corp",
+   "title": "Home Health Aide",
+   "from": "1991-08-18",
+   "to": "1998-06-18"
+  },
+  {
+   "name": "Klein, Ward and Brown Civic Services Inc",
+   "title": "Security Guard",
+   "from": "1998-06-18",
+   "to": "2014-01-18"
+  }
+ ],
+ "emails": [
+  "edavisp0e21@mail.example"
+ ],
+ "phones": [
+  "+15345287428"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

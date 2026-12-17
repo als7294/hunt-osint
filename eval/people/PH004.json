@@ -1,0 +1,87 @@
+{
+ "id": "PH004",
+ "name": "Steven Jones",
+ "first": "Steven",
+ "middle": "Anthony",
+ "last": "Jones",
+ "maiden_name": null,
+ "aliases": [
+  "Steven A Jones"
+ ],
+ "dob": "1984-02-03",
+ "age": 42,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "846 Felicia Prairie",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2009-09-02",
+   "to": null
+  },
+  {
+   "address": "65635 Johnson Inlet",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2007-06-28",
+   "to": "2009-09-02"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kathryn Jones",
+   "relation": "daughter",
+   "age": 50,
+   "city": "Portland",
+   "state": "OR"
+  },
+  {
+   "name": "Francisco Jones",
+   "relation": "cousin",
+   "age": 46,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Christopher Jones",
+   "relation": "father",
+   "age": 35,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Kathleen Jones",
+   "relation": "son",
+   "age": 24,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Khan-Anderson",
+   "title": "Bus Driver",
+   "from": "2015-03-17",
+   "to": null
+  },
+  {
+   "name": "Hawkins, Hill and Higgins Farms Inc",
+   "title": "Bus Driver",
+   "from": "2002-08-28",
+   "to": "2006-06-21"
+  },
+  {
+   "name": "Johnson Growers Inc",
+   "title": "Bus Driver",
+   "from": "2006-06-21",
+   "to": "2015-03-17"
+  }
+ ],
+ "emails": [
+  "steven.jonesb3chg@mail.example"
+ ],
+ "phones": [
+  "+19802491201"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

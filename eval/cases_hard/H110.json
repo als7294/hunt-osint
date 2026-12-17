@@ -1,0 +1,184 @@
+{
+ "id": "H110",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH110",
+ "typed": {
+  "names": [
+   "Jessica Morrison",
+   "Jessica Katherine Morrison"
+  ],
+  "dob": "1947-08-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "jessicamorrisoni725t@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jason.morrison",
+   "site": "facebook",
+   "handle": "jason.morrison",
+   "name": "Jason Morrison",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 515,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jmorrison"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cmorrison35",
+   "site": "facebook",
+   "handle": "cmorrison35",
+   "name": "Cody Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 218,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-05-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jmorrison"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessicamorrison",
+   "site": "facebook",
+   "handle": "jessicamorrison",
+   "name": "Jessica Kurt Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 898,
+   "posts": [
+    {
+     "posted_at": "2026-06-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/smorrison17",
+   "site": "facebook",
+   "handle": "smorrison17",
+   "name": "Sarah Morrison",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 674,
+   "posts": [
+    {
+     "posted_at": "2026-03-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jmorrison"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jmorrison",
+   "site": "facebook",
+   "handle": "jmorrison",
+   "name": "Jessica K. Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "August 3",
+   "private": false,
+   "followers": 831,
+   "posts": [
+    {
+     "posted_at": "2026-01-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-19",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cmorrison35",
+    "https://facebook.example/smorrison17",
+    "https://facebook.example/jason.morrison"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/jmorrison",
+ "expect": {
+  "same": [
+   "https://facebook.example/jmorrison"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/jessicamorrison",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/cmorrison35",
+   "https://facebook.example/smorrison17",
+   "https://facebook.example/jason.morrison"
+  ]
+ },
+ "why": "'Jessica K. Morrison' fits Katherine by its initial, with relatives among its friends: same. 'Jessica Kurt Morrison' in the same city starts with the same letter but Kurt is not Katherine: not same (middle_name)."
+}

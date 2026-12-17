@@ -1,0 +1,210 @@
+{
+ "id": "C005",
+ "kind": "match",
+ "person": "P005",
+ "typed": {
+  "names": [
+   "Joseph Cervantes",
+   "Joseph Christopher Cervantes"
+  ],
+  "dob": "1961-06-25",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "josephcervantesztt83@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/josephcervantes1972",
+   "site": "instagram",
+   "handle": "josephcervantes1972",
+   "name": "Joseph Cervantes",
+   "bio": "New York | Wall-Jackson LLC",
+   "location": "New York, NY",
+   "birthday": "June 25",
+   "private": false,
+   "followers": 767,
+   "posts": [
+    {
+     "posted_at": "2026-07-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Dinner with Joshua Cervantes"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-12-25",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-10-27",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-07-09",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-06-25",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/joshuacervantes1961",
+    "https://facebook.example/cervantesd1997",
+    "https://facebook.example/andrewcervantes75"
+   ]
+  },
+  {
+   "url": "https://instagram.example/josephcervantes",
+   "site": "instagram",
+   "handle": "josephcervantes",
+   "name": "Joseph Alexander Cervantes",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 888,
+   "posts": [
+    {
+     "posted_at": "2026-05-26",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-03-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/andrewcervantes75",
+   "site": "facebook",
+   "handle": "andrewcervantes75",
+   "name": "Andrew Cervantes",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 437,
+   "posts": [
+    {
+     "posted_at": "2026-05-29",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2026-01-20",
+     "text": "New spot in Austin, would go again"
+    },
+    {
+     "posted_at": "2025-07-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/josephcervantes1972"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cervantesd1997",
+   "site": "facebook",
+   "handle": "cervantesd1997",
+   "name": "Derek Cervantes",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 891,
+   "posts": [
+    {
+     "posted_at": "2026-09-15",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2026-06-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Sunday in New Orleans"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/josephcervantes1972"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joshuacervantes1961",
+   "site": "facebook",
+   "handle": "joshuacervantes1961",
+   "name": "Joshua Cervantes",
+   "bio": "Detroit, MI",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 55,
+   "posts": [
+    {
+     "posted_at": "2026-03-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-13",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/josephcervantes1972"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/josephcervantes1972",
+ "expect": {
+  "same": [
+   "https://instagram.example/josephcervantes1972"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/josephcervantes",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/joshuacervantes1961",
+   "https://facebook.example/cervantesd1997",
+   "https://facebook.example/andrewcervantes75"
+  ]
+ },
+ "why": "one true instagram account; decoys: middle_name"
+}

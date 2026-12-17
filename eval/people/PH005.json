@@ -1,0 +1,89 @@
+{
+ "id": "PH005",
+ "name": "Nicholas Flores",
+ "first": "Nicholas",
+ "middle": "Isaac",
+ "last": "Flores",
+ "maiden_name": null,
+ "aliases": [
+  "Nicholas I Flores"
+ ],
+ "dob": "1981-12-15",
+ "age": 44,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "4217 James Avenue",
+   "city": "New York",
+   "state": "NY",
+   "from": "2022-09-06",
+   "to": null
+  },
+  {
+   "address": "89798 Megan Point",
+   "city": "New Orleans",
+   "state": "LA",
+   "from": "2016-09-21",
+   "to": "2022-09-06"
+  },
+  {
+   "address": "95094 Tapia Port Road",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "2013-06-10",
+   "to": "2016-09-21"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Maria Flores",
+   "relation": "spouse",
+   "age": 51,
+   "city": "Billings",
+   "state": "MT"
+  },
+  {
+   "name": "Joanne Flores",
+   "relation": "sister",
+   "age": 65,
+   "city": "Albuquerque",
+   "state": "NM"
+  },
+  {
+   "name": "Danny Flores",
+   "relation": "father",
+   "age": 36,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Lena Flores",
+   "relation": "aunt",
+   "age": 46,
+   "city": "Albuquerque",
+   "state": "NM"
+  },
+  {
+   "name": "Eric Flores",
+   "relation": "brother",
+   "age": 37,
+   "city": "Portland",
+   "state": "OR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Small, Summers and Powell Academy Inc",
+   "title": "Cleaner",
+   "from": "1991-07-23",
+   "to": "2016-04-20"
+  }
+ ],
+ "emails": [
+  "nfloresyikzq@mail.example"
+ ],
+ "phones": [
+  "+16784319546"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

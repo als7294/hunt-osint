@@ -1,0 +1,30 @@
+{
+ "id": "C192",
+ "kind": "next",
+ "person": "P192",
+ "typed": {
+  "names": [
+   "Mark Kidd",
+   "Mark Randy Kidd"
+  ],
+  "dob": "1962-02-26",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "mkiddzecw4@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Mark Kidd Houston"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "mkiddzecw4",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

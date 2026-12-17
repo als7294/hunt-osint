@@ -1,0 +1,41 @@
+{
+ "id": "C151",
+ "kind": "abstain",
+ "person": "P151",
+ "typed": {
+  "names": [
+   "Terry Patterson"
+  ],
+  "dob": "1989-07-31",
+  "city": "Charleston, WV",
+  "handles": [],
+  "emails": [
+   "terrypattersonji4ol@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/tpatterson9",
+   "site": "x",
+   "handle": "tpatterson9",
+   "name": "Terry Patterson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 13,
+   "posts": [
+    {
+     "posted_at": "2026-06-17",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

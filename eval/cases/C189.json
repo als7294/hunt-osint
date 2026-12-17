@@ -1,0 +1,31 @@
+{
+ "id": "C189",
+ "kind": "next",
+ "person": "P189",
+ "typed": {
+  "names": [
+   "Jeremy Meyer",
+   "Jeremy Michael Meyer"
+  ],
+  "dob": "1957-02-10",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "home@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Jeremy Meyer Los Angeles",
+  "home@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Sierra Meyer Columbus",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

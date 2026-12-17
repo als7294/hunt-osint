@@ -1,0 +1,272 @@
+{
+ "id": "C091",
+ "kind": "match",
+ "person": "P091",
+ "typed": {
+  "names": [
+   "Mackenzie Jones",
+   "Mackenzie Maria Jones"
+  ],
+  "dob": "1947-01-06",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "mackenziejonesuhneg@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jordan.jones1977",
+   "site": "facebook",
+   "handle": "jordan.jones1977",
+   "name": "Jordan Jones",
+   "bio": "Portland, ME",
+   "location": "Portland, ME",
+   "birthday": null,
+   "private": false,
+   "followers": 732,
+   "posts": [
+    {
+     "posted_at": "2024-12-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-03",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2024-06-26",
+     "text": "New spot in Portland, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jonesm1980"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mackenzie.jones",
+   "site": "facebook",
+   "handle": "mackenzie.jones",
+   "name": "Mackenzie Jones",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 186,
+   "posts": [
+    {
+     "posted_at": "2025-01-06",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-10-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-25",
+     "text": "New spot in San Diego, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/mackenziejones72",
+   "site": "instagram",
+   "handle": "mackenziejones72",
+   "name": "Mackenzie Albert Jones",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 876,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-24",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2024-06-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/aliciajones",
+   "site": "facebook",
+   "handle": "aliciajones",
+   "name": "Alicia Jones",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 712,
+   "posts": [
+    {
+     "posted_at": "2026-04-02",
+     "text": "Sunday in Fargo"
+    },
+    {
+     "posted_at": "2026-03-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-28",
+     "text": "New spot in Fargo, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jonesm1980"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jonesm1980",
+   "site": "tiktok",
+   "handle": "jonesm1980",
+   "name": "Mackenzie Jones",
+   "bio": "Family first · San Diego",
+   "location": "San Diego, CA",
+   "birthday": "January 6",
+   "private": false,
+   "followers": 715,
+   "posts": [
+    {
+     "posted_at": "2026-08-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Dinner with Jordan Jones"
+    },
+    {
+     "posted_at": "2025-07-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-06",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-11-27",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2024-01-06",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jordan.jones1977",
+    "https://facebook.example/tjones1970",
+    "https://facebook.example/aliciajones"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tjones1970",
+   "site": "facebook",
+   "handle": "tjones1970",
+   "name": "Todd Jones",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 467,
+   "posts": [
+    {
+     "posted_at": "2025-10-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jonesm1980"
+   ]
+  },
+  {
+   "url": "https://instagram.example/mjones88",
+   "site": "instagram",
+   "handle": "mjones88",
+   "name": "Mackenzie Jones",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 513,
+   "posts": [
+    {
+     "posted_at": "2026-10-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-03",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2026-06-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-03",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2024-11-01",
+     "text": "Sunday in Seattle"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@jonesm1980",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jonesm1980"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/mjones88",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://instagram.example/mackenziejones72",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/mackenzie.jones"
+  ],
+  "relatives": [
+   "https://facebook.example/jordan.jones1977",
+   "https://facebook.example/tjones1970",
+   "https://facebook.example/aliciajones"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city, middle_name, relative"
+}

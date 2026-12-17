@@ -1,0 +1,73 @@
+{
+ "id": "PH095",
+ "name": "Raymond Deleon",
+ "first": "Raymond",
+ "middle": null,
+ "last": "Deleon",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1988-04-07",
+ "age": 38,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "939 Thompson Port Road",
+   "city": "Detroit",
+   "state": "MI",
+   "from": "2015-01-04",
+   "to": null
+  },
+  {
+   "address": "26018 Hamilton Walk",
+   "city": "Boise",
+   "state": "ID",
+   "from": "2011-12-22",
+   "to": "2015-01-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Tanya Deleon",
+   "relation": "spouse",
+   "age": 67,
+   "city": "Des Moines",
+   "state": "IA"
+  },
+  {
+   "name": "Elizabeth Deleon",
+   "relation": "aunt",
+   "age": 78,
+   "city": "Burlington",
+   "state": "VT"
+  },
+  {
+   "name": "Robert Deleon",
+   "relation": "daughter",
+   "age": 76,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Paula Deleon",
+   "relation": "son",
+   "age": 31,
+   "city": "Columbus",
+   "state": "OH"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Atkinson, Mooney and Anderson Inc",
+   "title": "Nurse",
+   "from": "2014-08-26",
+   "to": null
+  }
+ ],
+ "emails": [
+  "raymonddeleoncwfll@mail.example"
+ ],
+ "phones": [
+  "+19016904320"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

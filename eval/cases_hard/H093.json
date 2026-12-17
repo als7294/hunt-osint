@@ -1,0 +1,92 @@
+{
+ "id": "H093",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH093",
+ "typed": {
+  "names": [
+   "Cindy Garcia",
+   "Cindy Susan Garcia"
+  ],
+  "dob": "2001-01-05",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "cindygarciadyb2r@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@cindy.garcia5",
+   "site": "tiktok",
+   "handle": "cindy.garcia5",
+   "name": "Cindy Garcia",
+   "bio": "Vivo en New York · cumple 5 de febrero",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 702,
+   "posts": [
+    {
+     "posted_at": "2026-07-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-10-03",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/cindy_garcia",
+   "site": "instagram",
+   "handle": "cindy_garcia",
+   "name": "Cindy Garcia",
+   "bio": "Cumpleaños 5 de enero 🎉 · Vivo en New York",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 852,
+   "posts": [
+    {
+     "posted_at": "2026-04-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-06",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-03-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/cindy_garcia",
+ "expect": {
+  "same": [
+   "https://instagram.example/cindy_garcia"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@cindy.garcia5",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 5 de enero' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 5 de febrero' is another day: not same (birthday)."
+}

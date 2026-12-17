@@ -1,0 +1,37 @@
+{
+ "id": "C161",
+ "kind": "abstain",
+ "person": "P161",
+ "typed": {
+  "names": [
+   "Emma Ho",
+   "Emma Lauren Ho"
+  ],
+  "dob": "1989-09-16",
+  "city": "Tampa, FL",
+  "handles": [],
+  "emails": [
+   "emmahoho1kg@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/eho1961",
+   "site": "instagram",
+   "handle": "eho1961",
+   "name": "Emma Ho",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 33,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

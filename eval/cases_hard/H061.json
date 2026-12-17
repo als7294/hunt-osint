@@ -1,0 +1,158 @@
+{
+ "id": "H061",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH061",
+ "typed": {
+  "names": [
+   "Edward Lopez",
+   "Edward Robert Lopez"
+  ],
+  "dob": "2005-02-26",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "elopezcorse@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/edward_lopez93sr",
+   "site": "facebook",
+   "handle": "edward_lopez93sr",
+   "name": "Edward Lopez",
+   "bio": "Erie, PA · proud parent & grandparent",
+   "location": "Erie, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 42,
+   "posts": [
+    {
+     "posted_at": "2026-09-22",
+     "text": "Sunday in Erie"
+    },
+    {
+     "posted_at": "2026-03-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-05",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@edward.lopez95"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mlopez",
+   "site": "facebook",
+   "handle": "mlopez",
+   "name": "Melanie Lopez",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 866,
+   "posts": [
+    {
+     "posted_at": "2026-10-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@edward.lopez95"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@edward.lopez95",
+   "site": "tiktok",
+   "handle": "edward.lopez95",
+   "name": "Edward Lopez",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "February 26",
+   "private": false,
+   "followers": 527,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-05-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mlopez",
+    "https://facebook.example/thomas.lopez",
+    "https://facebook.example/edward_lopez93sr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/thomas.lopez",
+   "site": "facebook",
+   "handle": "thomas.lopez",
+   "name": "Thomas Lopez",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 791,
+   "posts": [
+    {
+     "posted_at": "2025-11-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@edward.lopez95"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@edward.lopez95",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@edward.lopez95"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/edward_lopez93sr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mlopez",
+   "https://facebook.example/thomas.lopez",
+   "https://facebook.example/edward_lopez93sr"
+  ]
+ },
+ "why": "Their father has the same name, Edward Lopez, lives in Erie (the file says so; they never lived there) and is 51: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

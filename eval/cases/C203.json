@@ -1,0 +1,30 @@
+{
+ "id": "C203",
+ "kind": "next",
+ "person": "P203",
+ "typed": {
+  "names": [
+   "Martin Welch"
+  ],
+  "dob": "1956-10-11",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "contact@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Martin Welch Charlotte",
+  "contact@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Christina Welch New York",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

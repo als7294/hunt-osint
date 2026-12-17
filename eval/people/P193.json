@@ -1,0 +1,87 @@
+{
+ "id": "P193",
+ "name": "Jessica Davis",
+ "first": "Jessica",
+ "middle": "Jill",
+ "last": "Davis",
+ "maiden_name": "Barnett",
+ "aliases": [
+  "Jessica J Davis"
+ ],
+ "dob": "1990-12-26",
+ "age": 35,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "4066 Patricia Mission Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2009-11-18",
+   "to": null
+  },
+  {
+   "address": "9686 Tammy Road",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2006-07-08",
+   "to": "2009-11-18"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Timothy Barnett",
+   "relation": "mother",
+   "age": 37,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Dakota Davis",
+   "relation": "brother",
+   "age": 57,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Christopher Barnett",
+   "relation": "father",
+   "age": 35,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Robert Davis",
+   "relation": "son",
+   "age": 55,
+   "city": "San Francisco",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Tyler Inc",
+   "title": "Data Analyst",
+   "from": "2021-12-09",
+   "to": null
+  },
+  {
+   "name": "Perkins-Gardner Technologies LLC",
+   "title": "Systems Administrator",
+   "from": "2016-12-23",
+   "to": "2017-10-10"
+  },
+  {
+   "name": "Kerr, Holmes and Brown Power Inc",
+   "title": "Web Developer",
+   "from": "2017-10-10",
+   "to": "2021-12-09"
+  }
+ ],
+ "emails": [
+  "jessica.daviswlyl7@mail.example"
+ ],
+ "phones": [
+  "+15619731298"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "C158",
+ "kind": "abstain",
+ "person": "P158",
+ "typed": {
+  "names": [
+   "Douglas Fleming",
+   "Douglas Troy Fleming"
+  ],
+  "dob": "1980-01-09",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "douglas.flemingq19i7@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@douglas.fleming1986",
+   "site": "tiktok",
+   "handle": "douglas.fleming1986",
+   "name": "Douglas Fleming",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 48,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

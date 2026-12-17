@@ -1,0 +1,37 @@
+{
+ "id": "C162",
+ "kind": "abstain",
+ "person": "P162",
+ "typed": {
+  "names": [
+   "Kristen Mcdonald",
+   "Kristen Michelle Mcdonald"
+  ],
+  "dob": "2004-11-30",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "kmcdonaldevm9j@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/kristenmcdonald1976",
+   "site": "instagram",
+   "handle": "kristenmcdonald1976",
+   "name": "Kristen Mcdonald",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 56,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

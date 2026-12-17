@@ -1,0 +1,71 @@
+{
+ "id": "C197",
+ "kind": "next",
+ "person": "P197",
+ "typed": {
+  "names": [
+   "Ronald Jones",
+   "Ronald Gene Jones"
+  ],
+  "dob": "2006-07-21",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "mail@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sjones",
+   "site": "facebook",
+   "handle": "sjones",
+   "name": "Stephanie Jones",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 869,
+   "posts": [
+    {
+     "posted_at": "2026-10-16",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-10",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/patricia.lin1995",
+    "https://instagram.example/chloe.cruz1987",
+    "https://instagram.example/mbaker24",
+    "https://instagram.example/jenningsc1993",
+    "https://instagram.example/jared_hutchinson",
+    "https://instagram.example/amaldonado"
+   ]
+  }
+ ],
+ "tried": [
+  "Ronald Jones Indianapolis",
+  "mail@mail.example",
+  "Stephanie Jones New York"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/sjones",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

@@ -1,0 +1,202 @@
+{
+ "id": "C069",
+ "kind": "match",
+ "person": "P069",
+ "typed": {
+  "names": [
+   "Taylor Sparks"
+  ],
+  "dob": "2005-12-19",
+  "city": "Charleston, WV",
+  "handles": [],
+  "emails": [
+   "tsparksdpn9k@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@taylor.sparks1964",
+   "site": "tiktok",
+   "handle": "taylor.sparks1964",
+   "name": "Taylor Sparks",
+   "bio": "Charleston, WV",
+   "location": "Charleston, WV",
+   "birthday": "December 19",
+   "private": false,
+   "followers": 345,
+   "posts": [
+    {
+     "posted_at": "2026-09-22",
+     "text": "New spot in Charleston, would go again"
+    },
+    {
+     "posted_at": "2026-05-16",
+     "text": "Dinner with Michael Sparks"
+    },
+    {
+     "posted_at": "2025-12-19",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-12-14",
+     "text": "New spot in Charleston, would go again"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "Sunday in Charleston"
+    },
+    {
+     "posted_at": "2025-09-26",
+     "text": "New spot in Charleston, would go again"
+    },
+    {
+     "posted_at": "2024-12-19",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael.sparks1970",
+    "https://facebook.example/stephen_sparks23",
+    "https://facebook.example/susan_sparks"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.sparks1970",
+   "site": "facebook",
+   "handle": "michael.sparks1970",
+   "name": "Michael Sparks",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": null,
+   "private": false,
+   "followers": 216,
+   "posts": [
+    {
+     "posted_at": "2025-07-23",
+     "text": "New spot in Des Moines, would go again"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "New spot in Des Moines, would go again"
+    },
+    {
+     "posted_at": "2025-04-23",
+     "text": "Sunday in Des Moines"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@taylor.sparks1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/susan_sparks",
+   "site": "facebook",
+   "handle": "susan_sparks",
+   "name": "Susan Sparks",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 369,
+   "posts": [
+    {
+     "posted_at": "2026-07-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@taylor.sparks1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/stephen_sparks23",
+   "site": "facebook",
+   "handle": "stephen_sparks23",
+   "name": "Stephen Sparks",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 426,
+   "posts": [
+    {
+     "posted_at": "2026-05-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@taylor.sparks1964"
+   ]
+  },
+  {
+   "url": "https://instagram.example/sparkst62",
+   "site": "instagram",
+   "handle": "sparkst62",
+   "name": "Taylor Sparks",
+   "bio": "Charleston, WV",
+   "location": "Charleston, WV",
+   "birthday": null,
+   "private": false,
+   "followers": 58,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-08",
+     "text": "Sunday in Charleston"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "New spot in Charleston, would go again"
+    },
+    {
+     "posted_at": "2024-08-10",
+     "text": "Sunday in Charleston"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@taylor.sparks1964",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@taylor.sparks1964"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/sparkst62"
+  ],
+  "relatives": [
+   "https://facebook.example/michael.sparks1970",
+   "https://facebook.example/stephen_sparks23",
+   "https://facebook.example/susan_sparks"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative"
+}

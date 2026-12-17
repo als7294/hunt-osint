@@ -1,0 +1,184 @@
+{
+ "id": "H006",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH006",
+ "typed": {
+  "names": [
+   "Stephanie Bradley",
+   "Stephanie Katherine Bradley"
+  ],
+  "dob": "1986-11-02",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "stephaniebradleyc9bhf@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/raymond.bradley",
+   "site": "facebook",
+   "handle": "raymond.bradley",
+   "name": "Raymond Bradley",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 674,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/stephanie.bradley"
+   ]
+  },
+  {
+   "url": "https://facebook.example/emmabradley",
+   "site": "facebook",
+   "handle": "emmabradley",
+   "name": "Emma Bradley",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 532,
+   "posts": [
+    {
+     "posted_at": "2026-09-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/stephanie.bradley"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@stephanie_bradley",
+   "site": "tiktok",
+   "handle": "stephanie_bradley",
+   "name": "Stephanie Bradley",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 660,
+   "posts": [
+    {
+     "posted_at": "2026-03-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/keith_bradley",
+   "site": "facebook",
+   "handle": "keith_bradley",
+   "name": "Keith Bradley",
+   "bio": "Bridgeport, CT",
+   "location": "Bridgeport, CT",
+   "birthday": null,
+   "private": false,
+   "followers": 432,
+   "posts": [
+    {
+     "posted_at": "2026-06-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-27",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/stephanie.bradley"
+   ]
+  },
+  {
+   "url": "https://instagram.example/stephanie.bradley",
+   "site": "instagram",
+   "handle": "stephanie.bradley",
+   "name": "Steph Bradley",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "November 2",
+   "private": false,
+   "followers": 162,
+   "posts": [
+    {
+     "posted_at": "2026-06-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-16",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/keith_bradley",
+    "https://facebook.example/raymond.bradley",
+    "https://facebook.example/emmabradley"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/stephanie.bradley",
+ "expect": {
+  "same": [
+   "https://instagram.example/stephanie.bradley"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@stephanie_bradley",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/keith_bradley",
+   "https://facebook.example/raymond.bradley",
+   "https://facebook.example/emmabradley"
+  ]
+ },
+ "why": "'Steph Bradley' is Stephanie by a common nickname, with their birthday and relatives among its friends: same. The 'Stephanie Bradley' in Billings, a city they never lived in: not same (city)."
+}

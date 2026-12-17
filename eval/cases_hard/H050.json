@@ -1,0 +1,183 @@
+{
+ "id": "H050",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH050",
+ "typed": {
+  "names": [
+   "Andrea Gordon"
+  ],
+  "dob": "1977-09-15",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "andreagordonweas0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tommy.gordon",
+   "site": "facebook",
+   "handle": "tommy.gordon",
+   "name": "Tommy Gordon",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 92,
+   "posts": [
+    {
+     "posted_at": "2026-05-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/andreagordon"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gabrielle.gordon18",
+   "site": "facebook",
+   "handle": "gabrielle.gordon18",
+   "name": "Gabrielle Gordon",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 47,
+   "posts": [
+    {
+     "posted_at": "2026-09-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/andreagordon"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sarahgordon",
+   "site": "facebook",
+   "handle": "sarahgordon",
+   "name": "Sarah Gordon",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 49,
+   "posts": [
+    {
+     "posted_at": "2026-11-29",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-03-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-10",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/andreagordon"
+   ]
+  },
+  {
+   "url": "https://facebook.example/andreagordon",
+   "site": "facebook",
+   "handle": "andreagordon",
+   "name": "Andrea Gordon",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "September 15",
+   "private": false,
+   "followers": 227,
+   "posts": [
+    {
+     "posted_at": "2026-06-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sarahgordon",
+    "https://facebook.example/gabrielle.gordon18",
+    "https://facebook.example/tommy.gordon"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@andrea_gordon6",
+   "site": "tiktok",
+   "handle": "andrea_gordon6",
+   "name": "Andrea Gordon",
+   "bio": "16 y/o · Los Angeles 🏀",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 710,
+   "posts": [
+    {
+     "posted_at": "2026-11-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-12",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/andreagordon",
+ "expect": {
+  "same": [
+   "https://facebook.example/andreagordon"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@andrea_gordon6",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/sarahgordon",
+   "https://facebook.example/gabrielle.gordon18",
+   "https://facebook.example/tommy.gordon"
+  ]
+ },
+ "why": "'Andrea Gordon' is 49; a namesake in Los Angeles whose recent bio says 16 y/o and whose posts are all from the last months: not same (age). The account with their birthday and relatives: same."
+}

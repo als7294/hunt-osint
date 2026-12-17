@@ -1,0 +1,92 @@
+{
+ "id": "H097",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH097",
+ "typed": {
+  "names": [
+   "Matthew Garrett",
+   "Matthew Mark Garrett"
+  ],
+  "dob": "1978-05-15",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "matthewgarrettduqsd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/matthew.garrett",
+   "site": "facebook",
+   "handle": "matthew.garrett",
+   "name": "Matthew Garrett",
+   "bio": "Cumpleaños 15 de mayo 🎉 · Vivo en Phoenix",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 501,
+   "posts": [
+    {
+     "posted_at": "2026-10-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-20",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/mgarrett64",
+   "site": "instagram",
+   "handle": "mgarrett64",
+   "name": "Matthew Garrett",
+   "bio": "Vivo en Phoenix · cumple 15 de junio",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 636,
+   "posts": [
+    {
+     "posted_at": "2026-10-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/matthew.garrett",
+ "expect": {
+  "same": [
+   "https://facebook.example/matthew.garrett"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/mgarrett64",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 15 de mayo' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 15 de junio' is another day: not same (birthday)."
+}

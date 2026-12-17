@@ -1,0 +1,82 @@
+{
+ "id": "P009",
+ "name": "Amanda Lopez",
+ "first": "Amanda",
+ "middle": "Lisa",
+ "last": "Lopez",
+ "maiden_name": null,
+ "aliases": [
+  "Amanda L Lopez"
+ ],
+ "dob": "1994-10-29",
+ "age": 32,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "498 Raymond Tunnel Road",
+   "city": "Omaha",
+   "state": "NE",
+   "from": "2015-03-04",
+   "to": null
+  },
+  {
+   "address": "6002 Oliver Cliff",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "2012-10-05",
+   "to": "2015-03-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Susan Lopez",
+   "relation": "sister",
+   "age": 28,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Danielle Lopez",
+   "relation": "aunt",
+   "age": 18,
+   "city": "Wichita",
+   "state": "KS"
+  },
+  {
+   "name": "Donna Lopez",
+   "relation": "daughter",
+   "age": 74,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Shane Lopez",
+   "relation": "mother",
+   "age": 50,
+   "city": "Anchorage",
+   "state": "AK"
+  },
+  {
+   "name": "Michael Lopez",
+   "relation": "spouse",
+   "age": 29,
+   "city": "El Paso",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Morales Works Inc",
+   "title": "Delivery Driver",
+   "from": "1996-06-01",
+   "to": "2022-11-04"
+  }
+ ],
+ "emails": [
+  "amandalopezop6zf@mail.example"
+ ],
+ "phones": [
+  "+15205934122"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

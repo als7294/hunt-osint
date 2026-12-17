@@ -1,0 +1,82 @@
+{
+ "id": "P090",
+ "name": "William Baker",
+ "first": "William",
+ "middle": "Colin",
+ "last": "Baker",
+ "maiden_name": null,
+ "aliases": [
+  "William C Baker"
+ ],
+ "dob": "2007-04-22",
+ "age": 19,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "9592 Suzanne Alley",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2016-05-11",
+   "to": null
+  },
+  {
+   "address": "22021 Diane Point",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2012-08-25",
+   "to": "2016-05-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Breanna Baker",
+   "relation": "sister",
+   "age": 62,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Patricia Baker",
+   "relation": "cousin",
+   "age": 23,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "George Baker",
+   "relation": "son",
+   "age": 79,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Michael Baker",
+   "relation": "daughter",
+   "age": 61,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Kyle Baker",
+   "relation": "father",
+   "age": 58,
+   "city": "Denver",
+   "state": "CO"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Wilkins Banking Inc",
+   "title": "Recruiter",
+   "from": "1997-12-17",
+   "to": "2015-03-04"
+  }
+ ],
+ "emails": [
+  "wbakerxa2pd@mail.example"
+ ],
+ "phones": [
+  "+19083186825"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

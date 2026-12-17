@@ -1,0 +1,296 @@
+{
+ "id": "C093",
+ "kind": "match",
+ "person": "P093",
+ "typed": {
+  "names": [
+   "Albert Torres",
+   "Albert Cody Torres"
+  ],
+  "dob": "1961-08-12",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "albert.torresowtrm@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/briantorres1994",
+   "site": "facebook",
+   "handle": "briantorres1994",
+   "name": "Brian Torres",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 600,
+   "posts": [
+    {
+     "posted_at": "2026-03-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-07-16",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@atorres"
+   ]
+  },
+  {
+   "url": "https://x.example/alberttorres37",
+   "site": "x",
+   "handle": "alberttorres37",
+   "name": "Albert Adam Torres",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 850,
+   "posts": [
+    {
+     "posted_at": "2026-01-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-03-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/kelsey.torres6",
+   "site": "facebook",
+   "handle": "kelsey.torres6",
+   "name": "Kelsey Torres",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 624,
+   "posts": [
+    {
+     "posted_at": "2025-06-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@atorres"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@atorres",
+   "site": "tiktok",
+   "handle": "atorres",
+   "name": "Albert Torres",
+   "bio": "Indianapolis | Green, Ho and Cox Stores LLC",
+   "location": "Indianapolis, IN",
+   "birthday": "August 12",
+   "private": false,
+   "followers": 715,
+   "posts": [
+    {
+     "posted_at": "2026-11-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-25",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-03",
+     "text": "Dinner with Sandra Torres"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-11-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-24",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2024-08-12",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-30",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sandra_torres",
+    "https://facebook.example/kelsey.torres6",
+    "https://facebook.example/briantorres1994"
+   ]
+  },
+  {
+   "url": "https://facebook.example/albert.torres",
+   "site": "facebook",
+   "handle": "albert.torres",
+   "name": "Albert Torres",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "September 12",
+   "private": false,
+   "followers": 509,
+   "posts": [
+    {
+     "posted_at": "2026-04-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-05",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-09-12",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-12-16",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2024-09-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-12",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/albert.torres1987",
+   "site": "facebook",
+   "handle": "albert.torres1987",
+   "name": "Albert Torres",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 825,
+   "posts": [
+    {
+     "posted_at": "2026-08-20",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-03-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-21",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/sandra_torres",
+   "site": "facebook",
+   "handle": "sandra_torres",
+   "name": "Sandra Torres",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 479,
+   "posts": [
+    {
+     "posted_at": "2026-04-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-07",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@atorres"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@atorres",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@atorres"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/albert.torres",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://x.example/alberttorres37",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/albert.torres1987"
+  ],
+  "relatives": [
+   "https://facebook.example/sandra_torres",
+   "https://facebook.example/kelsey.torres6",
+   "https://facebook.example/briantorres1994"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, relative, middle_name"
+}

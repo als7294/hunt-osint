@@ -1,0 +1,207 @@
+{
+ "id": "C072",
+ "kind": "match",
+ "person": "P072",
+ "typed": {
+  "names": [
+   "Luis Hopkins",
+   "Luis Eric Hopkins"
+  ],
+  "dob": "1972-06-04",
+  "city": "Wilmington, DE",
+  "handles": [],
+  "emails": [
+   "luishopkinsvdfbt@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jessicahopkins6",
+   "site": "facebook",
+   "handle": "jessicahopkins6",
+   "name": "Jessica Hopkins",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 108,
+   "posts": [
+    {
+     "posted_at": "2026-04-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-21",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-02-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/luis.hopkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/davidhopkins81",
+   "site": "facebook",
+   "handle": "davidhopkins81",
+   "name": "David Hopkins",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 483,
+   "posts": [
+    {
+     "posted_at": "2025-09-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-22",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2024-11-19",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/luis.hopkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/luis.hopkins",
+   "site": "facebook",
+   "handle": "luis.hopkins",
+   "name": "Luis Hopkins",
+   "bio": "Family first · Wilmington",
+   "location": "Wilmington, DE",
+   "birthday": "June 4",
+   "private": false,
+   "followers": 57,
+   "posts": [
+    {
+     "posted_at": "2025-08-21",
+     "text": "Dinner with David Hopkins"
+    },
+    {
+     "posted_at": "2025-07-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-04",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-04",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidhopkins81",
+    "https://facebook.example/sean.hopkins",
+    "https://facebook.example/jessicahopkins6"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sean.hopkins",
+   "site": "facebook",
+   "handle": "sean.hopkins",
+   "name": "Sean Hopkins",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 646,
+   "posts": [
+    {
+     "posted_at": "2026-08-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-22",
+     "text": "Sunday in Tampa"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/luis.hopkins"
+   ]
+  },
+  {
+   "url": "https://instagram.example/luis_hopkins",
+   "site": "instagram",
+   "handle": "luis_hopkins",
+   "name": "Luis Hopkins",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 366,
+   "posts": [
+    {
+     "posted_at": "2026-11-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/luis.hopkins",
+ "expect": {
+  "same": [
+   "https://facebook.example/luis.hopkins"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/luis_hopkins"
+  ],
+  "relatives": [
+   "https://facebook.example/davidhopkins81",
+   "https://facebook.example/sean.hopkins",
+   "https://facebook.example/jessicahopkins6"
+  ]
+ },
+ "why": "one true facebook account; decoys: relative"
+}

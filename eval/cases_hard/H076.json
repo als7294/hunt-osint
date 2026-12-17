@@ -1,0 +1,153 @@
+{
+ "id": "H076",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH076",
+ "typed": {
+  "names": [
+   "Kevin Ortiz",
+   "Kevin Luis Ortiz"
+  ],
+  "dob": "2008-07-22",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "kevin.ortizzzwqv@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/derek.ortiz",
+   "site": "facebook",
+   "handle": "derek.ortiz",
+   "name": "Derek Ortiz",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 618,
+   "posts": [
+    {
+     "posted_at": "2026-07-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-13",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kevin_ortiz"
+   ]
+  },
+  {
+   "url": "https://facebook.example/billyortiz",
+   "site": "facebook",
+   "handle": "billyortiz",
+   "name": "Billy Ortiz",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 237,
+   "posts": [
+    {
+     "posted_at": "2026-06-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kevin_ortiz"
+   ]
+  },
+  {
+   "url": "https://instagram.example/kevin_ortiz",
+   "site": "instagram",
+   "handle": "kevin_ortiz",
+   "name": "🌴 Kevin Ortiz",
+   "bio": "Chicaog 💯",
+   "location": "Chicago, IL",
+   "birthday": "July 22",
+   "private": false,
+   "followers": 517,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-29",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/billyortiz",
+    "https://facebook.example/derek.ortiz",
+    "https://facebook.example/richardortiz"
+   ]
+  },
+  {
+   "url": "https://facebook.example/richardortiz",
+   "site": "facebook",
+   "handle": "richardortiz",
+   "name": "Richard Ortiz",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 780,
+   "posts": [
+    {
+     "posted_at": "2026-09-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kevin_ortiz"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/kevin_ortiz",
+ "expect": {
+  "same": [
+   "https://instagram.example/kevin_ortiz"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/billyortiz",
+   "https://facebook.example/derek.ortiz",
+   "https://facebook.example/richardortiz"
+  ]
+ },
+ "why": "'🌴 Kevin Ortiz' and 'Chicaog' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

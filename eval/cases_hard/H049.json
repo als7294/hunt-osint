@@ -1,0 +1,152 @@
+{
+ "id": "H049",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH049",
+ "typed": {
+  "names": [
+   "Jonathan Moore"
+  ],
+  "dob": "2006-10-10",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "jonathanmoorek68sr@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jessicamoore",
+   "site": "facebook",
+   "handle": "jessicamoore",
+   "name": "Jessica Moore",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 75,
+   "posts": [
+    {
+     "posted_at": "2026-10-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jonathan.moore"
+   ]
+  },
+  {
+   "url": "https://facebook.example/raymond_moore",
+   "site": "facebook",
+   "handle": "raymond_moore",
+   "name": "Raymond Moore",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 143,
+   "posts": [
+    {
+     "posted_at": "2026-11-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jonathan.moore"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jonathan.moore",
+   "site": "tiktok",
+   "handle": "jonathan.moore",
+   "name": "Jonathan Moore",
+   "bio": "16 y/o · Oklahoma City",
+   "location": "Oklahoma City, OK",
+   "birthday": "October 10",
+   "private": false,
+   "followers": 291,
+   "posts": [
+    {
+     "posted_at": "2026-11-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2022-11-04",
+     "text": "first post!!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jessicamoore",
+    "https://facebook.example/raymond_moore",
+    "https://facebook.example/kelly.moore23"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kelly.moore23",
+   "site": "facebook",
+   "handle": "kelly.moore23",
+   "name": "Kelly Moore",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 144,
+   "posts": [
+    {
+     "posted_at": "2026-11-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jonathan.moore"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@jonathan.moore",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jonathan.moore"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jessicamoore",
+   "https://facebook.example/raymond_moore",
+   "https://facebook.example/kelly.moore23"
+  ]
+ },
+ "why": "'16 y/o' on an account whose first post is over four years old; they are 20 now: the bio was written at 16. Relatives among its friends and their birthday: same, not an age rule-out."
+}

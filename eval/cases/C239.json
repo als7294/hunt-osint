@@ -1,0 +1,180 @@
+{
+ "id": "C239",
+ "kind": "note",
+ "person": "P239",
+ "typed": {
+  "names": [
+   "Casey Scott",
+   "Casey Brenda Scott",
+   "Casey Durham"
+  ],
+  "dob": "1973-11-19",
+  "city": "Columbus, OH",
+  "handles": [],
+  "emails": [
+   "cscottyl595@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/caseyscott1974",
+   "site": "facebook",
+   "handle": "caseyscott1974",
+   "name": "Casey Scott",
+   "bio": "Family first · Columbus",
+   "location": "Columbus, OH",
+   "birthday": "November 19",
+   "private": false,
+   "followers": 663,
+   "posts": [
+    {
+     "posted_at": "2026-05-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-10-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "New spot in Columbus, would go again"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Dinner with Quinn Durham"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-30",
+     "text": "New spot in Columbus, would go again"
+    },
+    {
+     "posted_at": "2024-11-19",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/qdurham1988",
+    "https://facebook.example/bscott92",
+    "https://facebook.example/cscott1993"
+   ]
+  },
+  {
+   "url": "https://facebook.example/qdurham1988",
+   "site": "facebook",
+   "handle": "qdurham1988",
+   "name": "Quinn Durham",
+   "bio": "Bridgeport, CT",
+   "location": "Bridgeport, CT",
+   "birthday": null,
+   "private": false,
+   "followers": 386,
+   "posts": [
+    {
+     "posted_at": "2026-05-04",
+     "text": "Sunday in Bridgeport"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Sunday in Bridgeport"
+    },
+    {
+     "posted_at": "2024-09-17",
+     "text": "Sunday in Bridgeport"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/caseyscott1974"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bscott92",
+   "site": "facebook",
+   "handle": "bscott92",
+   "name": "Bradley Scott",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 279,
+   "posts": [
+    {
+     "posted_at": "2026-07-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-03",
+     "text": "Sunday in Cleveland"
+    },
+    {
+     "posted_at": "2025-08-27",
+     "text": "New spot in Cleveland, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/caseyscott1974"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cscott1993",
+   "site": "facebook",
+   "handle": "cscott1993",
+   "name": "Carmen Scott",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 122,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-23",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2024-07-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/caseyscott1974"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/caseyscott1974"
+ ],
+ "target": "https://facebook.example/caseyscott1974",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "C143",
+ "kind": "abstain",
+ "person": "P143",
+ "typed": {
+  "names": [
+   "Seth Reese",
+   "Seth Johnny Reese"
+  ],
+  "dob": "1990-02-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "sreesefre6w@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/seth.reese31",
+   "site": "facebook",
+   "handle": "seth.reese31",
+   "name": "Seth Reese",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 48,
+   "posts": [
+    {
+     "posted_at": "2026-02-02",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

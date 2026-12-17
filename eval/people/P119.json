@@ -1,0 +1,82 @@
+{
+ "id": "P119",
+ "name": "Jim Dean",
+ "first": "Jim",
+ "middle": "Michael",
+ "last": "Dean",
+ "maiden_name": null,
+ "aliases": [
+  "Jim M Dean"
+ ],
+ "dob": "1974-11-12",
+ "age": 52,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "37420 Jasmine Mall",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2012-10-04",
+   "to": null
+  },
+  {
+   "address": "7229 Kent Rapid Road",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2009-02-22",
+   "to": "2012-10-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Nicole Dean",
+   "relation": "spouse",
+   "age": 68,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "David Dean",
+   "relation": "brother",
+   "age": 39,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Jennifer Dean",
+   "relation": "son",
+   "age": 42,
+   "city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "name": "Allison Dean",
+   "relation": "aunt",
+   "age": 63,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Amanda Dean",
+   "relation": "daughter",
+   "age": 22,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Erickson Corp",
+   "title": "Cook",
+   "from": "2017-01-23",
+   "to": null
+  }
+ ],
+ "emails": [
+  "jim.deanuk7nu@mail.example"
+ ],
+ "phones": [
+  "+15078603407"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "P247",
+ "name": "Christopher Higgins",
+ "first": "Christopher",
+ "middle": null,
+ "last": "Higgins",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1960-09-28",
+ "age": 66,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "6268 Smith Flat Road",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2015-05-08",
+   "to": null
+  },
+  {
+   "address": "30083 Stephanie Mount",
+   "city": "Columbia",
+   "state": "SC",
+   "from": "2003-03-13",
+   "to": "2015-05-08"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Cole Higgins",
+   "relation": "son",
+   "age": 49,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Shelley Higgins",
+   "relation": "mother",
+   "age": 70,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Shelly Higgins",
+   "relation": "sister",
+   "age": 66,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Jocelyn Higgins",
+   "relation": "spouse",
+   "age": 59,
+   "city": "Chicago",
+   "state": "IL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Gross-Weber Inc",
+   "title": "Waiter/Waitress",
+   "from": "2019-10-09",
+   "to": null
+  },
+  {
+   "name": "Garza Group Stores Corp",
+   "title": "Cook",
+   "from": "1978-10-11",
+   "to": "2019-10-09"
+  }
+ ],
+ "emails": [
+  "chigginscbuqt@mail.example"
+ ],
+ "phones": [
+  "+15709979761"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

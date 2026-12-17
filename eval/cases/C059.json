@@ -1,0 +1,246 @@
+{
+ "id": "C059",
+ "kind": "match",
+ "person": "P059",
+ "typed": {
+  "names": [
+   "Tyler Galvez",
+   "Tyler Mark Galvez"
+  ],
+  "dob": "1988-07-05",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "tylergalvezfjqdp@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@tyler.galvez",
+   "site": "tiktok",
+   "handle": "tyler.galvez",
+   "name": "Tyler Galvez",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "July 5",
+   "private": false,
+   "followers": 384,
+   "posts": [
+    {
+     "posted_at": "2026-10-04",
+     "text": "Dinner with John Galvez"
+    },
+    {
+     "posted_at": "2025-11-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-05",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-04",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2024-12-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/johngalvez1968",
+    "https://facebook.example/lisa.galvez1990",
+    "https://facebook.example/stephanie_galvez98"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tylergalvez40",
+   "site": "facebook",
+   "handle": "tylergalvez40",
+   "name": "Tyler Galvez",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 779,
+   "posts": [
+    {
+     "posted_at": "2026-06-26",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-12-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/johngalvez1968",
+   "site": "facebook",
+   "handle": "johngalvez1968",
+   "name": "John Galvez",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 417,
+   "posts": [
+    {
+     "posted_at": "2026-05-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tyler.galvez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/stephanie_galvez98",
+   "site": "facebook",
+   "handle": "stephanie_galvez98",
+   "name": "Stephanie Galvez",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 213,
+   "posts": [
+    {
+     "posted_at": "2026-05-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-30",
+     "text": "New spot in Phoenix, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tyler.galvez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lisa.galvez1990",
+   "site": "facebook",
+   "handle": "lisa.galvez1990",
+   "name": "Lisa Galvez",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 325,
+   "posts": [
+    {
+     "posted_at": "2026-01-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tyler.galvez"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@galvezt2004",
+   "site": "tiktok",
+   "handle": "galvezt2004",
+   "name": "Tyler Galvez",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "August 5",
+   "private": false,
+   "followers": 393,
+   "posts": [
+    {
+     "posted_at": "2026-11-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-22",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-08-05",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-11-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-03",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2024-08-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@tyler.galvez",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@tyler.galvez"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@galvezt2004",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/tylergalvez40"
+  ],
+  "relatives": [
+   "https://facebook.example/johngalvez1968",
+   "https://facebook.example/lisa.galvez1990",
+   "https://facebook.example/stephanie_galvez98"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, relative"
+}

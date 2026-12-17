@@ -1,0 +1,75 @@
+{
+ "id": "P093",
+ "name": "Albert Torres",
+ "first": "Albert",
+ "middle": "Cody",
+ "last": "Torres",
+ "maiden_name": null,
+ "aliases": [
+  "Albert C Torres"
+ ],
+ "dob": "1961-08-12",
+ "age": 65,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "3539 Christopher Square",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2022-09-03",
+   "to": null
+  },
+  {
+   "address": "51605 Lewis Junction",
+   "city": "Detroit",
+   "state": "MI",
+   "from": "1990-03-11",
+   "to": "2022-09-03"
+  },
+  {
+   "address": "2945 Daniel Road",
+   "city": "Columbia",
+   "state": "SC",
+   "from": "1983-07-10",
+   "to": "1990-03-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Sandra Torres",
+   "relation": "aunt",
+   "age": 60,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Kelsey Torres",
+   "relation": "brother",
+   "age": 51,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Brian Torres",
+   "relation": "daughter",
+   "age": 66,
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Green, Ho and Cox Stores LLC",
+   "title": "Security Guard",
+   "from": "1971-09-18",
+   "to": "1988-02-01"
+  }
+ ],
+ "emails": [
+  "albert.torresowtrm@mail.example"
+ ],
+ "phones": [
+  "+12288447461"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

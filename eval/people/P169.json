@@ -1,0 +1,67 @@
+{
+ "id": "P169",
+ "name": "Jean Baker",
+ "first": "Jean",
+ "middle": "Mary",
+ "last": "Baker",
+ "maiden_name": "Leach",
+ "aliases": [
+  "Jean M Baker"
+ ],
+ "dob": "1980-04-18",
+ "age": 46,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "7047 Rachel Mission Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2015-01-21",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Michael Baker",
+   "relation": "spouse",
+   "age": 35,
+   "city": "Sioux Falls",
+   "state": "SD"
+  },
+  {
+   "name": "Lena Leach",
+   "relation": "father",
+   "age": 78,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Luis Baker",
+   "relation": "daughter",
+   "age": 25,
+   "city": "Jacksonville",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Steele Inc",
+   "title": "Project Manager",
+   "from": "2016-03-05",
+   "to": null
+  },
+  {
+   "name": "Sanchez, Parks and Long Community Services",
+   "title": "Bookkeeper",
+   "from": "2006-07-08",
+   "to": "2016-03-05"
+  }
+ ],
+ "emails": [
+  "jeanbakerler35@mail.example"
+ ],
+ "phones": [
+  "+12293306244"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

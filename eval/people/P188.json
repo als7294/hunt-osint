@@ -1,0 +1,88 @@
+{
+ "id": "P188",
+ "name": "Krystal Mitchell",
+ "first": "Krystal",
+ "middle": "Julie",
+ "last": "Mitchell",
+ "maiden_name": null,
+ "aliases": [
+  "Krystal J Mitchell"
+ ],
+ "dob": "1969-05-24",
+ "age": 57,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "989 Steven Lock Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2020-12-22",
+   "to": null
+  },
+  {
+   "address": "6485 Young Road",
+   "city": "Charleston",
+   "state": "WV",
+   "from": "1992-10-13",
+   "to": "2020-12-22"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "James Mitchell",
+   "relation": "brother",
+   "age": 19,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Kaitlin Mitchell",
+   "relation": "spouse",
+   "age": 18,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Anthony Mitchell",
+   "relation": "sister",
+   "age": 39,
+   "city": "Charlotte",
+   "state": "NC"
+  },
+  {
+   "name": "Seth Mitchell",
+   "relation": "father",
+   "age": 60,
+   "city": "Miami",
+   "state": "FL"
+  },
+  {
+   "name": "Heather Mitchell",
+   "relation": "cousin",
+   "age": 55,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Richards LLC",
+   "title": "Office Manager",
+   "from": "2025-11-20",
+   "to": null
+  },
+  {
+   "name": "Fox-Norris Works Corp",
+   "title": "HR Specialist",
+   "from": "1996-08-19",
+   "to": "2025-11-20"
+  }
+ ],
+ "emails": [
+  "krystal.mitchellkj05r@mail.example"
+ ],
+ "phones": [
+  "+17658487409"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

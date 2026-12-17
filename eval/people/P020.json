@@ -1,0 +1,88 @@
+{
+ "id": "P020",
+ "name": "Mary Johnson",
+ "first": "Mary",
+ "middle": "Julie",
+ "last": "Johnson",
+ "maiden_name": null,
+ "aliases": [
+  "Mary J Johnson"
+ ],
+ "dob": "1962-01-14",
+ "age": 64,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "1720 Gabriel Ranch",
+   "city": "San Antonio",
+   "state": "TX",
+   "from": "2013-04-25",
+   "to": null
+  },
+  {
+   "address": "817 Smith Village Road",
+   "city": "Providence",
+   "state": "RI",
+   "from": "1991-03-10",
+   "to": "2013-04-25"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Veronica Johnson",
+   "relation": "sister",
+   "age": 40,
+   "city": "Memphis",
+   "state": "TN"
+  },
+  {
+   "name": "Anthony Johnson",
+   "relation": "father",
+   "age": 18,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Timothy Johnson",
+   "relation": "aunt",
+   "age": 72,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Andrew Johnson",
+   "relation": "brother",
+   "age": 52,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Justin Johnson",
+   "relation": "spouse",
+   "age": 26,
+   "city": "Dallas",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lee, Zuniga and Mitchell Inc",
+   "title": "Retail Sales Associate",
+   "from": "2024-04-23",
+   "to": null
+  },
+  {
+   "name": "Reeves Hospitality LLC",
+   "title": "Retail Sales Associate",
+   "from": "1980-11-16",
+   "to": "2024-04-23"
+  }
+ ],
+ "emails": [
+  "mary.johnsonk3ojd@mail.example"
+ ],
+ "phones": [
+  "+13183012538"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

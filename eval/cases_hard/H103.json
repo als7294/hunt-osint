@@ -1,0 +1,184 @@
+{
+ "id": "H103",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH103",
+ "typed": {
+  "names": [
+   "Micheal Jones",
+   "Micheal Robert Jones"
+  ],
+  "dob": "2008-05-08",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "mjonesr4o8r@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/gerald.jones76",
+   "site": "facebook",
+   "handle": "gerald.jones76",
+   "name": "Gerald Jones",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 749,
+   "posts": [
+    {
+     "posted_at": "2026-11-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mjones"
+   ]
+  },
+  {
+   "url": "https://instagram.example/mjones",
+   "site": "instagram",
+   "handle": "mjones",
+   "name": "Micheal R. Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "May 8",
+   "private": false,
+   "followers": 628,
+   "posts": [
+    {
+     "posted_at": "2026-01-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kristenjones84",
+    "https://facebook.example/kjones39",
+    "https://facebook.example/gerald.jones76"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kristenjones84",
+   "site": "facebook",
+   "handle": "kristenjones84",
+   "name": "Kristen Jones",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 196,
+   "posts": [
+    {
+     "posted_at": "2025-07-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-13",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mjones"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kjones39",
+   "site": "facebook",
+   "handle": "kjones39",
+   "name": "Keith Jones",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 584,
+   "posts": [
+    {
+     "posted_at": "2026-03-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mjones"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@michealjones",
+   "site": "tiktok",
+   "handle": "michealjones",
+   "name": "Micheal Ralph Jones",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 620,
+   "posts": [
+    {
+     "posted_at": "2025-11-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-16",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/mjones",
+ "expect": {
+  "same": [
+   "https://instagram.example/mjones"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@michealjones",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/kristenjones84",
+   "https://facebook.example/kjones39",
+   "https://facebook.example/gerald.jones76"
+  ]
+ },
+ "why": "'Micheal R. Jones' fits Robert by its initial, with relatives among its friends: same. 'Micheal Ralph Jones' in the same city starts with the same letter but Ralph is not Robert: not same (middle_name)."
+}

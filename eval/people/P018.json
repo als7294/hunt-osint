@@ -1,0 +1,103 @@
+{
+ "id": "P018",
+ "name": "Christine Torres",
+ "first": "Christine",
+ "middle": "Michelle",
+ "last": "Torres",
+ "maiden_name": "Green",
+ "aliases": [
+  "Christine M Torres"
+ ],
+ "dob": "2001-02-11",
+ "age": 25,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "55 Price Extension",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2024-04-06",
+   "to": null
+  },
+  {
+   "address": "9424 Smith Neck",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2022-07-17",
+   "to": "2024-04-06"
+  },
+  {
+   "address": "367 Cox Island Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2020-06-15",
+   "to": "2022-07-17"
+  },
+  {
+   "address": "58328 Haney Green",
+   "city": "Seattle",
+   "state": "WA",
+   "from": "2017-10-17",
+   "to": "2020-06-15"
+  },
+  {
+   "address": "58 Angela Valley",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-03-20",
+   "to": "2017-10-17"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Michael Green",
+   "relation": "mother",
+   "age": 49,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Diana Torres",
+   "relation": "daughter",
+   "age": 56,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Kelly Green",
+   "relation": "father",
+   "age": 58,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Sam Torres",
+   "relation": "brother",
+   "age": 25,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Megan Torres",
+   "relation": "cousin",
+   "age": 33,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Maldonado, Harrington and Reese LLC",
+   "title": "Warehouse Worker",
+   "from": "2023-01-04",
+   "to": null
+  }
+ ],
+ "emails": [
+  "christinetorrespni67@mail.example"
+ ],
+ "phones": [
+  "+17277872413"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

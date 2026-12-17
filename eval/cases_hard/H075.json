@@ -1,0 +1,154 @@
+{
+ "id": "H075",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH075",
+ "typed": {
+  "names": [
+   "Elizabeth Beck",
+   "Elizabeth Deborah Beck",
+   "Elizabeth Clarke"
+  ],
+  "dob": "1971-03-01",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "elizabethbeckp2ybf@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/alicia.clarke42",
+   "site": "facebook",
+   "handle": "alicia.clarke42",
+   "name": "Alicia Clarke",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 851,
+   "posts": [
+    {
+     "posted_at": "2026-11-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Sunday in Wichita"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elizabeth.beck"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sergio.clarke14",
+   "site": "facebook",
+   "handle": "sergio.clarke14",
+   "name": "Sergio Clarke",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 592,
+   "posts": [
+    {
+     "posted_at": "2026-10-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-05",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elizabeth.beck"
+   ]
+  },
+  {
+   "url": "https://facebook.example/colleen.beck58",
+   "site": "facebook",
+   "handle": "colleen.beck58",
+   "name": "Colleen Beck",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 841,
+   "posts": [
+    {
+     "posted_at": "2026-11-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-10-12",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@elizabeth.beck"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@elizabeth.beck",
+   "site": "tiktok",
+   "handle": "elizabeth.beck",
+   "name": "Elizabeth ✨ Beck",
+   "bio": "Los Angelse 💯",
+   "location": "Los Angeles, CA",
+   "birthday": "March 1",
+   "private": false,
+   "followers": 355,
+   "posts": [
+    {
+     "posted_at": "2026-10-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-19",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/alicia.clarke42",
+    "https://facebook.example/sergio.clarke14",
+    "https://facebook.example/colleen.beck58"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@elizabeth.beck",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@elizabeth.beck"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/alicia.clarke42",
+   "https://facebook.example/sergio.clarke14",
+   "https://facebook.example/colleen.beck58"
+  ]
+ },
+ "why": "'Elizabeth ✨ Beck' and 'Los Angelse' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

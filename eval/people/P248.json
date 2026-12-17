@@ -1,0 +1,89 @@
+{
+ "id": "P248",
+ "name": "Lisa Nicholson",
+ "first": "Lisa",
+ "middle": "Carrie",
+ "last": "Nicholson",
+ "maiden_name": null,
+ "aliases": [
+  "Lisa C Nicholson"
+ ],
+ "dob": "2007-10-26",
+ "age": 19,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "11008 Hays Curve",
+   "city": "Seattle",
+   "state": "WA",
+   "from": "2021-07-14",
+   "to": null
+  },
+  {
+   "address": "352 Michael Loop",
+   "city": "Little Rock",
+   "state": "AR",
+   "from": "2019-08-26",
+   "to": "2021-07-14"
+  },
+  {
+   "address": "2991 Karen Estate Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2017-06-27",
+   "to": "2019-08-26"
+  },
+  {
+   "address": "94 Jennifer Station Road",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2014-12-06",
+   "to": "2017-06-27"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Heather Nicholson",
+   "relation": "daughter",
+   "age": 55,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Christine Nicholson",
+   "relation": "cousin",
+   "age": 28,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Sage Nicholson",
+   "relation": "aunt",
+   "age": 25,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Andrew Nicholson",
+   "relation": "mother",
+   "age": 45,
+   "city": "Columbus",
+   "state": "OH"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Casey-Morales",
+   "title": "Construction Worker",
+   "from": "2025-11-07",
+   "to": null
+  }
+ ],
+ "emails": [
+  "lisa.nicholsonzjgfw@mail.example"
+ ],
+ "phones": [
+  "+17637997037"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

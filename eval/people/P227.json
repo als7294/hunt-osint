@@ -1,0 +1,61 @@
+{
+ "id": "P227",
+ "name": "Benjamin Flores",
+ "first": "Benjamin",
+ "middle": "Juan",
+ "last": "Flores",
+ "maiden_name": null,
+ "aliases": [
+  "Benjamin J Flores"
+ ],
+ "dob": "2000-09-03",
+ "age": 26,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "38763 Adams Plain Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2014-07-28",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Steve Flores",
+   "relation": "cousin",
+   "age": 58,
+   "city": "Wilmington",
+   "state": "DE"
+  },
+  {
+   "name": "Alexander Flores",
+   "relation": "sister",
+   "age": 45,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Nathan Flores",
+   "relation": "mother",
+   "age": 56,
+   "city": "Jacksonville",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Collins LLC",
+   "title": "Home Health Aide",
+   "from": "2023-07-15",
+   "to": null
+  }
+ ],
+ "emails": [
+  "benjaminfloresg0204@mail.example"
+ ],
+ "phones": [
+  "+13237630204"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

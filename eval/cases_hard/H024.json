@@ -1,0 +1,155 @@
+{
+ "id": "H024",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH024",
+ "typed": {
+  "names": [
+   "Rebecca Lopez",
+   "Rebecca Kathleen Lopez",
+   "Rebecca Hall"
+  ],
+  "dob": "1954-10-30",
+  "city": "Fort Worth, TX",
+  "handles": [],
+  "emails": [
+   "rlopezrmot5@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/chall",
+   "site": "facebook",
+   "handle": "chall",
+   "name": "Chad Hall",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 874,
+   "posts": [
+    {
+     "posted_at": "2026-06-06",
+     "text": "Sunday in Louisville"
+    },
+    {
+     "posted_at": "2026-04-12",
+     "text": "Sunday in Louisville"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "Sunday in Louisville"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rebecca_lopez83"
+   ]
+  },
+  {
+   "url": "https://facebook.example/dhall72",
+   "site": "facebook",
+   "handle": "dhall72",
+   "name": "Donna Hall",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 747,
+   "posts": [
+    {
+     "posted_at": "2026-11-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-11-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rebecca_lopez83"
+   ]
+  },
+  {
+   "url": "https://instagram.example/rebecca_lopez83",
+   "site": "instagram",
+   "handle": "rebecca_lopez83",
+   "name": "Rebecca Hall",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": "October 30",
+   "private": false,
+   "followers": 716,
+   "posts": [
+    {
+     "posted_at": "2026-08-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/chall",
+    "https://facebook.example/dhall72"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@rebecca_lopez84",
+   "site": "tiktok",
+   "handle": "rebecca_lopez84",
+   "name": "Rebecca Lopez",
+   "bio": "Muncie, IN",
+   "location": "Muncie, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 691,
+   "posts": [
+    {
+     "posted_at": "2026-07-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-27",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/rebecca_lopez83",
+ "expect": {
+  "same": [
+   "https://instagram.example/rebecca_lopez83"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@rebecca_lopez84",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/chall",
+   "https://facebook.example/dhall72"
+  ]
+ },
+ "why": "Her account under her maiden name Hall, her mother's side among its friends and her birthday on it: same. 'Rebecca Lopez' in Muncie, never lived there: not same (city)."
+}

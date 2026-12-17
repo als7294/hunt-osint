@@ -1,0 +1,28 @@
+{
+ "id": "C186",
+ "kind": "next",
+ "person": "P186",
+ "typed": {
+  "names": [
+   "Mark Bryan",
+   "Mark Benjamin Bryan"
+  ],
+  "dob": "1973-03-27",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "markbryanq3srl@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Mark Bryan Philadelphia",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

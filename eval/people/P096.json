@@ -1,0 +1,87 @@
+{
+ "id": "P096",
+ "name": "Natalie Thompson",
+ "first": "Natalie",
+ "middle": null,
+ "last": "Thompson",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2001-01-23",
+ "age": 25,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "69 Bentley Mountain Road",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2022-02-03",
+   "to": null
+  },
+  {
+   "address": "281 Christina Point",
+   "city": "Providence",
+   "state": "RI",
+   "from": "2020-03-03",
+   "to": "2022-02-03"
+  },
+  {
+   "address": "12875 Alexander Park",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2016-09-17",
+   "to": "2020-03-03"
+  },
+  {
+   "address": "799 Allison Trail",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2012-11-01",
+   "to": "2016-09-17"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Christina Thompson",
+   "relation": "sister",
+   "age": 19,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Tommy Thompson",
+   "relation": "son",
+   "age": 19,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Courtney Thompson",
+   "relation": "brother",
+   "age": 25,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Tiffany Thompson",
+   "relation": "father",
+   "age": 44,
+   "city": "Anchorage",
+   "state": "AK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Fletcher-Torres LLC",
+   "title": "IT Support Specialist",
+   "from": "2024-05-28",
+   "to": null
+  }
+ ],
+ "emails": [
+  "nataliethompsongkltv@mail.example"
+ ],
+ "phones": [
+  "+15028125484"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

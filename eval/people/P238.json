@@ -1,0 +1,74 @@
+{
+ "id": "P238",
+ "name": "David Flores",
+ "first": "David",
+ "middle": "Russell",
+ "last": "Flores",
+ "maiden_name": null,
+ "aliases": [
+  "David R Flores"
+ ],
+ "dob": "1993-03-09",
+ "age": 33,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "47550 Clark Via",
+   "city": "Fargo",
+   "state": "ND",
+   "from": "2015-11-10",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Scott Flores",
+   "relation": "son",
+   "age": 31,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Sergio Flores",
+   "relation": "cousin",
+   "age": 39,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Lee Flores",
+   "relation": "brother",
+   "age": 49,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Joanne Flores",
+   "relation": "sister",
+   "age": 65,
+   "city": "Albuquerque",
+   "state": "NM"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Alexander Corp",
+   "title": "Nursing Assistant",
+   "from": "2024-02-21",
+   "to": null
+  },
+  {
+   "name": "Miller, Carter and Waters Services Inc",
+   "title": "Home Health Aide",
+   "from": "2017-06-01",
+   "to": "2024-02-21"
+  }
+ ],
+ "emails": [
+  "dfloresbdjk2@mail.example"
+ ],
+ "phones": [
+  "+18107273187"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

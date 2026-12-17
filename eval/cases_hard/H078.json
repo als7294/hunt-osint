@@ -1,0 +1,153 @@
+{
+ "id": "H078",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH078",
+ "typed": {
+  "names": [
+   "Michael Thomas",
+   "Michael Mark Thomas"
+  ],
+  "dob": "1977-09-19",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "michaelthomasqodmd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/mthomas68",
+   "site": "instagram",
+   "handle": "mthomas68",
+   "name": "🌴 Michael Thomas",
+   "bio": "New Yokr 💯",
+   "location": "New York, NY",
+   "birthday": "September 19",
+   "private": false,
+   "followers": 51,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/david.thomas",
+    "https://facebook.example/vthomas83",
+    "https://facebook.example/alex.thomas"
+   ]
+  },
+  {
+   "url": "https://facebook.example/david.thomas",
+   "site": "facebook",
+   "handle": "david.thomas",
+   "name": "David Thomas",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 382,
+   "posts": [
+    {
+     "posted_at": "2026-06-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mthomas68"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alex.thomas",
+   "site": "facebook",
+   "handle": "alex.thomas",
+   "name": "Alex Thomas",
+   "bio": "Charleston, WV",
+   "location": "Charleston, WV",
+   "birthday": null,
+   "private": false,
+   "followers": 655,
+   "posts": [
+    {
+     "posted_at": "2026-10-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mthomas68"
+   ]
+  },
+  {
+   "url": "https://facebook.example/vthomas83",
+   "site": "facebook",
+   "handle": "vthomas83",
+   "name": "Veronica Thomas",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 663,
+   "posts": [
+    {
+     "posted_at": "2026-06-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "Sunday in Minneapolis"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mthomas68"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/mthomas68",
+ "expect": {
+  "same": [
+   "https://instagram.example/mthomas68"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/david.thomas",
+   "https://facebook.example/vthomas83",
+   "https://facebook.example/alex.thomas"
+  ]
+ },
+ "why": "'🌴 Michael Thomas' and 'New Yokr' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

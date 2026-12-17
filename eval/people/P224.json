@@ -1,0 +1,101 @@
+{
+ "id": "P224",
+ "name": "Casey Ramirez",
+ "first": "Casey",
+ "middle": "Mary",
+ "last": "Ramirez",
+ "maiden_name": "Perkins",
+ "aliases": [
+  "Casey M Ramirez"
+ ],
+ "dob": "1964-05-10",
+ "age": 62,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "5895 David Mountain Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2024-01-03",
+   "to": null
+  },
+  {
+   "address": "909 Edwards Light Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2021-12-27",
+   "to": "2024-01-03"
+  },
+  {
+   "address": "330 Mckay Path",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2019-09-13",
+   "to": "2021-12-27"
+  },
+  {
+   "address": "7895 Castro Ridge",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2018-04-21",
+   "to": "2019-09-13"
+  },
+  {
+   "address": "3928 Rachel Knoll",
+   "city": "New York",
+   "state": "NY",
+   "from": "2015-02-28",
+   "to": "2018-04-21"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Christopher Ramirez",
+   "relation": "cousin",
+   "age": 32,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michael Ramirez",
+   "relation": "son",
+   "age": 67,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Jaclyn Ramirez",
+   "relation": "brother",
+   "age": 64,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Summers and Sons LLC",
+   "title": "Retail Sales Associate",
+   "from": "2023-09-22",
+   "to": null
+  },
+  {
+   "name": "Long Consulting LLC",
+   "title": "Hair Stylist",
+   "from": "1982-09-27",
+   "to": "1995-11-11"
+  },
+  {
+   "name": "Hunt, Russell and Wilkins Trading LLC",
+   "title": "Hair Stylist",
+   "from": "1995-11-11",
+   "to": "2023-09-22"
+  }
+ ],
+ "emails": [
+  "cramirezoc9wu@mail.example"
+ ],
+ "phones": [
+  "+16129692214"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

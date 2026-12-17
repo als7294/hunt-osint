@@ -1,0 +1,182 @@
+{
+ "id": "H037",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH037",
+ "typed": {
+  "names": [
+   "Teresa Elliott",
+   "Teresa Rhonda Elliott",
+   "Teresa Davis"
+  ],
+  "dob": "1953-02-26",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "teresa.elliottfotwi@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/stevedavis",
+   "site": "facebook",
+   "handle": "stevedavis",
+   "name": "Steve Davis",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 706,
+   "posts": [
+    {
+     "posted_at": "2025-07-09",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/telliott32"
+   ]
+  },
+  {
+   "url": "https://facebook.example/teresa.elliott17",
+   "site": "facebook",
+   "handle": "teresa.elliott17",
+   "name": "Teresa Elliott",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 42,
+   "posts": [
+    {
+     "posted_at": "2026-07-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-23",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2026-01-02",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/pelliott76",
+   "site": "facebook",
+   "handle": "pelliott76",
+   "name": "Patrick Elliott",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 103,
+   "posts": [
+    {
+     "posted_at": "2026-11-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-02",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/telliott32"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gabrielleelliott",
+   "site": "facebook",
+   "handle": "gabrielleelliott",
+   "name": "Gabrielle Elliott",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 727,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-04",
+     "text": "Sunday in Louisville"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/telliott32"
+   ]
+  },
+  {
+   "url": "https://instagram.example/telliott32",
+   "site": "instagram",
+   "handle": "telliott32",
+   "name": "Teresa Elliott",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": "February 26",
+   "private": false,
+   "followers": 402,
+   "posts": [
+    {
+     "posted_at": "2026-08-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-01",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-09-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-15",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/stevedavis",
+    "https://facebook.example/gabrielleelliott",
+    "https://facebook.example/pelliott76"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/telliott32",
+ "expect": {
+  "same": [
+   "https://instagram.example/telliott32"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/teresa.elliott17"
+  ],
+  "relatives": [
+   "https://facebook.example/stevedavis",
+   "https://facebook.example/gabrielleelliott",
+   "https://facebook.example/pelliott76"
+  ]
+ },
+ "why": "The true account's bio still says Jacksonville, where they lived until 2009-01-10: a city from their history, with relatives among its friends: same. 'Teresa Elliott' in Fort Worth (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

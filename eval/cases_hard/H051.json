@@ -1,0 +1,185 @@
+{
+ "id": "H051",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH051",
+ "typed": {
+  "names": [
+   "Erica Davis",
+   "Erica Amy Davis"
+  ],
+  "dob": "1966-07-07",
+  "city": "Jacksonville, FL",
+  "handles": [],
+  "emails": [
+   "edavisp0e21@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/adavis",
+   "site": "facebook",
+   "handle": "adavis",
+   "name": "Adam Davis",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 200,
+   "posts": [
+    {
+     "posted_at": "2026-08-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-05",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/edavis18"
+   ]
+  },
+  {
+   "url": "https://facebook.example/juliedavis30",
+   "site": "facebook",
+   "handle": "juliedavis30",
+   "name": "Julie Davis",
+   "bio": "Manchester, NH",
+   "location": "Manchester, NH",
+   "birthday": null,
+   "private": false,
+   "followers": 484,
+   "posts": [
+    {
+     "posted_at": "2026-08-20",
+     "text": "Sunday in Manchester"
+    },
+    {
+     "posted_at": "2026-02-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-18",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/edavis18"
+   ]
+  },
+  {
+   "url": "https://facebook.example/edavis18",
+   "site": "facebook",
+   "handle": "edavis18",
+   "name": "Erica Davis",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 552,
+   "posts": [
+    {
+     "posted_at": "2026-09-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "Sunday in Jacksonville"
+    },
+    {
+     "posted_at": "2025-12-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-08",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-07-08",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/adavis",
+    "https://facebook.example/juliedavis30",
+    "https://facebook.example/adavis50"
+   ]
+  },
+  {
+   "url": "https://facebook.example/adavis50",
+   "site": "facebook",
+   "handle": "adavis50",
+   "name": "Alfred Davis",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 776,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-27",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/edavis18"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@erica_davis77",
+   "site": "tiktok",
+   "handle": "erica_davis77",
+   "name": "Erica Davis",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 892,
+   "posts": [
+    {
+     "posted_at": "2026-11-15",
+     "text": "Sunday in Jacksonville"
+    },
+    {
+     "posted_at": "2026-03-03",
+     "text": "Sunday in Jacksonville"
+    },
+    {
+     "posted_at": "2025-08-07",
+     "text": "Happy birthday Mom! ❤️ love you"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/edavis18",
+ "expect": {
+  "same": [
+   "https://facebook.example/edavis18"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@erica_davis77"
+  ],
+  "relatives": [
+   "https://facebook.example/adavis",
+   "https://facebook.example/juliedavis30",
+   "https://facebook.example/adavis50"
+  ]
+ },
+ "why": "Birthday posts the day after July 7 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

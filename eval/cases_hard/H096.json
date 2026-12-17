@@ -1,0 +1,92 @@
+{
+ "id": "H096",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH096",
+ "typed": {
+  "names": [
+   "Christina Smith",
+   "Christina Katherine Smith"
+  ],
+  "dob": "2008-09-30",
+  "city": "Jacksonville, FL",
+  "handles": [],
+  "emails": [
+   "christinasmithsigqi@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/christina.smith84",
+   "site": "facebook",
+   "handle": "christina.smith84",
+   "name": "Christina Smith",
+   "bio": "Vivo en Jacksonville · cumple 28 de octubre",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 348,
+   "posts": [
+    {
+     "posted_at": "2026-07-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@christina_smith",
+   "site": "tiktok",
+   "handle": "christina_smith",
+   "name": "Christina Smith",
+   "bio": "Cumpleaños 30 de septiembre 🎉 · Vivo en Jacksonville",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 734,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-26",
+     "text": "Sunday in Jacksonville"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@christina_smith",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@christina_smith"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/christina.smith84",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 30 de septiembre' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 28 de octubre' is another day: not same (birthday)."
+}

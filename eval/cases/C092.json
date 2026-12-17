@@ -1,0 +1,203 @@
+{
+ "id": "C092",
+ "kind": "match",
+ "person": "P092",
+ "typed": {
+  "names": [
+   "Katherine Forbes",
+   "Katherine Denise Forbes",
+   "Katherine Tucker"
+  ],
+  "dob": "1947-09-05",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "katherineforbesrp93j@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/kendra_forbes",
+   "site": "facebook",
+   "handle": "kendra_forbes",
+   "name": "Kendra Forbes",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 697,
+   "posts": [
+    {
+     "posted_at": "2026-02-13",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2026-01-25",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2024-06-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/katherineforbes1993"
+   ]
+  },
+  {
+   "url": "https://instagram.example/katherineforbes1993",
+   "site": "instagram",
+   "handle": "katherineforbes1993",
+   "name": "Katherine Forbes",
+   "bio": "Family first · Oklahoma City",
+   "location": "Oklahoma City, OK",
+   "birthday": "September 5",
+   "private": false,
+   "followers": 636,
+   "posts": [
+    {
+     "posted_at": "2026-08-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-05",
+     "text": "Sunday in Oklahoma City"
+    },
+    {
+     "posted_at": "2026-02-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-17",
+     "text": "Dinner with Kendra Forbes"
+    },
+    {
+     "posted_at": "2025-09-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-09-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-06-27",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kendra_forbes",
+    "https://facebook.example/monica_forbes",
+    "https://facebook.example/jforbes39"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jforbes39",
+   "site": "facebook",
+   "handle": "jforbes39",
+   "name": "James Forbes",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 855,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/katherineforbes1993"
+   ]
+  },
+  {
+   "url": "https://instagram.example/katherineforbes40",
+   "site": "instagram",
+   "handle": "katherineforbes40",
+   "name": "Katherine Forbes",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 571,
+   "posts": [
+    {
+     "posted_at": "2025-04-03",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2024-12-01",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2024-08-27",
+     "text": "Sunday in Seattle"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/monica_forbes",
+   "site": "facebook",
+   "handle": "monica_forbes",
+   "name": "Monica Forbes",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 672,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2026-01-10",
+     "text": "New spot in San Jose, would go again"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/katherineforbes1993"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/katherineforbes1993",
+ "expect": {
+  "same": [
+   "https://instagram.example/katherineforbes1993"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/katherineforbes40",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/kendra_forbes",
+   "https://facebook.example/monica_forbes",
+   "https://facebook.example/jforbes39"
+  ]
+ },
+ "why": "one true instagram account; decoys: city"
+}

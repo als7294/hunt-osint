@@ -1,0 +1,180 @@
+{
+ "id": "C230",
+ "kind": "note",
+ "person": "P230",
+ "typed": {
+  "names": [
+   "Michelle Black",
+   "Michelle Sheri Black",
+   "Michelle Rowland"
+  ],
+  "dob": "1972-06-13",
+  "city": "Boston, MA",
+  "handles": [],
+  "emails": [
+   "mblackxmt2d@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/michelle.black53",
+   "site": "facebook",
+   "handle": "michelle.black53",
+   "name": "Michelle S. Black",
+   "bio": "Family first · Boston",
+   "location": "Boston, MA",
+   "birthday": "June 13",
+   "private": false,
+   "followers": 273,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-11-17",
+     "text": "Dinner with Erika Rowland"
+    },
+    {
+     "posted_at": "2025-11-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-18",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2025-09-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-06-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-18",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/erika_rowland52",
+    "https://facebook.example/bblack46",
+    "https://facebook.example/lena.black2001"
+   ]
+  },
+  {
+   "url": "https://facebook.example/erika_rowland52",
+   "site": "facebook",
+   "handle": "erika_rowland52",
+   "name": "Erika Rowland",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": null,
+   "private": false,
+   "followers": 609,
+   "posts": [
+    {
+     "posted_at": "2026-05-28",
+     "text": "Sunday in Des Moines"
+    },
+    {
+     "posted_at": "2025-12-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-29",
+     "text": "New spot in Des Moines, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michelle.black53"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bblack46",
+   "site": "facebook",
+   "handle": "bblack46",
+   "name": "Bethany Black",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 515,
+   "posts": [
+    {
+     "posted_at": "2025-08-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-29",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2025-04-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michelle.black53"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lena.black2001",
+   "site": "facebook",
+   "handle": "lena.black2001",
+   "name": "Lena Black",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 780,
+   "posts": [
+    {
+     "posted_at": "2025-12-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-26",
+     "text": "New spot in Albuquerque, would go again"
+    },
+    {
+     "posted_at": "2024-11-25",
+     "text": "Sunday in Albuquerque"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michelle.black53"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/michelle.black53"
+ ],
+ "target": "https://facebook.example/michelle.black53",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

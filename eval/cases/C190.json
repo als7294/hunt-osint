@@ -1,0 +1,70 @@
+{
+ "id": "C190",
+ "kind": "next",
+ "person": "P190",
+ "typed": {
+  "names": [
+   "Lisa Johns"
+  ],
+  "dob": "1960-03-31",
+  "city": "Jacksonville, FL",
+  "handles": [],
+  "emails": [
+   "info@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/djohns2002",
+   "site": "facebook",
+   "handle": "djohns2002",
+   "name": "Donald Johns",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 97,
+   "posts": [
+    {
+     "posted_at": "2026-04-22",
+     "text": "New spot in Wichita, would go again"
+    },
+    {
+     "posted_at": "2026-01-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-07",
+     "text": "New spot in Wichita, would go again"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/alexisriley5",
+    "https://instagram.example/donald.patterson",
+    "https://instagram.example/tracy_rasmussen",
+    "https://instagram.example/brandi.barron89",
+    "https://instagram.example/bbrennan",
+    "https://instagram.example/karina.smith"
+   ]
+  }
+ ],
+ "tried": [
+  "Lisa Johns Jacksonville",
+  "info@mail.example",
+  "Donald Johns Wichita"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/djohns2002",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

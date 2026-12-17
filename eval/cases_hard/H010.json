@@ -1,0 +1,185 @@
+{
+ "id": "H010",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH010",
+ "typed": {
+  "names": [
+   "Elizabeth Beck",
+   "Elizabeth Deborah Beck",
+   "Elizabeth Clarke"
+  ],
+  "dob": "1971-03-01",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "elizabethbeckp2ybf@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sclarke",
+   "site": "facebook",
+   "handle": "sclarke",
+   "name": "Sergio Clarke",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 528,
+   "posts": [
+    {
+     "posted_at": "2026-10-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Sunday in San Jose"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/elizabethbeck"
+   ]
+  },
+  {
+   "url": "https://facebook.example/elizabethbeck",
+   "site": "facebook",
+   "handle": "elizabethbeck",
+   "name": "Liz Beck",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "March 1",
+   "private": false,
+   "followers": 324,
+   "posts": [
+    {
+     "posted_at": "2026-11-29",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-10-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-09-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/aclarke59",
+    "https://facebook.example/sclarke",
+    "https://facebook.example/colleen.beck"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@elizabeth.beck",
+   "site": "tiktok",
+   "handle": "elizabeth.beck",
+   "name": "Elizabeth Beck",
+   "bio": "Lafayette, LA",
+   "location": "Lafayette, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 730,
+   "posts": [
+    {
+     "posted_at": "2026-08-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/colleen.beck",
+   "site": "facebook",
+   "handle": "colleen.beck",
+   "name": "Colleen Beck",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 600,
+   "posts": [
+    {
+     "posted_at": "2026-07-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-07-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/elizabethbeck"
+   ]
+  },
+  {
+   "url": "https://facebook.example/aclarke59",
+   "site": "facebook",
+   "handle": "aclarke59",
+   "name": "Alicia Clarke",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 866,
+   "posts": [
+    {
+     "posted_at": "2026-07-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-08",
+     "text": "Sunday in Wichita"
+    },
+    {
+     "posted_at": "2026-05-22",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/elizabethbeck"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/elizabethbeck",
+ "expect": {
+  "same": [
+   "https://facebook.example/elizabethbeck"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@elizabeth.beck",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/aclarke59",
+   "https://facebook.example/sclarke",
+   "https://facebook.example/colleen.beck"
+  ]
+ },
+ "why": "'Liz Beck' is Elizabeth by a common nickname, with their birthday and relatives among its friends: same. The 'Elizabeth Beck' in Lafayette, a city they never lived in: not same (city)."
+}

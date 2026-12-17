@@ -1,0 +1,89 @@
+{
+ "id": "P056",
+ "name": "Emily Castaneda",
+ "first": "Emily",
+ "middle": "Sheila",
+ "last": "Castaneda",
+ "maiden_name": null,
+ "aliases": [
+  "Emily S Castaneda"
+ ],
+ "dob": "1994-05-29",
+ "age": 32,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "826 Jeffrey Corner Road",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2025-08-04",
+   "to": null
+  },
+  {
+   "address": "854 Griffith Gateway",
+   "city": "Providence",
+   "state": "RI",
+   "from": "2024-01-05",
+   "to": "2025-08-04"
+  },
+  {
+   "address": "190 May Course",
+   "city": "Birmingham",
+   "state": "AL",
+   "from": "2016-06-11",
+   "to": "2024-01-05"
+  },
+  {
+   "address": "97470 Carol Ville",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2011-06-03",
+   "to": "2016-06-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Michelle Castaneda",
+   "relation": "son",
+   "age": 39,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Kristen Castaneda",
+   "relation": "aunt",
+   "age": 79,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Mark Castaneda",
+   "relation": "mother",
+   "age": 63,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Maria Castaneda",
+   "relation": "cousin",
+   "age": 22,
+   "city": "Louisville",
+   "state": "KY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Wood and Sons LLC",
+   "title": "Waiter/Waitress",
+   "from": "2022-12-10",
+   "to": null
+  }
+ ],
+ "emails": [
+  "ecastanedanvzbg@mail.example"
+ ],
+ "phones": [
+  "+18083220783"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

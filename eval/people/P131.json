@@ -1,0 +1,65 @@
+{
+ "id": "P131",
+ "name": "Christine Walker",
+ "first": "Christine",
+ "middle": null,
+ "last": "Walker",
+ "maiden_name": "Scott",
+ "aliases": [],
+ "dob": "1985-08-12",
+ "age": 41,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "4672 Callahan Stream Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2010-04-05",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jessica Scott",
+   "relation": "mother",
+   "age": 61,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Denise Walker",
+   "relation": "daughter",
+   "age": 38,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Brittany Walker",
+   "relation": "spouse",
+   "age": 72,
+   "city": "Little Rock",
+   "state": "AR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Warren-Moody Corp",
+   "title": "Cashier",
+   "from": "2024-01-22",
+   "to": null
+  },
+  {
+   "name": "Gray Markets LLC",
+   "title": "Waiter/Waitress",
+   "from": "2003-09-02",
+   "to": "2024-01-22"
+  }
+ ],
+ "emails": [
+  "christinewalkern6awv@mail.example"
+ ],
+ "phones": [
+  "+12628448236"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

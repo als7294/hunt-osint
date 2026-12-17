@@ -1,0 +1,210 @@
+{
+ "id": "C004",
+ "kind": "match",
+ "person": "P004",
+ "typed": {
+  "names": [
+   "Corey Morgan",
+   "Corey Eric Morgan"
+  ],
+  "dob": "1988-05-02",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "coreymorgancm8j0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/morgand",
+   "site": "facebook",
+   "handle": "morgand",
+   "name": "Daniel Morgan",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 631,
+   "posts": [
+    {
+     "posted_at": "2026-05-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-03",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-05-01",
+     "text": "New spot in Philadelphia, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@corey.morgan"
+   ]
+  },
+  {
+   "url": "https://facebook.example/john.morgan",
+   "site": "facebook",
+   "handle": "john.morgan",
+   "name": "John Morgan",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 602,
+   "posts": [
+    {
+     "posted_at": "2025-08-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@corey.morgan"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jennifer.morgan",
+   "site": "facebook",
+   "handle": "jennifer.morgan",
+   "name": "Jennifer Morgan",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 105,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-12",
+     "text": "New spot in Billings, would go again"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Sunday in Billings"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@corey.morgan"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@corey.morgan",
+   "site": "tiktok",
+   "handle": "corey.morgan",
+   "name": "Corey E. Morgan",
+   "bio": "Las Vegas | Flores, Baird and Cooper Inc",
+   "location": "Las Vegas, NV",
+   "birthday": "May 2",
+   "private": false,
+   "followers": 373,
+   "posts": [
+    {
+     "posted_at": "2026-06-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-18",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-08-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-06",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2025-05-14",
+     "text": "Dinner with Jennifer Morgan"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-01-02",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2024-10-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-05-02",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jennifer.morgan",
+    "https://facebook.example/morgand",
+    "https://facebook.example/john.morgan"
+   ]
+  },
+  {
+   "url": "https://instagram.example/morganc1",
+   "site": "instagram",
+   "handle": "morganc1",
+   "name": "Corey Abigail Morgan",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 493,
+   "posts": [
+    {
+     "posted_at": "2025-10-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-16",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@corey.morgan",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@corey.morgan"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/morganc1",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jennifer.morgan",
+   "https://facebook.example/morgand",
+   "https://facebook.example/john.morgan"
+  ]
+ },
+ "why": "one true tiktok account; decoys: middle_name"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "H015",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH015",
+ "typed": {
+  "names": [
+   "Martha Galvez",
+   "Martha Kathleen Galvez"
+  ],
+  "dob": "1965-04-20",
+  "city": "Austin, TX",
+  "handles": [],
+  "emails": [
+   "mgalvezwr250@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/stevengalvez71",
+   "site": "facebook",
+   "handle": "stevengalvez71",
+   "name": "Steven Galvez",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 810,
+   "posts": [
+    {
+     "posted_at": "2026-08-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/martha_galvez16"
+   ]
+  },
+  {
+   "url": "https://facebook.example/douglas_galvez9",
+   "site": "facebook",
+   "handle": "douglas_galvez9",
+   "name": "Douglas Galvez",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 703,
+   "posts": [
+    {
+     "posted_at": "2026-08-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-11",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/martha_galvez16"
+   ]
+  },
+  {
+   "url": "https://instagram.example/martha_galvez16",
+   "site": "instagram",
+   "handle": "martha_galvez16",
+   "name": "M. Galvez",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": "April 20",
+   "private": false,
+   "followers": 686,
+   "posts": [
+    {
+     "posted_at": "2026-03-08",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2025-10-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-10",
+     "text": "Sunday in Austin"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/douglas_galvez9",
+    "https://facebook.example/stevengalvez71",
+    "https://facebook.example/alan_galvez45"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alan_galvez45",
+   "site": "facebook",
+   "handle": "alan_galvez45",
+   "name": "Alan Galvez",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 804,
+   "posts": [
+    {
+     "posted_at": "2026-08-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/martha_galvez16"
+   ]
+  },
+  {
+   "url": "https://instagram.example/mgalvez38",
+   "site": "instagram",
+   "handle": "mgalvez38",
+   "name": "M. Galvez",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 183,
+   "posts": [
+    {
+     "posted_at": "2026-02-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-12",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/martha_galvez16",
+ "expect": {
+  "same": [
+   "https://instagram.example/martha_galvez16"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/mgalvez38"
+  ],
+  "relatives": [
+   "https://facebook.example/douglas_galvez9",
+   "https://facebook.example/stevengalvez71",
+   "https://facebook.example/alan_galvez45"
+  ]
+ },
+ "why": "'M. Galvez' has their birthday (April 20) and relatives among its friends: same. The other 'M. Galvez' in Austin has only the initial and the city: not enough."
+}

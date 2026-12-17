@@ -1,0 +1,73 @@
+{
+ "id": "P190",
+ "name": "Lisa Johns",
+ "first": "Lisa",
+ "middle": null,
+ "last": "Johns",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1960-03-31",
+ "age": 66,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "4078 Mark Village Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "from": "2012-02-07",
+   "to": null
+  },
+  {
+   "address": "96255 Mcdaniel Square",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "from": "1998-07-06",
+   "to": "2012-02-07"
+  },
+  {
+   "address": "62275 Gill Fort",
+   "city": "Denver",
+   "state": "CO",
+   "from": "1997-03-18",
+   "to": "1998-07-06"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Donald Johns",
+   "relation": "cousin",
+   "age": 40,
+   "city": "Wichita",
+   "state": "KS"
+  },
+  {
+   "name": "Christopher Johns",
+   "relation": "spouse",
+   "age": 55,
+   "city": "Charlotte",
+   "state": "NC"
+  },
+  {
+   "name": "Catherine Johns",
+   "relation": "mother",
+   "age": 56,
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Davis Corp",
+   "title": "Truck Driver",
+   "from": "2020-04-02",
+   "to": null
+  }
+ ],
+ "emails": [
+  "lisajohnsez6iy@mail.example"
+ ],
+ "phones": [
+  "+19039048291"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,68 @@
+{
+ "id": "P068",
+ "name": "Jordan Davis",
+ "first": "Jordan",
+ "middle": "Richard",
+ "last": "Davis",
+ "maiden_name": null,
+ "aliases": [
+  "Jordan R Davis"
+ ],
+ "dob": "1947-04-09",
+ "age": 79,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5107 Melinda Mountain Road",
+   "city": "Seattle",
+   "state": "WA",
+   "from": "2018-03-01",
+   "to": null
+  },
+  {
+   "address": "7123 Stevens Rapid Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2014-11-16",
+   "to": "2018-03-01"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "John Davis",
+   "relation": "sister",
+   "age": 68,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "Molly Davis",
+   "relation": "aunt",
+   "age": 65,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Colleen Davis",
+   "relation": "daughter",
+   "age": 69,
+   "city": "Jackson",
+   "state": "MS"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Burgess-Diaz Stores",
+   "title": "Retail Sales Associate",
+   "from": "2006-11-13",
+   "to": "2023-10-05"
+  }
+ ],
+ "emails": [
+  "jordandavisgi2kh@mail.example"
+ ],
+ "phones": [
+  "+17728644313"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

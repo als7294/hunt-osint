@@ -1,0 +1,185 @@
+{
+ "id": "H054",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH054",
+ "typed": {
+  "names": [
+   "Luis Hopkins",
+   "Luis Eric Hopkins"
+  ],
+  "dob": "1972-06-04",
+  "city": "Wilmington, DE",
+  "handles": [],
+  "emails": [
+   "luishopkinsvdfbt@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/luis_hopkins20",
+   "site": "instagram",
+   "handle": "luis_hopkins20",
+   "name": "Luis Hopkins",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 175,
+   "posts": [
+    {
+     "posted_at": "2025-07-04",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-06-20",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Sunday in Wilmington"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jessicahopkins94",
+   "site": "facebook",
+   "handle": "jessicahopkins94",
+   "name": "Jessica Hopkins",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 718,
+   "posts": [
+    {
+     "posted_at": "2026-01-02",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-05-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Sunday in Phoenix"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/luis_hopkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sean.hopkins23",
+   "site": "facebook",
+   "handle": "sean.hopkins23",
+   "name": "Sean Hopkins",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 712,
+   "posts": [
+    {
+     "posted_at": "2026-01-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/luis_hopkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/david.hopkins",
+   "site": "facebook",
+   "handle": "david.hopkins",
+   "name": "David Hopkins",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 900,
+   "posts": [
+    {
+     "posted_at": "2026-03-27",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-04-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/luis_hopkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/luis_hopkins",
+   "site": "facebook",
+   "handle": "luis_hopkins",
+   "name": "Luis Hopkins",
+   "bio": "Wilmington, DE",
+   "location": "Wilmington, DE",
+   "birthday": null,
+   "private": false,
+   "followers": 773,
+   "posts": [
+    {
+     "posted_at": "2025-11-21",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2025-06-05",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2025-03-02",
+     "text": "Sunday in Wilmington"
+    },
+    {
+     "posted_at": "2024-06-05",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/david.hopkins",
+    "https://facebook.example/sean.hopkins23",
+    "https://facebook.example/jessicahopkins94"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/luis_hopkins",
+ "expect": {
+  "same": [
+   "https://facebook.example/luis_hopkins"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/luis_hopkins20"
+  ],
+  "relatives": [
+   "https://facebook.example/david.hopkins",
+   "https://facebook.example/sean.hopkins23",
+   "https://facebook.example/jessicahopkins94"
+  ]
+ },
+ "why": "Birthday posts the day after June 4 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

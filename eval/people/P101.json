@@ -1,0 +1,86 @@
+{
+ "id": "P101",
+ "name": "Jordan Rowland",
+ "first": "Jordan",
+ "middle": null,
+ "last": "Rowland",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1992-05-28",
+ "age": 34,
+ "gender": "Non-Binary",
+ "addresses": [
+  {
+   "address": "1219 Brown Drive",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2017-07-10",
+   "to": null
+  },
+  {
+   "address": "36175 Donald Turnpike",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2010-01-15",
+   "to": "2017-07-10"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Paul Rowland",
+   "relation": "son",
+   "age": 63,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Kristin Rowland",
+   "relation": "daughter",
+   "age": 47,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Diane Rowland",
+   "relation": "sister",
+   "age": 44,
+   "city": "Albuquerque",
+   "state": "NM"
+  },
+  {
+   "name": "John Rowland",
+   "relation": "cousin",
+   "age": 69,
+   "city": "San Jose",
+   "state": "CA"
+  },
+  {
+   "name": "John Rowland",
+   "relation": "mother",
+   "age": 33,
+   "city": "Memphis",
+   "state": "TN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Moreno, Wagner and Villegas Corp",
+   "title": "Retail Sales Associate",
+   "from": "2019-09-11",
+   "to": null
+  },
+  {
+   "name": "Long, Middleton and Ramirez Stores Inc",
+   "title": "Retail Sales Associate",
+   "from": "2010-09-21",
+   "to": "2019-09-11"
+  }
+ ],
+ "emails": [
+  "jordan.rowlandsnkab@mail.example"
+ ],
+ "phones": [
+  "+18433340765"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

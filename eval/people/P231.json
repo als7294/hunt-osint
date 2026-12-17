@@ -1,0 +1,61 @@
+{
+ "id": "P231",
+ "name": "Ryan Stevenson",
+ "first": "Ryan",
+ "middle": "Steve",
+ "last": "Stevenson",
+ "maiden_name": null,
+ "aliases": [
+  "Ryan S Stevenson"
+ ],
+ "dob": "1950-12-18",
+ "age": 75,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "64980 Gilmore Crescent",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2013-09-13",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "James Stevenson",
+   "relation": "son",
+   "age": 51,
+   "city": "Albuquerque",
+   "state": "NM"
+  },
+  {
+   "name": "Lena Stevenson",
+   "relation": "mother",
+   "age": 61,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Michelle Stevenson",
+   "relation": "brother",
+   "age": 41,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Kidd, Dixon and Martinez Resorts Corp",
+   "title": "Cook",
+   "from": "2009-11-07",
+   "to": "2023-07-03"
+  }
+ ],
+ "emails": [
+  "ryan.stevensonuueqg@mail.example"
+ ],
+ "phones": [
+  "+17198564236"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

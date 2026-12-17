@@ -1,0 +1,184 @@
+{
+ "id": "H048",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH048",
+ "typed": {
+  "names": [
+   "Dorian Mercer",
+   "Dorian Charles Mercer"
+  ],
+  "dob": "1947-12-09",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "aaronmercerlc7sq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/melissa_mercer38",
+   "site": "facebook",
+   "handle": "melissa_mercer38",
+   "name": "Melissa Mercer",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 620,
+   "posts": [
+    {
+     "posted_at": "2026-08-13",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2026-05-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@amercer26"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mmercer42",
+   "site": "facebook",
+   "handle": "mmercer42",
+   "name": "Maria Mercer",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 567,
+   "posts": [
+    {
+     "posted_at": "2025-10-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@amercer26"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@amercer26",
+   "site": "tiktok",
+   "handle": "amercer26",
+   "name": "Dorian Mercer",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "December 9",
+   "private": false,
+   "followers": 844,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/melaniemercer",
+    "https://facebook.example/mmercer42",
+    "https://facebook.example/melissa_mercer38"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@dorian.mercer",
+   "site": "tiktok",
+   "handle": "dorian.mercer",
+   "name": "Dorian Mercer",
+   "bio": "16 y/o · Indianapolis 🏀",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 207,
+   "posts": [
+    {
+     "posted_at": "2026-09-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-29",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-07-15",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/melaniemercer",
+   "site": "facebook",
+   "handle": "melaniemercer",
+   "name": "Melanie Mercer",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 200,
+   "posts": [
+    {
+     "posted_at": "2026-01-14",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-31",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@amercer26"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@amercer26",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@amercer26"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@dorian.mercer",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/melaniemercer",
+   "https://facebook.example/mmercer42",
+   "https://facebook.example/melissa_mercer38"
+  ]
+ },
+ "why": "'Dorian Mercer' is 78; a namesake in Indianapolis whose recent bio says 16 y/o and whose posts are all from the last months: not same (age). The account with their birthday and relatives: same."
+}

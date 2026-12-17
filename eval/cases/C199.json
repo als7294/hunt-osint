@@ -1,0 +1,31 @@
+{
+ "id": "C199",
+ "kind": "next",
+ "person": "P199",
+ "typed": {
+  "names": [
+   "Katrina Howell",
+   "Katrina Nicole Howell"
+  ],
+  "dob": "1991-10-21",
+  "city": "Tucson, AZ",
+  "handles": [],
+  "emails": [
+   "contact@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Katrina Howell Tucson",
+  "contact@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Tanner Howell San Francisco",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "P085",
+ "name": "David Lewis",
+ "first": "David",
+ "middle": "Jose",
+ "last": "Lewis",
+ "maiden_name": null,
+ "aliases": [
+  "David J Lewis"
+ ],
+ "dob": "1975-01-10",
+ "age": 51,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "779 Lauren Road",
+   "city": "Billings",
+   "state": "MT",
+   "from": "2018-06-28",
+   "to": null
+  },
+  {
+   "address": "581 Brooke Street",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2005-10-02",
+   "to": "2018-06-28"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Tony Lewis",
+   "relation": "daughter",
+   "age": 18,
+   "city": "Tucson",
+   "state": "AZ"
+  },
+  {
+   "name": "Tammie Lewis",
+   "relation": "spouse",
+   "age": 64,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Louis Lewis",
+   "relation": "son",
+   "age": 57,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Kent Lewis",
+   "relation": "father",
+   "age": 63,
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Adams, White and Powers LLC",
+   "title": "Office Manager",
+   "from": "2018-07-25",
+   "to": null
+  }
+ ],
+ "emails": [
+  "dlewisl749y@mail.example"
+ ],
+ "phones": [
+  "+17189937586"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

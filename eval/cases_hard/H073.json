@@ -1,0 +1,153 @@
+{
+ "id": "H073",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH073",
+ "typed": {
+  "names": [
+   "Robin Church",
+   "Robin Kelli Church"
+  ],
+  "dob": "1999-09-07",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "robinchurchuf452@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/lisa_church99",
+   "site": "facebook",
+   "handle": "lisa_church99",
+   "name": "Lisa Church",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 754,
+   "posts": [
+    {
+     "posted_at": "2026-10-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-28",
+     "text": "Sunday in Oklahoma City"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robinchurch"
+   ]
+  },
+  {
+   "url": "https://instagram.example/robinchurch",
+   "site": "instagram",
+   "handle": "robinchurch",
+   "name": "Robin ✨ Church",
+   "bio": "Chicaog 💯",
+   "location": "Chicago, IL",
+   "birthday": "September 7",
+   "private": false,
+   "followers": 867,
+   "posts": [
+    {
+     "posted_at": "2026-10-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-17",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lisa_church99",
+    "https://facebook.example/cchurch94",
+    "https://facebook.example/tracychurch"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tracychurch",
+   "site": "facebook",
+   "handle": "tracychurch",
+   "name": "Tracy Church",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 253,
+   "posts": [
+    {
+     "posted_at": "2025-12-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robinchurch"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cchurch94",
+   "site": "facebook",
+   "handle": "cchurch94",
+   "name": "Cassandra Church",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 702,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robinchurch"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/robinchurch",
+ "expect": {
+  "same": [
+   "https://instagram.example/robinchurch"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/lisa_church99",
+   "https://facebook.example/cchurch94",
+   "https://facebook.example/tracychurch"
+  ]
+ },
+ "why": "'Robin ✨ Church' and 'Chicaog' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

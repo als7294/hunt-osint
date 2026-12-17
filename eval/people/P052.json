@@ -1,0 +1,89 @@
+{
+ "id": "P052",
+ "name": "Monica Durham",
+ "first": "Monica",
+ "middle": "Carla",
+ "last": "Durham",
+ "maiden_name": null,
+ "aliases": [
+  "Monica C Durham"
+ ],
+ "dob": "1996-10-17",
+ "age": 30,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "396 Anna Pine Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2018-08-07",
+   "to": null
+  },
+  {
+   "address": "958 Mcfarland Village Road",
+   "city": "Anchorage",
+   "state": "AK",
+   "from": "2017-02-02",
+   "to": "2018-08-07"
+  },
+  {
+   "address": "9855 Sophia Pass",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2014-08-15",
+   "to": "2017-02-02"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Lisa Durham",
+   "relation": "son",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Angela Durham",
+   "relation": "father",
+   "age": 41,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Crystal Durham",
+   "relation": "spouse",
+   "age": 37,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Adam Durham",
+   "relation": "daughter",
+   "age": 56,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Madison Durham",
+   "relation": "cousin",
+   "age": 63,
+   "city": "San Diego",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Wang Inc",
+   "title": "Hotel Desk Clerk",
+   "from": "2020-12-27",
+   "to": null
+  }
+ ],
+ "emails": [
+  "monica.durhamz1lk4@mail.example"
+ ],
+ "phones": [
+  "+19203265692"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

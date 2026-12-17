@@ -1,0 +1,125 @@
+{
+ "id": "H028",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH028",
+ "typed": {
+  "names": [
+   "Melissa Lee",
+   "Melissa Deborah Lee",
+   "Melissa Lindqvist"
+  ],
+  "dob": "1992-11-06",
+  "city": "Little Rock, AR",
+  "handles": [],
+  "emails": [
+   "melissa.leejd15s@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/klindqvist",
+   "site": "facebook",
+   "handle": "klindqvist",
+   "name": "Kristen Lindqvist",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 395,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/melissa_lee"
+   ]
+  },
+  {
+   "url": "https://x.example/mlee58",
+   "site": "x",
+   "handle": "mlee58",
+   "name": "Melissa Lee",
+   "bio": "Pueblo, CO",
+   "location": "Pueblo, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 399,
+   "posts": [
+    {
+     "posted_at": "2026-04-18",
+     "text": "Sunday in Pueblo"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-15",
+     "text": "Sunday in Pueblo"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/melissa_lee",
+   "site": "instagram",
+   "handle": "melissa_lee",
+   "name": "Melissa Lindqvist",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": "November 6",
+   "private": false,
+   "followers": 507,
+   "posts": [
+    {
+     "posted_at": "2026-08-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-10",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/klindqvist"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/melissa_lee",
+ "expect": {
+  "same": [
+   "https://instagram.example/melissa_lee"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/mlee58",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/klindqvist"
+  ]
+ },
+ "why": "Her account under her maiden name Lindqvist, her mother's side among its friends and her birthday on it: same. 'Melissa Lee' in Pueblo, never lived there: not same (city)."
+}

@@ -1,0 +1,171 @@
+{
+ "id": "C233",
+ "kind": "note",
+ "person": "P233",
+ "typed": {
+  "names": [
+   "Sara Reyes",
+   "Sara Melissa Reyes"
+  ],
+  "dob": "1981-01-10",
+  "city": "Tampa, FL",
+  "handles": [],
+  "emails": [
+   "sarareyespal4m@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sarareyes",
+   "site": "facebook",
+   "handle": "sarareyes",
+   "name": "Sara Reyes",
+   "bio": "Family first · Tampa",
+   "location": "Tampa, FL",
+   "birthday": "January 10",
+   "private": false,
+   "followers": 797,
+   "posts": [
+    {
+     "posted_at": "2025-10-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-31",
+     "text": "Dinner with Julie Reyes"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "New spot in Tampa, would go again"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-11-25",
+     "text": "New spot in Tampa, would go again"
+    },
+    {
+     "posted_at": "2024-10-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-18",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2024-01-10",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/juliereyes1988",
+    "https://facebook.example/jreyes11",
+    "https://facebook.example/reyesb11"
+   ]
+  },
+  {
+   "url": "https://facebook.example/juliereyes1988",
+   "site": "facebook",
+   "handle": "juliereyes1988",
+   "name": "Julie Reyes",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 337,
+   "posts": [
+    {
+     "posted_at": "2026-03-06",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2024-10-15",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sarareyes"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jreyes11",
+   "site": "facebook",
+   "handle": "jreyes11",
+   "name": "Judy Reyes",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 810,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-08-24",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-08-10",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sarareyes"
+   ]
+  },
+  {
+   "url": "https://facebook.example/reyesb11",
+   "site": "facebook",
+   "handle": "reyesb11",
+   "name": "Benjamin Reyes",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 858,
+   "posts": [
+    {
+     "posted_at": "2026-11-09",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2026-08-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sarareyes"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/sarareyes"
+ ],
+ "target": "https://facebook.example/sarareyes",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

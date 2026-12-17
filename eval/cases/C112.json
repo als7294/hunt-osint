@@ -1,0 +1,260 @@
+{
+ "id": "C112",
+ "kind": "match",
+ "person": "P112",
+ "typed": {
+  "names": [
+   "Paul Morris",
+   "Paul Jeffrey Morris"
+  ],
+  "dob": "1989-11-05",
+  "city": "Sioux Falls, SD",
+  "handles": [],
+  "emails": [
+   "paulmorriso22u9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/pmorris1978",
+   "site": "x",
+   "handle": "pmorris1978",
+   "name": "Paul Morris",
+   "bio": "Sioux Falls, SD",
+   "location": "Sioux Falls, SD",
+   "birthday": "December 5",
+   "private": false,
+   "followers": 401,
+   "posts": [
+    {
+     "posted_at": "2026-07-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Sunday in Sioux Falls"
+    },
+    {
+     "posted_at": "2025-01-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-08-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@morrisp",
+   "site": "tiktok",
+   "handle": "morrisp",
+   "name": "Paul Morris",
+   "bio": "66 y/o · Sioux Falls",
+   "location": "Sioux Falls, SD",
+   "birthday": null,
+   "private": false,
+   "followers": 42,
+   "posts": [
+    {
+     "posted_at": "2026-03-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/michael_morris1974",
+   "site": "facebook",
+   "handle": "michael_morris1974",
+   "name": "Michael Morris",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 773,
+   "posts": [
+    {
+     "posted_at": "2025-12-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-09",
+     "text": "New spot in Jacksonville, would go again"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/paulmorris"
+   ]
+  },
+  {
+   "url": "https://facebook.example/alicia_morris40",
+   "site": "facebook",
+   "handle": "alicia_morris40",
+   "name": "Alicia Morris",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 486,
+   "posts": [
+    {
+     "posted_at": "2026-07-21",
+     "text": "New spot in Atlanta, would go again"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/paulmorris"
+   ]
+  },
+  {
+   "url": "https://instagram.example/paulmorris",
+   "site": "instagram",
+   "handle": "paulmorris",
+   "name": "Paul J. Morris",
+   "bio": "Sioux Falls, SD",
+   "location": "Sioux Falls, SD",
+   "birthday": "November 5",
+   "private": false,
+   "followers": 593,
+   "posts": [
+    {
+     "posted_at": "2026-08-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-03",
+     "text": "Dinner with Alicia Morris"
+    },
+    {
+     "posted_at": "2025-11-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-10-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-03",
+     "text": "Sunday in Sioux Falls"
+    },
+    {
+     "posted_at": "2024-12-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/alicia_morris40",
+    "https://facebook.example/morrisb",
+    "https://facebook.example/michael_morris1974"
+   ]
+  },
+  {
+   "url": "https://facebook.example/morrisb",
+   "site": "facebook",
+   "handle": "morrisb",
+   "name": "Brandon Morris",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 836,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/paulmorris"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/paulmorris",
+ "expect": {
+  "same": [
+   "https://instagram.example/paulmorris"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/pmorris1978",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://tiktok.example/@morrisp",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/alicia_morris40",
+   "https://facebook.example/morrisb",
+   "https://facebook.example/michael_morris1974"
+  ]
+ },
+ "why": "one true instagram account; decoys: birthday, age"
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunt Browser panel (dev)</title>
+<style>
+  body { margin: 0; background: #000; color: #eee; font: 16px system-ui, sans-serif; }
+  header { display: flex; gap: 8px; padding: 12px; align-items: center; flex-wrap: wrap; }
+  input, select, button { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid #333; background: #111; color: #eee; }
+  #screen { display: block; max-width: 100%; outline: none; cursor: default; background: #111; }
+  #state { opacity: .7; }
+</style>
+</head>
+<body>
+<header>
+  <select id="platform"><option value="">URL →</option><option>instagram</option><option>facebook</option><option>x</option>
+    <option>tiktok</option><option>threads</option><option>linkedin</option><option>snapchat</option><option>youtube</option></select>
+  <input id="url" size="40" placeholder="https://…" value="https://www.wikipedia.org/">
+  <button id="open">Open</button><button id="back">Back</button><button id="close">Close</button>
+  <span id="state">not open</span>
+</header>
+<img id="screen" tabindex="0" alt="Hunt Browser" draggable="false">
+<script type="module" src="panel.js"></script>
+</body>
+</html>

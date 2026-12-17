@@ -1,0 +1,181 @@
+{
+ "id": "H012",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH012",
+ "typed": {
+  "names": [
+   "Jeffrey Rogers",
+   "Jeffrey Paul Rogers"
+  ],
+  "dob": "1987-07-05",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "jrogersds7iz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/jeffrey.rogers47",
+   "site": "instagram",
+   "handle": "jeffrey.rogers47",
+   "name": "J. Rogers",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 739,
+   "posts": [
+    {
+     "posted_at": "2025-07-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-03",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/jeffreyrogers",
+   "site": "instagram",
+   "handle": "jeffreyrogers",
+   "name": "J. Rogers",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "July 5",
+   "private": false,
+   "followers": 53,
+   "posts": [
+    {
+     "posted_at": "2026-02-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/danielle_rogers",
+    "https://facebook.example/walter.rogers",
+    "https://facebook.example/jenniferrogers"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jenniferrogers",
+   "site": "facebook",
+   "handle": "jenniferrogers",
+   "name": "Jennifer Rogers",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 538,
+   "posts": [
+    {
+     "posted_at": "2026-07-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jeffreyrogers"
+   ]
+  },
+  {
+   "url": "https://facebook.example/danielle_rogers",
+   "site": "facebook",
+   "handle": "danielle_rogers",
+   "name": "Danielle Rogers",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 580,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-19",
+     "text": "Sunday in Wichita"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jeffreyrogers"
+   ]
+  },
+  {
+   "url": "https://facebook.example/walter.rogers",
+   "site": "facebook",
+   "handle": "walter.rogers",
+   "name": "Walter Rogers",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 372,
+   "posts": [
+    {
+     "posted_at": "2026-02-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jeffreyrogers"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/jeffreyrogers",
+ "expect": {
+  "same": [
+   "https://instagram.example/jeffreyrogers"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/jeffrey.rogers47"
+  ],
+  "relatives": [
+   "https://facebook.example/danielle_rogers",
+   "https://facebook.example/walter.rogers",
+   "https://facebook.example/jenniferrogers"
+  ]
+ },
+ "why": "'J. Rogers' has their birthday (July 5) and relatives among its friends: same. The other 'J. Rogers' in Dallas has only the initial and the city: not enough."
+}

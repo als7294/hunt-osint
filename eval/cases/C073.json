@@ -1,0 +1,242 @@
+{
+ "id": "C073",
+ "kind": "match",
+ "person": "P073",
+ "typed": {
+  "names": [
+   "Ernest Chavez",
+   "Ernest William Chavez"
+  ],
+  "dob": "1992-10-16",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "echavezsl10w@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/wendychavez1975",
+   "site": "facebook",
+   "handle": "wendychavez1975",
+   "name": "Wendy Chavez",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 510,
+   "posts": [
+    {
+     "posted_at": "2025-01-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-01",
+     "text": "New spot in Salt Lake City, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/echavez60"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@chaveze1966",
+   "site": "tiktok",
+   "handle": "chaveze1966",
+   "name": "Ernest Chavez",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "November 16",
+   "private": false,
+   "followers": 463,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-08-02",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-16",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-11-18",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-11-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-08-15",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/echavez",
+   "site": "instagram",
+   "handle": "echavez",
+   "name": "Ernest Chavez",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 342,
+   "posts": [
+    {
+     "posted_at": "2026-08-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-11",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/echavez60",
+   "site": "instagram",
+   "handle": "echavez60",
+   "name": "Ernest Chavez",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "October 16",
+   "private": false,
+   "followers": 429,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-14",
+     "text": "Dinner with Wendy Chavez"
+    },
+    {
+     "posted_at": "2025-11-21",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-10-16",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-16",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/wendychavez1975",
+    "https://facebook.example/chavezj",
+    "https://facebook.example/achavez1971"
+   ]
+  },
+  {
+   "url": "https://facebook.example/achavez1971",
+   "site": "facebook",
+   "handle": "achavez1971",
+   "name": "Alejandra Chavez",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 760,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/echavez60"
+   ]
+  },
+  {
+   "url": "https://facebook.example/chavezj",
+   "site": "facebook",
+   "handle": "chavezj",
+   "name": "Julie Chavez",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 305,
+   "posts": [
+    {
+     "posted_at": "2026-11-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-25",
+     "text": "Sunday in Anchorage"
+    },
+    {
+     "posted_at": "2024-06-27",
+     "text": "New spot in Anchorage, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/echavez60"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/echavez60",
+ "expect": {
+  "same": [
+   "https://instagram.example/echavez60"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@chaveze1966",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://instagram.example/echavez"
+  ],
+  "relatives": [
+   "https://facebook.example/wendychavez1975",
+   "https://facebook.example/chavezj",
+   "https://facebook.example/achavez1971"
+  ]
+ },
+ "why": "one true instagram account; decoys: birthday, relative"
+}

@@ -1,0 +1,175 @@
+{
+ "id": "C240",
+ "kind": "note",
+ "person": "P240",
+ "typed": {
+  "names": [
+   "Scott Sexton",
+   "Scott Sean Sexton"
+  ],
+  "dob": "1992-01-22",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "scott.sextonvspy8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/sextons57",
+   "site": "instagram",
+   "handle": "sextons57",
+   "name": "Scott Sexton",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "January 22",
+   "private": false,
+   "followers": 855,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-20",
+     "text": "Dinner with Rebecca Sexton"
+    },
+    {
+     "posted_at": "2025-12-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-22",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-01-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-01-22",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rsexton",
+    "https://facebook.example/sextone",
+    "https://facebook.example/sextonr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rsexton",
+   "site": "facebook",
+   "handle": "rsexton",
+   "name": "Rebecca Sexton",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 859,
+   "posts": [
+    {
+     "posted_at": "2026-07-05",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2026-05-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-02",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sextons57"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sextone",
+   "site": "facebook",
+   "handle": "sextone",
+   "name": "Erica Sexton",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 308,
+   "posts": [
+    {
+     "posted_at": "2026-11-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sextons57"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sextonr",
+   "site": "facebook",
+   "handle": "sextonr",
+   "name": "Richard Sexton",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 799,
+   "posts": [
+    {
+     "posted_at": "2026-05-06",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-02-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sextons57"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/sextons57"
+ ],
+ "target": "https://instagram.example/sextons57",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

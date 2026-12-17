@@ -1,0 +1,163 @@
+{
+ "id": "C241",
+ "kind": "note",
+ "person": "P241",
+ "typed": {
+  "names": [
+   "Norman Skinner",
+   "Norman John Skinner"
+  ],
+  "dob": "1961-02-19",
+  "city": "Jacksonville, FL",
+  "handles": [],
+  "emails": [
+   "normanskinnert1bmb@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/norman.skinner30",
+   "site": "facebook",
+   "handle": "norman.skinner30",
+   "name": "Norman J. Skinner",
+   "bio": "Jacksonville | Martinez Hotels LLC",
+   "location": "Jacksonville, FL",
+   "birthday": "February 19",
+   "private": false,
+   "followers": 94,
+   "posts": [
+    {
+     "posted_at": "2026-07-15",
+     "text": "Dinner with Christine Skinner"
+    },
+    {
+     "posted_at": "2026-01-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-31",
+     "text": "New spot in Jacksonville, would go again"
+    },
+    {
+     "posted_at": "2025-02-19",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-02-19",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cskinner",
+    "https://facebook.example/stephanie_skinner68",
+    "https://facebook.example/jenniferskinner1999"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cskinner",
+   "site": "facebook",
+   "handle": "cskinner",
+   "name": "Christine Skinner",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 392,
+   "posts": [
+    {
+     "posted_at": "2026-10-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-04",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/norman.skinner30"
+   ]
+  },
+  {
+   "url": "https://facebook.example/stephanie_skinner68",
+   "site": "facebook",
+   "handle": "stephanie_skinner68",
+   "name": "Stephanie Skinner",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 343,
+   "posts": [
+    {
+     "posted_at": "2026-10-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2024-07-11",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/norman.skinner30"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jenniferskinner1999",
+   "site": "facebook",
+   "handle": "jenniferskinner1999",
+   "name": "Jennifer Skinner",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 703,
+   "posts": [
+    {
+     "posted_at": "2026-05-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-04",
+     "text": "New spot in Billings, would go again"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/norman.skinner30"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/norman.skinner30"
+ ],
+ "target": "https://facebook.example/norman.skinner30",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

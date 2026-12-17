@@ -1,0 +1,92 @@
+{
+ "id": "H098",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH098",
+ "typed": {
+  "names": [
+   "John Smith",
+   "John Joshua Smith"
+  ],
+  "dob": "2004-07-20",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "john.smithjagve@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@john_smith5",
+   "site": "tiktok",
+   "handle": "john_smith5",
+   "name": "John Smith",
+   "bio": "Cumpleaños 20 de julio 🎉 · Vivo en Houston",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 824,
+   "posts": [
+    {
+     "posted_at": "2026-11-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-18",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/john_smith5",
+   "site": "facebook",
+   "handle": "john_smith5",
+   "name": "John Smith",
+   "bio": "Vivo en Houston · cumple 20 de agosto",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 59,
+   "posts": [
+    {
+     "posted_at": "2026-05-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@john_smith5",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@john_smith5"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/john_smith5",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 20 de julio' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 20 de agosto' is another day: not same (birthday)."
+}

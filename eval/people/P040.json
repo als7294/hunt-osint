@@ -1,0 +1,89 @@
+{
+ "id": "P040",
+ "name": "Angela Bailey",
+ "first": "Angela",
+ "middle": "Michelle",
+ "last": "Bailey",
+ "maiden_name": null,
+ "aliases": [
+  "Angela M Bailey"
+ ],
+ "dob": "2008-08-03",
+ "age": 18,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "81766 Watts Divide",
+   "city": "Billings",
+   "state": "MT",
+   "from": "2021-05-27",
+   "to": null
+  },
+  {
+   "address": "920 Katherine Mission Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2019-11-11",
+   "to": "2021-05-27"
+  },
+  {
+   "address": "853 Jeremiah Island Road",
+   "city": "Seattle",
+   "state": "WA",
+   "from": "2016-04-23",
+   "to": "2019-11-11"
+  },
+  {
+   "address": "46557 Schmidt Harbor",
+   "city": "Billings",
+   "state": "MT",
+   "from": "2013-01-24",
+   "to": "2016-04-23"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Christopher Bailey",
+   "relation": "sister",
+   "age": 39,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Victoria Bailey",
+   "relation": "daughter",
+   "age": 32,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Larry Bailey",
+   "relation": "father",
+   "age": 18,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Adam Bailey",
+   "relation": "brother",
+   "age": 46,
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Conner, Reynolds and Mckenzie LLC",
+   "title": "Truck Driver",
+   "from": "2026-08-11",
+   "to": null
+  }
+ ],
+ "emails": [
+  "angelabaileygfib3@mail.example"
+ ],
+ "phones": [
+  "+12239810285"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

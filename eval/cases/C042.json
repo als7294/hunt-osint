@@ -1,0 +1,256 @@
+{
+ "id": "C042",
+ "kind": "match",
+ "person": "P042",
+ "typed": {
+  "names": [
+   "Michael Brown",
+   "Michael Mark Brown"
+  ],
+  "dob": "2007-02-17",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "mbrownauoo9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tbrown2003",
+   "site": "facebook",
+   "handle": "tbrown2003",
+   "name": "Tim Brown",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 487,
+   "posts": [
+    {
+     "posted_at": "2026-04-30",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-14",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@michaelbrown1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/keith.brown9",
+   "site": "facebook",
+   "handle": "keith.brown9",
+   "name": "Keith Brown",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 892,
+   "posts": [
+    {
+     "posted_at": "2026-09-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@michaelbrown1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/brownm",
+   "site": "facebook",
+   "handle": "brownm",
+   "name": "Michael Brown",
+   "bio": "16 y/o · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 363,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@michaelbrown1991",
+   "site": "tiktok",
+   "handle": "michaelbrown1991",
+   "name": "Michael Brown",
+   "bio": "Los Angeles | Gill, Pennington and Morgan Corp",
+   "location": "Los Angeles, CA",
+   "birthday": "February 17",
+   "private": false,
+   "followers": 898,
+   "posts": [
+    {
+     "posted_at": "2026-06-25",
+     "text": "Dinner with Tim Brown"
+    },
+    {
+     "posted_at": "2026-04-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-01-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-17",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-02-17",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tbrown2003",
+    "https://facebook.example/joseph.brown27",
+    "https://facebook.example/keith.brown9"
+   ]
+  },
+  {
+   "url": "https://instagram.example/michael_brown40",
+   "site": "instagram",
+   "handle": "michael_brown40",
+   "name": "Michael Brown",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "March 17",
+   "private": false,
+   "followers": 783,
+   "posts": [
+    {
+     "posted_at": "2026-05-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-17",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-10-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-20",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-03-17",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/joseph.brown27",
+   "site": "facebook",
+   "handle": "joseph.brown27",
+   "name": "Joseph Brown",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 267,
+   "posts": [
+    {
+     "posted_at": "2026-06-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-12",
+     "text": "New spot in Providence, would go again"
+    },
+    {
+     "posted_at": "2024-12-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@michaelbrown1991"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@michaelbrown1991",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@michaelbrown1991"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/brownm",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://instagram.example/michael_brown40",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/tbrown2003",
+   "https://facebook.example/joseph.brown27",
+   "https://facebook.example/keith.brown9"
+  ]
+ },
+ "why": "one true tiktok account; decoys: age, birthday"
+}

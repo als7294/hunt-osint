@@ -1,0 +1,28 @@
+{
+ "id": "C185",
+ "kind": "next",
+ "person": "P185",
+ "typed": {
+  "names": [
+   "Robert Roberts",
+   "Robert Sean Roberts"
+  ],
+  "dob": "1962-12-12",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "robertrobertssv83i@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "robertrobertssv83i",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle (name + city is common, so skipped)"
+}

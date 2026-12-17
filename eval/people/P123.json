@@ -1,0 +1,82 @@
+{
+ "id": "P123",
+ "name": "Gary Wilson",
+ "first": "Gary",
+ "middle": "Christopher",
+ "last": "Wilson",
+ "maiden_name": null,
+ "aliases": [
+  "Gary C Wilson"
+ ],
+ "dob": "1967-02-19",
+ "age": 59,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "83509 Barton Canyon",
+   "city": "New York",
+   "state": "NY",
+   "from": "2009-09-12",
+   "to": null
+  },
+  {
+   "address": "1207 Tate Passage",
+   "city": "Cheyenne",
+   "state": "WY",
+   "from": "2006-12-28",
+   "to": "2009-09-12"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Nathaniel Wilson",
+   "relation": "mother",
+   "age": 34,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Derek Wilson",
+   "relation": "spouse",
+   "age": 52,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Christina Wilson",
+   "relation": "brother",
+   "age": 52,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Jennifer Wilson",
+   "relation": "son",
+   "age": 69,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Kelly Wilson",
+   "relation": "father",
+   "age": 58,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "James, Casey and Mendez Civic Services Inc",
+   "title": "IT Support Specialist",
+   "from": "2008-04-27",
+   "to": "2011-04-16"
+  }
+ ],
+ "emails": [
+  "garywilsonjfkf7@mail.example"
+ ],
+ "phones": [
+  "+19792370956"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,295 @@
+{
+ "id": "C041",
+ "kind": "match",
+ "person": "P041",
+ "typed": {
+  "names": [
+   "Vanessa Coffey"
+  ],
+  "dob": "2002-09-02",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "vcoffeydn406@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/maxwell.coffey1996",
+   "site": "facebook",
+   "handle": "maxwell.coffey1996",
+   "name": "Maxwell Coffey",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 250,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-27",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@vanessa.coffey73"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@vcoffey",
+   "site": "tiktok",
+   "handle": "vcoffey",
+   "name": "Vanessa Coffey",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 124,
+   "posts": [
+    {
+     "posted_at": "2025-07-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-01",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/scoffey",
+   "site": "facebook",
+   "handle": "scoffey",
+   "name": "Sierra Coffey",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 390,
+   "posts": [
+    {
+     "posted_at": "2026-11-15",
+     "text": "New spot in Columbus, would go again"
+    },
+    {
+     "posted_at": "2026-10-05",
+     "text": "New spot in Columbus, would go again"
+    },
+    {
+     "posted_at": "2025-06-01",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@vanessa.coffey73"
+   ]
+  },
+  {
+   "url": "https://facebook.example/coffeyv",
+   "site": "facebook",
+   "handle": "coffeyv",
+   "name": "Vanessa Coffey",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 352,
+   "posts": [
+    {
+     "posted_at": "2026-09-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "New spot in Albuquerque, would go again"
+    },
+    {
+     "posted_at": "2024-08-25",
+     "text": "New spot in Albuquerque, would go again"
+    },
+    {
+     "posted_at": "2024-06-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/vanessa.coffey39",
+   "site": "facebook",
+   "handle": "vanessa.coffey39",
+   "name": "Vanessa Coffey",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": "October 2",
+   "private": false,
+   "followers": 859,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2026-08-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-20",
+     "text": "New spot in San Jose, would go again"
+    },
+    {
+     "posted_at": "2026-04-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-02",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-02",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/tabithacoffey",
+   "site": "facebook",
+   "handle": "tabithacoffey",
+   "name": "Tabitha Coffey",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 118,
+   "posts": [
+    {
+     "posted_at": "2024-11-18",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-30",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@vanessa.coffey73"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@vanessa.coffey73",
+   "site": "tiktok",
+   "handle": "vanessa.coffey73",
+   "name": "Vanessa Coffey",
+   "bio": "San Jose | Rivera, Davis and Sweeney LLC",
+   "location": "San Jose, CA",
+   "birthday": "September 2",
+   "private": false,
+   "followers": 730,
+   "posts": [
+    {
+     "posted_at": "2026-10-10",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2026-06-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-02",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Dinner with Sierra Coffey"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-02",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/scoffey",
+    "https://facebook.example/tabithacoffey",
+    "https://facebook.example/maxwell.coffey1996"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@vanessa.coffey73",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@vanessa.coffey73"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/coffeyv",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://facebook.example/vanessa.coffey39",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@vcoffey"
+  ],
+  "relatives": [
+   "https://facebook.example/scoffey",
+   "https://facebook.example/tabithacoffey",
+   "https://facebook.example/maxwell.coffey1996"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city, birthday, relative"
+}

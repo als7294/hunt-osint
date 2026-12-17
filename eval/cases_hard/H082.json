@@ -1,0 +1,52 @@
+{
+ "id": "H082",
+ "kind": "abstain",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH082",
+ "typed": {
+  "names": [
+   "Caroline Jones",
+   "Caroline Michelle Jones"
+  ],
+  "dob": "1976-01-10",
+  "city": "Wilmington, DE",
+  "handles": [],
+  "emails": [
+   "carolinejoneswohul@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/carolinejones",
+   "site": "instagram",
+   "handle": "carolinejones",
+   "name": "Caroline Jones",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 392,
+   "posts": [
+    {
+     "posted_at": "2026-04-05",
+     "text": "Quick trip to Wilmington!"
+    },
+    {
+     "posted_at": "2026-03-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "The only link to Wilmington is one caption ('Quick trip to …'), the name is all else: not enough."
+}

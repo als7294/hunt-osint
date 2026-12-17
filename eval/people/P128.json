@@ -1,0 +1,82 @@
+{
+ "id": "P128",
+ "name": "April Maddox",
+ "first": "April",
+ "middle": "Latoya",
+ "last": "Maddox",
+ "maiden_name": null,
+ "aliases": [
+  "April L Maddox"
+ ],
+ "dob": "1986-02-03",
+ "age": 40,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "96963 Leon View",
+   "city": "New York",
+   "state": "NY",
+   "from": "2021-09-28",
+   "to": null
+  },
+  {
+   "address": "58000 Leach Court",
+   "city": "Omaha",
+   "state": "NE",
+   "from": "2018-12-05",
+   "to": "2021-09-28"
+  },
+  {
+   "address": "2487 Scott Center Road",
+   "city": "Bridgeport",
+   "state": "CT",
+   "from": "2013-10-04",
+   "to": "2018-12-05"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Rebecca Maddox",
+   "relation": "sister",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Roy Maddox",
+   "relation": "brother",
+   "age": 65,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Curtis Maddox",
+   "relation": "spouse",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Joshua Maddox",
+   "relation": "father",
+   "age": 35,
+   "city": "Tucson",
+   "state": "AZ"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Johnson Corp",
+   "title": "Financial Analyst",
+   "from": "2023-12-26",
+   "to": null
+  }
+ ],
+ "emails": [
+  "amaddoxviium@mail.example"
+ ],
+ "phones": [
+  "+19597991450"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

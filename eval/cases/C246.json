@@ -1,0 +1,179 @@
+{
+ "id": "C246",
+ "kind": "note",
+ "person": "P246",
+ "typed": {
+  "names": [
+   "Rachel Christian",
+   "Rachel Monica Christian"
+  ],
+  "dob": "1991-01-17",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "rachelchristianf4a2q@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@rchristian1969",
+   "site": "tiktok",
+   "handle": "rchristian1969",
+   "name": "Rachel M. Christian",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": "January 17",
+   "private": false,
+   "followers": 731,
+   "posts": [
+    {
+     "posted_at": "2026-06-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-04",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2026-01-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "Dinner with Walter Christian"
+    },
+    {
+     "posted_at": "2025-04-07",
+     "text": "New spot in Denver, would go again"
+    },
+    {
+     "posted_at": "2025-02-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-10-16",
+     "text": "New spot in Denver, would go again"
+    },
+    {
+     "posted_at": "2024-08-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-01-17",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/walterchristian",
+    "https://facebook.example/jared.christian80",
+    "https://facebook.example/christiana13"
+   ]
+  },
+  {
+   "url": "https://facebook.example/walterchristian",
+   "site": "facebook",
+   "handle": "walterchristian",
+   "name": "Walter Christian",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 249,
+   "posts": [
+    {
+     "posted_at": "2026-08-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rchristian1969"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jared.christian80",
+   "site": "facebook",
+   "handle": "jared.christian80",
+   "name": "Jared Christian",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 504,
+   "posts": [
+    {
+     "posted_at": "2026-10-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-21",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2024-08-03",
+     "text": "New spot in Washington, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rchristian1969"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christiana13",
+   "site": "facebook",
+   "handle": "christiana13",
+   "name": "Alexander Christian",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 882,
+   "posts": [
+    {
+     "posted_at": "2025-12-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-01",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-07-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rchristian1969"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://tiktok.example/@rchristian1969"
+ ],
+ "target": "https://tiktok.example/@rchristian1969",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

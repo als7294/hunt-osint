@@ -1,0 +1,180 @@
+{
+ "id": "H033",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH033",
+ "typed": {
+  "names": [
+   "Taylor Sparks"
+  ],
+  "dob": "2005-12-19",
+  "city": "Charleston, WV",
+  "handles": [],
+  "emails": [
+   "tsparksdpn9k@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/ssparks",
+   "site": "facebook",
+   "handle": "ssparks",
+   "name": "Stephen Sparks",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 335,
+   "posts": [
+    {
+     "posted_at": "2026-08-13",
+     "text": "Sunday in Fargo"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-08",
+     "text": "Sunday in Fargo"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/taylorsparks"
+   ]
+  },
+  {
+   "url": "https://facebook.example/susansparks",
+   "site": "facebook",
+   "handle": "susansparks",
+   "name": "Susan Sparks",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 633,
+   "posts": [
+    {
+     "posted_at": "2026-02-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/taylorsparks"
+   ]
+  },
+  {
+   "url": "https://instagram.example/tsparks",
+   "site": "instagram",
+   "handle": "tsparks",
+   "name": "Taylor Sparks",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 217,
+   "posts": [
+    {
+     "posted_at": "2026-02-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/michael.sparks46",
+   "site": "facebook",
+   "handle": "michael.sparks46",
+   "name": "Michael Sparks",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": null,
+   "private": false,
+   "followers": 840,
+   "posts": [
+    {
+     "posted_at": "2026-11-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/taylorsparks"
+   ]
+  },
+  {
+   "url": "https://facebook.example/taylorsparks",
+   "site": "facebook",
+   "handle": "taylorsparks",
+   "name": "Taylor Sparks",
+   "bio": "Miami, FL",
+   "location": "Miami, FL",
+   "birthday": "December 19",
+   "private": false,
+   "followers": 333,
+   "posts": [
+    {
+     "posted_at": "2026-09-25",
+     "text": "Sunday in Charleston"
+    },
+    {
+     "posted_at": "2026-03-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael.sparks46",
+    "https://facebook.example/ssparks",
+    "https://facebook.example/susansparks"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/taylorsparks",
+ "expect": {
+  "same": [
+   "https://facebook.example/taylorsparks"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/tsparks"
+  ],
+  "relatives": [
+   "https://facebook.example/michael.sparks46",
+   "https://facebook.example/ssparks",
+   "https://facebook.example/susansparks"
+  ]
+ },
+ "why": "The true account's bio still says Miami, where they lived until 2023-04-21: a city from their history, with relatives among its friends: same. 'Taylor Sparks' in Nashville (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

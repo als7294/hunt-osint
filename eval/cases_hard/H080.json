@@ -1,0 +1,153 @@
+{
+ "id": "H080",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH080",
+ "typed": {
+  "names": [
+   "Scott Diaz",
+   "Scott Donald Diaz"
+  ],
+  "dob": "1963-05-02",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "sdiazm0bww@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/joshua.diaz",
+   "site": "facebook",
+   "handle": "joshua.diaz",
+   "name": "Joshua Diaz",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 475,
+   "posts": [
+    {
+     "posted_at": "2026-11-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/scottdiaz"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessica.diaz58",
+   "site": "facebook",
+   "handle": "jessica.diaz58",
+   "name": "Jessica Diaz",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 630,
+   "posts": [
+    {
+     "posted_at": "2026-07-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-04",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/scottdiaz"
+   ]
+  },
+  {
+   "url": "https://instagram.example/scottdiaz",
+   "site": "instagram",
+   "handle": "scottdiaz",
+   "name": "Scott ✨ Diaz",
+   "bio": "Charlotet 💯",
+   "location": "Charlotte, NC",
+   "birthday": "May 2",
+   "private": false,
+   "followers": 480,
+   "posts": [
+    {
+     "posted_at": "2026-03-10",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2025-09-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/joshua.diaz",
+    "https://facebook.example/mdiaz",
+    "https://facebook.example/jessica.diaz58"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mdiaz",
+   "site": "facebook",
+   "handle": "mdiaz",
+   "name": "Monica Diaz",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 669,
+   "posts": [
+    {
+     "posted_at": "2026-08-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "Sunday in Philadelphia"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/scottdiaz"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/scottdiaz",
+ "expect": {
+  "same": [
+   "https://instagram.example/scottdiaz"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/joshua.diaz",
+   "https://facebook.example/mdiaz",
+   "https://facebook.example/jessica.diaz58"
+  ]
+ },
+ "why": "'Scott ✨ Diaz' and 'Charlotet' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

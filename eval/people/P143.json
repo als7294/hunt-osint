@@ -1,0 +1,96 @@
+{
+ "id": "P143",
+ "name": "Seth Reese",
+ "first": "Seth",
+ "middle": "Johnny",
+ "last": "Reese",
+ "maiden_name": null,
+ "aliases": [
+  "Seth J Reese"
+ ],
+ "dob": "1990-02-03",
+ "age": 36,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "9207 Sanchez Orchard",
+   "city": "New York",
+   "state": "NY",
+   "from": "2022-07-23",
+   "to": null
+  },
+  {
+   "address": "71125 Alex Lake Road",
+   "city": "Birmingham",
+   "state": "AL",
+   "from": "2020-08-26",
+   "to": "2022-07-23"
+  },
+  {
+   "address": "38049 Julia Loop",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2016-11-29",
+   "to": "2020-08-26"
+  },
+  {
+   "address": "245 Castillo Mill Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2014-04-03",
+   "to": "2016-11-29"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Katherine Reese",
+   "relation": "spouse",
+   "age": 33,
+   "city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "name": "Steven Reese",
+   "relation": "mother",
+   "age": 18,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Keith Reese",
+   "relation": "father",
+   "age": 74,
+   "city": "Minneapolis",
+   "state": "MN"
+  },
+  {
+   "name": "Paula Reese",
+   "relation": "brother",
+   "age": 31,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Ashley Reese",
+   "relation": "son",
+   "age": 18,
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Smith-Choi Inc",
+   "title": "Firefighter",
+   "from": "2024-07-10",
+   "to": null
+  }
+ ],
+ "emails": [
+  "sreesefre6w@mail.example"
+ ],
+ "phones": [
+  "+16127157546"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

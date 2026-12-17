@@ -1,0 +1,410 @@
+{
+ "_": "The answer key for scripts/extract_bench.py: what each fictional page states. Lists are scored by how many of them were found. Pages under heldout/ were written after the readers and scored before any change to them. heldout2/ pages (real-world layouts) were scored before the readers changed for them. `place` lists city|role; ig_post and property_results were written with the place readers (not held out). heldout3/ (places) was scored before the place readers changed for it.",
+ "obituary.html": {
+  "url": "https://obits.example/us/harold-penwick",
+  "type": "obituary",
+  "name": "Harold James Penwick",
+  "age": 78,
+  "birth": "1947-05-12",
+  "death": "2026-03-03",
+  "home": "Ocala",
+  "relative": [
+   "Marjorie Penwick",
+   "Dale Penwick",
+   "Curtis Penwick",
+   "Renee Alvarado",
+   "Opal Driggers"
+  ],
+  "place": [
+   "Ocala|lives",
+   "Gainesville|born",
+   "Tampa|relative",
+   "Ocala|relative",
+   "Orlando|relative",
+   "Lake City|relative"
+  ]
+ },
+ "people_search.html": {
+  "url": "https://peoplefinder.example/name/dorian-vell",
+  "type": "person",
+  "name": "Dorian Vell",
+  "age": 38,
+  "birth": "1988-05",
+  "home": "Tulsa",
+  "phone": [
+   "+19185550142",
+   "+19185550199"
+  ],
+  "email": [
+   "dvell88@mail.example"
+  ],
+  "address": [
+   "4410 E Example St",
+   "212 S Sample Ave",
+   "9 Placeholder Rd"
+  ],
+  "relative": [
+   "Marisol Vell",
+   "Roland Vell",
+   "Bettina Okafor-Vell"
+  ],
+  "place": [
+   "Tulsa|lives",
+   "Broken Arrow|lived",
+   "Joplin|lived"
+  ]
+ },
+ "news.html": {
+  "url": "https://tribune.example/2026/04/20/mover-marathon",
+  "type": "article",
+  "title": "Local mover finishes first marathon after year of training",
+  "published": "2026-04-20",
+  "author": "Casey Example",
+  "age": 38,
+  "home": "Tulsa",
+  "employer": [
+   "Example Moving Co."
+  ],
+  "place": [
+   "Tulsa|lives"
+  ]
+ },
+ "linkedin.html": {
+  "url": "https://www.linkedin.com/in/dorianvell",
+  "type": "profile",
+  "name": "Dorian Vell",
+  "home": "Tulsa",
+  "employer": [
+   "Example Moving Co.",
+   "Sample Freight LLC"
+  ],
+  "school": [
+   "Example Community College"
+  ],
+  "job_title": "Crew Lead",
+  "place": [
+   "Tulsa|lives"
+  ]
+ },
+ "instagram.html": {
+  "url": "https://www.instagram.com/dorian.lifts/",
+  "type": "profile",
+  "name": "Dorian",
+  "handle": "dorian.lifts",
+  "followers": 1204,
+  "following": 388,
+  "posts_count": 96,
+  "bio": "Movers by day, iron by night"
+ },
+ "tlo.pdf": {
+  "type": "document",
+  "name": "Dorian James Vell",
+  "birth": "1988-05-14",
+  "phone": [
+   "+14805550143",
+   "+16025550177"
+  ],
+  "email": [
+   "dorian.vell@example.com",
+   "dvell88@example.net",
+   "movingmandv@example.org"
+  ],
+  "address": [
+   "1200 W Example Rd",
+   "88 Sample Ave",
+   "Po Box 77"
+  ],
+  "relative": [
+   "Mara Ellen Vell",
+   "Thaddeus Vell",
+   "Zinnia Vell-Ortega"
+  ],
+  "employer": [
+   "Vell Moving & Hauling LLC",
+   "Desert Freight Solutions"
+  ],
+  "place": [
+   "Mesa|lives",
+   "Tempe|lived",
+   "Chandler|lived",
+   "Mesa|work",
+   "Mesa|relative",
+   "Flagstaff|relative",
+   "Boise|relative"
+  ]
+ },
+ "sheet_scan.jpg": {
+  "type": "document",
+  "name": "Dorian J. Vell",
+  "birth": "1988-05-14",
+  "address": [
+   "4410 E Example St"
+  ],
+  "case_number": "WC-2026-00417",
+  "relative": [
+   "Marisol Vell"
+  ],
+  "place": [
+   "Tulsa|lives"
+  ]
+ },
+ "../public/tiktok_profile.html": {
+  "url": "https://www.tiktok.com/@nasa",
+  "type": "profile",
+  "name": "NASA",
+  "handle": "nasa",
+  "followers": 2100000,
+  "following": 23,
+  "posts_count": 61,
+  "verified": true,
+  "private": false
+ },
+ "../capture/tiktok_video.mhtml": {
+  "type": "post",
+  "name": "Dorian Vell",
+  "handle": "dvell.lifts",
+  "post": [
+   "2026-10-24"
+  ]
+ },
+ "../capture/x_profile.mhtml": {
+  "type": "profile",
+  "name": "Dorian Vell",
+  "handle": "dvell"
+ },
+ "heldout/obit2.html": {
+  "url": "https://erietimes.example/obituaries/mary-ellen-kowalczyk",
+  "type": "obituary",
+  "name": "Mary Ellen Kowalczyk",
+  "age": 91,
+  "birth": "1934-10-02",
+  "death": "2026-01-13",
+  "home": "Erie",
+  "relative": [
+   "Stanley Kowalczyk",
+   "Ann Lutz",
+   "Carol Kowalczyk",
+   "Thomas Kowalczyk"
+  ],
+  "place": [
+   "Erie|lives",
+   "Buffalo|born",
+   "Pittsburgh|relative",
+   "Erie|relative",
+   "Columbus|relative"
+  ]
+ },
+ "heldout/people2.html": {
+  "url": "https://findpeople.example/thomas-kowalczyk",
+  "type": "person",
+  "name": "Thomas J Kowalczyk",
+  "age": 64,
+  "home": "Columbus",
+  "phone": [
+   "+16145550123"
+  ],
+  "email": [
+   "tkowal@mail.example"
+  ],
+  "relative": [
+   "Stanley Kowalczyk",
+   "Ann Lutz",
+   "Carol Kowalczyk"
+  ],
+  "address": [
+   "18 Sample Ct",
+   "700 Example Blvd"
+  ],
+  "place": [
+   "Columbus|lives",
+   "Erie|lived",
+   "Akron|lived"
+  ]
+ },
+ "heldout/news2.html": {
+  "url": "https://erietimes.example/2025/11/02/golden-needle",
+  "type": "article",
+  "title": "Erie woman, 91, honored for decades of volunteer work",
+  "published": "2025-11-02",
+  "author": "Jordan Example",
+  "age": 91,
+  "home": "Erie",
+  "place": [
+   "Erie|lives"
+  ]
+ },
+ "heldout/fb_profile.html": {
+  "url": "https://www.facebook.com/dorian.vell.7",
+  "type": "profile",
+  "name": "Dorian Vell",
+  "home": "Tulsa",
+  "employer": [
+   "Example Moving Co."
+  ],
+  "school": [
+   "Example Community College"
+  ],
+  "place": [
+   "Tulsa|lives",
+   "Joplin|from"
+  ]
+ },
+ "heldout/staff.html": {
+  "url": "https://moving.example/team",
+  "type": "page",
+  "email": [
+   "dorian@moving.example"
+  ],
+  "phone": [
+   "+19185550177"
+  ],
+  "employer": [
+   "Example Moving Co."
+  ]
+ },
+ "heldout2/ps_results.html": {
+  "url": "https://truepeople.example/results?name=dorian-vell",
+  "type": "person",
+  "people": [
+   {
+    "name": "Dorian Vell",
+    "age": 38,
+    "home": "Tulsa",
+    "relative": [
+     "Marisol Vell",
+     "Roland Vell"
+    ]
+   },
+   {
+    "name": "Dorian M Vell",
+    "age": 61,
+    "home": "Phoenix",
+    "relative": [
+     "Gwen Vell"
+    ]
+   }
+  ],
+  "place": [
+   "Tulsa|lives",
+   "Broken Arrow|lived",
+   "Joplin|lived",
+   "Phoenix|lives"
+  ]
+ },
+ "heldout2/fps_detail.html": {
+  "url": "https://fastpeople.example/dorian-vell_id_x1",
+  "type": "person",
+  "name": "Dorian Vell",
+  "age": 38,
+  "birth": "1988-05",
+  "phone": [
+   "+19185550142",
+   "+19185550199"
+  ],
+  "email": [
+   "dvell88@mail.example"
+  ],
+  "address": [
+   "4410 E Example St",
+   "212 S Sample Ave",
+   "9 Placeholder Rd"
+  ],
+  "relative": [
+   "Marisol Vell",
+   "Roland Vell",
+   "Bettina Okafor-Vell"
+  ],
+  "place": [
+   "Tulsa|lives",
+   "Broken Arrow|lived",
+   "Joplin|lived"
+  ]
+ },
+ "heldout2/legacy_obit.html": {
+  "url": "https://www.legacy.com/us/obituaries/ocalabanner/name/harold-penwick-obituary?id=1",
+  "type": "obituary",
+  "name": "Harold Penwick",
+  "age": 78,
+  "birth": "1947-05-12",
+  "death": "2026-03-03",
+  "home": "Ocala",
+  "relative": [
+   "Marjorie",
+   "Dale",
+   "Curtis",
+   "Renee Alvarado",
+   "Opal Driggers"
+  ],
+  "place": [
+   "Ocala|lives"
+  ]
+ },
+ "heldout2/court_results.html": {
+  "url": "https://clerk.example/search?party=vell",
+  "type": "record",
+  "record": [
+   "2024-SC-001882",
+   "2019-TR-044120"
+  ]
+ },
+ "heldout2/news_graph.html": {
+  "url": "https://daily.example/2025/09/14/pickleball",
+  "type": "article",
+  "title": "Plano nurse wins state pickleball title",
+  "published": "2025-09-14",
+  "author": "Rae Example",
+  "age": 44,
+  "home": "Plano",
+  "employer": [
+   "Example Regional Medical Center"
+  ],
+  "place": [
+   "Plano|lives"
+  ]
+ },
+ "ig_post.html": {
+  "url": "https://www.instagram.com/dorian.lifts/",
+  "type": "profile",
+  "handle": "dorian.lifts",
+  "place": [
+   "Tulsa|visited",
+   "Destin|visited"
+  ]
+ },
+ "property_results.html": {
+  "url": "https://assessor.example/search",
+  "type": "record",
+  "place": [
+   "Tulsa|record_address",
+   "Joplin|record_address"
+  ]
+ },
+ "heldout3/about.html": {
+  "url": "https://kestrel-amaro.example/about",
+  "type": "page",
+  "place": [
+   "Spokane|from",
+   "Boise|lives",
+   "Meridian|work",
+   "Pullman|school"
+  ]
+ },
+ "heldout3/li_experience.html": {
+  "url": "https://www.linkedin.com/in/kestrel-amaro",
+  "type": "profile",
+  "place": [
+   "Boise|lives",
+   "Meridian|work",
+   "Spokane|work",
+   "Pullman|school"
+  ]
+ },
+ "heldout3/news_formerly.html": {
+  "url": "https://gazette.example/2026/02/11/rescue",
+  "type": "article",
+  "place": [
+   "Boise|lives",
+   "Spokane|lived"
+  ]
+ }
+}

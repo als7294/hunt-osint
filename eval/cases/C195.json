@@ -1,0 +1,28 @@
+{
+ "id": "C195",
+ "kind": "next",
+ "person": "P195",
+ "typed": {
+  "names": [
+   "Damon Harvey",
+   "Damon Brian Harvey"
+  ],
+  "dob": "1979-10-06",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "dharveyr24zd@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Damon Harvey New York",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

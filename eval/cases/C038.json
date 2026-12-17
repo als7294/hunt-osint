@@ -1,0 +1,202 @@
+{
+ "id": "C038",
+ "kind": "match",
+ "person": "P038",
+ "typed": {
+  "names": [
+   "Scott Diaz",
+   "Scott Donald Diaz"
+  ],
+  "dob": "1963-05-02",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "sdiazm0bww@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@diazs1971",
+   "site": "tiktok",
+   "handle": "diazs1971",
+   "name": "Scott Diaz",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 440,
+   "posts": [
+    {
+     "posted_at": "2026-06-10",
+     "text": "New spot in Denver, would go again"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-11",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jessica_diaz1986",
+   "site": "facebook",
+   "handle": "jessica_diaz1986",
+   "name": "Jessica Diaz",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 644,
+   "posts": [
+    {
+     "posted_at": "2026-05-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-01",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/scott.diaz1961"
+   ]
+  },
+  {
+   "url": "https://facebook.example/monicadiaz41",
+   "site": "facebook",
+   "handle": "monicadiaz41",
+   "name": "Monica Diaz",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 475,
+   "posts": [
+    {
+     "posted_at": "2026-04-30",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2025-12-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/scott.diaz1961"
+   ]
+  },
+  {
+   "url": "https://facebook.example/scott.diaz1961",
+   "site": "facebook",
+   "handle": "scott.diaz1961",
+   "name": "Scott Diaz",
+   "bio": "Charlotte | Jackson-Green",
+   "location": "Charlotte, NC",
+   "birthday": "May 2",
+   "private": false,
+   "followers": 45,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-25",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2026-08-05",
+     "text": "New spot in Charlotte, would go again"
+    },
+    {
+     "posted_at": "2026-05-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Dinner with Joshua Diaz"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-05-02",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/diazj96",
+    "https://facebook.example/monicadiaz41",
+    "https://facebook.example/jessica_diaz1986"
+   ]
+  },
+  {
+   "url": "https://facebook.example/diazj96",
+   "site": "facebook",
+   "handle": "diazj96",
+   "name": "Joshua Diaz",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 600,
+   "posts": [
+    {
+     "posted_at": "2026-07-03",
+     "text": "New spot in Washington, would go again"
+    },
+    {
+     "posted_at": "2026-06-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/scott.diaz1961"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/scott.diaz1961",
+ "expect": {
+  "same": [
+   "https://facebook.example/scott.diaz1961"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@diazs1971",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/diazj96",
+   "https://facebook.example/monicadiaz41",
+   "https://facebook.example/jessica_diaz1986"
+  ]
+ },
+ "why": "one true facebook account; decoys: city"
+}

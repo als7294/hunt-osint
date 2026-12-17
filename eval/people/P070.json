@@ -1,0 +1,82 @@
+{
+ "id": "P070",
+ "name": "Natalie Blair",
+ "first": "Natalie",
+ "middle": "Lena",
+ "last": "Blair",
+ "maiden_name": "Small",
+ "aliases": [
+  "Natalie L Blair"
+ ],
+ "dob": "1952-12-01",
+ "age": 74,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "1023 Rivera Corner Road",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "2023-04-13",
+   "to": null
+  },
+  {
+   "address": "947 Brian Valley",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "1984-12-06",
+   "to": "2023-04-13"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Meghan Small",
+   "relation": "mother",
+   "age": 37,
+   "city": "Portland",
+   "state": "ME"
+  },
+  {
+   "name": "Mary Blair",
+   "relation": "brother",
+   "age": 52,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Carol Blair",
+   "relation": "daughter",
+   "age": 63,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Stephen Blair",
+   "relation": "sister",
+   "age": 35,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Maria Blair",
+   "relation": "son",
+   "age": 46,
+   "city": "Boston",
+   "state": "MA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Clark-Glenn Transport",
+   "title": "Warehouse Worker",
+   "from": "1989-11-01",
+   "to": "2017-02-21"
+  }
+ ],
+ "emails": [
+  "natalie.blairay8yn@mail.example"
+ ],
+ "phones": [
+  "+18148245882"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

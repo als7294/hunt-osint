@@ -1,0 +1,234 @@
+{
+ "id": "C029",
+ "kind": "match",
+ "person": "P029",
+ "typed": {
+  "names": [
+   "Brian Smith",
+   "Brian Johnny Smith"
+  ],
+  "dob": "2004-12-09",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "bsmithl20q5@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/brian.smith84",
+   "site": "instagram",
+   "handle": "brian.smith84",
+   "name": "Brian Smith",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 216,
+   "posts": [
+    {
+     "posted_at": "2026-11-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-11-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/amy_smith19",
+   "site": "facebook",
+   "handle": "amy_smith19",
+   "name": "Amy Smith",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 380,
+   "posts": [
+    {
+     "posted_at": "2026-08-13",
+     "text": "Sunday in El Paso"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/brian.smith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/brian.smith",
+   "site": "facebook",
+   "handle": "brian.smith",
+   "name": "Brian Smith",
+   "bio": "Chicago | Chen-Hall LLC",
+   "location": "Chicago, IL",
+   "birthday": "December 9",
+   "private": false,
+   "followers": 488,
+   "posts": [
+    {
+     "posted_at": "2026-05-21",
+     "text": "Dinner with Elizabeth Smith"
+    },
+    {
+     "posted_at": "2025-12-09",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-01-14",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2024-12-09",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-11-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-25",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/elizabeth.smith64",
+    "https://facebook.example/tammiesmith",
+    "https://facebook.example/amy_smith19"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tammiesmith",
+   "site": "facebook",
+   "handle": "tammiesmith",
+   "name": "Tammie Smith",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 657,
+   "posts": [
+    {
+     "posted_at": "2026-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-16",
+     "text": "Sunday in New Orleans"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/brian.smith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/elizabeth.smith64",
+   "site": "facebook",
+   "handle": "elizabeth.smith64",
+   "name": "Elizabeth Smith",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 519,
+   "posts": [
+    {
+     "posted_at": "2026-11-21",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2025-12-12",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2025-11-03",
+     "text": "New spot in New Orleans, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/brian.smith"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@brian.smith2005",
+   "site": "tiktok",
+   "handle": "brian.smith2005",
+   "name": "Brian Dorian Vell",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 378,
+   "posts": [
+    {
+     "posted_at": "2026-07-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-20",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/brian.smith",
+ "expect": {
+  "same": [
+   "https://facebook.example/brian.smith"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@brian.smith2005",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://instagram.example/brian.smith84"
+  ],
+  "relatives": [
+   "https://facebook.example/elizabeth.smith64",
+   "https://facebook.example/tammiesmith",
+   "https://facebook.example/amy_smith19"
+  ]
+ },
+ "why": "one true facebook account; decoys: middle_name, relative"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "P039",
+ "name": "Breanna Alvarado",
+ "first": "Breanna",
+ "middle": "Kristin",
+ "last": "Alvarado",
+ "maiden_name": null,
+ "aliases": [
+  "Breanna K Alvarado"
+ ],
+ "dob": "1984-04-01",
+ "age": 42,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "20120 Lisa Cliff",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2023-06-16",
+   "to": null
+  },
+  {
+   "address": "90237 Adams View",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2021-07-26",
+   "to": "2023-06-16"
+  },
+  {
+   "address": "3571 Evans Divide",
+   "city": "New York",
+   "state": "NY",
+   "from": "2018-08-05",
+   "to": "2021-07-26"
+  },
+  {
+   "address": "8998 Allen Mountain Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-03-17",
+   "to": "2018-08-05"
+  },
+  {
+   "address": "753 Hall Lock Road",
+   "city": "San Jose",
+   "state": "CA",
+   "from": "2013-09-23",
+   "to": "2017-03-17"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jocelyn Alvarado",
+   "relation": "brother",
+   "age": 59,
+   "city": "Honolulu",
+   "state": "HI"
+  },
+  {
+   "name": "Luis Alvarado",
+   "relation": "father",
+   "age": 25,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Dorian Alvarado",
+   "relation": "son",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michele Alvarado",
+   "relation": "daughter",
+   "age": 39,
+   "city": "Baltimore",
+   "state": "MD"
+  },
+  {
+   "name": "Toni Alvarado",
+   "relation": "cousin",
+   "age": 50,
+   "city": "Houston",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Clark, Schroeder and Hardin LLC",
+   "title": "General Laborer",
+   "from": "2016-02-20",
+   "to": null
+  },
+  {
+   "name": "Hernandez Transport",
+   "title": "Warehouse Worker",
+   "from": "2002-10-14",
+   "to": "2016-02-20"
+  }
+ ],
+ "emails": [
+  "breannaalvaradoj7wm0@mail.example"
+ ],
+ "phones": [
+  "+19786467711"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

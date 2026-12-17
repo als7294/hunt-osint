@@ -1,0 +1,92 @@
+{
+ "id": "H099",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH099",
+ "typed": {
+  "names": [
+   "Kristen Mcdonald",
+   "Kristen Michelle Mcdonald"
+  ],
+  "dob": "2004-11-30",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "kmcdonaldevm9j@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/kristen.mcdonald",
+   "site": "x",
+   "handle": "kristen.mcdonald",
+   "name": "Kristen Mcdonald",
+   "bio": "Vivo en New York · cumple 28 de diciembre",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 882,
+   "posts": [
+    {
+     "posted_at": "2026-08-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/kristen.mcdonald11",
+   "site": "facebook",
+   "handle": "kristen.mcdonald11",
+   "name": "Kristen Mcdonald",
+   "bio": "Cumpleaños 30 de noviembre 🎉 · Vivo en New York",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 340,
+   "posts": [
+    {
+     "posted_at": "2026-03-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/kristen.mcdonald11",
+ "expect": {
+  "same": [
+   "https://facebook.example/kristen.mcdonald11"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/kristen.mcdonald",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 30 de noviembre' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 28 de diciembre' is another day: not same (birthday)."
+}

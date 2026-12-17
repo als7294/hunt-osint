@@ -1,0 +1,82 @@
+{
+ "id": "P166",
+ "name": "Angela Hernandez",
+ "first": "Angela",
+ "middle": "Jamie",
+ "last": "Hernandez",
+ "maiden_name": "Chavez",
+ "aliases": [
+  "Angela J Hernandez"
+ ],
+ "dob": "2000-05-01",
+ "age": 26,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "371 Wilson Grove",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2017-03-11",
+   "to": null
+  },
+  {
+   "address": "1033 Troy Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2014-01-05",
+   "to": "2017-03-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Rebecca Hernandez",
+   "relation": "daughter",
+   "age": 37,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Todd Hernandez",
+   "relation": "spouse",
+   "age": 47,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Steven Chavez",
+   "relation": "aunt",
+   "age": 52,
+   "city": "Portland",
+   "state": "ME"
+  },
+  {
+   "name": "Skyler Hernandez",
+   "relation": "cousin",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Jesse Hernandez",
+   "relation": "son",
+   "age": 37,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Thomas-Knight Hotels Inc",
+   "title": "Retail Sales Associate",
+   "from": "1997-11-12",
+   "to": "2003-12-26"
+  }
+ ],
+ "emails": [
+  "angela.hernandeztr00v@mail.example"
+ ],
+ "phones": [
+  "+18106467303"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

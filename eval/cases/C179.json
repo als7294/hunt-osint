@@ -1,0 +1,60 @@
+{
+ "id": "C179",
+ "kind": "abstain",
+ "person": "P179",
+ "typed": {
+  "names": [
+   "Brian Strong",
+   "Brian Jose Strong"
+  ],
+  "dob": "1994-08-31",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "bstrongjknz0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/bstrong1964",
+   "site": "facebook",
+   "handle": "bstrong1964",
+   "name": "Brian Strong",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 32,
+   "posts": [
+    {
+     "posted_at": "2026-04-02",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/brianstrong1991",
+   "site": "x",
+   "handle": "brianstrong1991",
+   "name": "Brian Strong",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 42,
+   "posts": [
+    {
+     "posted_at": "2024-10-16",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "P049",
+ "name": "Timothy Douglas",
+ "first": "Timothy",
+ "middle": null,
+ "last": "Douglas",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1996-01-28",
+ "age": 30,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "949 Cheyenne Way",
+   "city": "Detroit",
+   "state": "MI",
+   "from": "2023-08-02",
+   "to": null
+  },
+  {
+   "address": "8394 Crystal Port Road",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "from": "2022-03-10",
+   "to": "2023-08-02"
+  },
+  {
+   "address": "632 John Valley",
+   "city": "Fort Worth",
+   "state": "TX",
+   "from": "2019-05-28",
+   "to": "2022-03-10"
+  },
+  {
+   "address": "4996 Michelle Alley",
+   "city": "San Jose",
+   "state": "CA",
+   "from": "2017-03-21",
+   "to": "2019-05-28"
+  },
+  {
+   "address": "2987 Ingram View",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2014-05-23",
+   "to": "2017-03-21"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jason Douglas",
+   "relation": "spouse",
+   "age": 18,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Jennifer Douglas",
+   "relation": "father",
+   "age": 30,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Roy Douglas",
+   "relation": "brother",
+   "age": 57,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Jaime Douglas",
+   "relation": "cousin",
+   "age": 57,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Susan Douglas",
+   "relation": "mother",
+   "age": 66,
+   "city": "Little Rock",
+   "state": "AR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Johnston LLC",
+   "title": "Retail Sales Associate",
+   "from": "2020-01-15",
+   "to": null
+  },
+  {
+   "name": "Wood-Snow Trading Inc",
+   "title": "Hotel Desk Clerk",
+   "from": "2014-12-03",
+   "to": "2020-01-15"
+  }
+ ],
+ "emails": [
+  "tdouglashdthu@mail.example"
+ ],
+ "phones": [
+  "+13133340162"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

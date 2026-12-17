@@ -1,0 +1,68 @@
+{
+ "id": "PH057",
+ "name": "Melissa Lee",
+ "first": "Melissa",
+ "middle": "Deborah",
+ "last": "Lee",
+ "maiden_name": null,
+ "aliases": [
+  "Melissa D Lee"
+ ],
+ "dob": "1992-11-06",
+ "age": 34,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "74419 Lewis Path",
+   "city": "Little Rock",
+   "state": "AR",
+   "from": "2009-05-20",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Tyler Lee",
+   "relation": "cousin",
+   "age": 21,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Kristen Lee",
+   "relation": "mother",
+   "age": 79,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Keith Lee",
+   "relation": "son",
+   "age": 69,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Nicole Lee",
+   "relation": "spouse",
+   "age": 68,
+   "city": "Louisville",
+   "state": "KY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Evans-Tucker Partners Inc",
+   "title": "Photographer",
+   "from": "2014-12-03",
+   "to": "2016-12-01"
+  }
+ ],
+ "emails": [
+  "melissa.leejd15s@mail.example"
+ ],
+ "phones": [
+  "+19474358638"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

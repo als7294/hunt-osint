@@ -1,0 +1,222 @@
+{
+ "id": "C052",
+ "kind": "match",
+ "person": "P052",
+ "typed": {
+  "names": [
+   "Monica Durham",
+   "Monica Carla Durham"
+  ],
+  "dob": "1996-10-17",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "monica.durhamz1lk4@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/angela.durham63",
+   "site": "facebook",
+   "handle": "angela.durham63",
+   "name": "Angela Durham",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 266,
+   "posts": [
+    {
+     "posted_at": "2026-06-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-07",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/durhamm1978"
+   ]
+  },
+  {
+   "url": "https://instagram.example/durhamm1978",
+   "site": "instagram",
+   "handle": "durhamm1978",
+   "name": "Monica C. Durham",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "October 17",
+   "private": false,
+   "followers": 377,
+   "posts": [
+    {
+     "posted_at": "2026-06-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-09",
+     "text": "Dinner with Lisa Durham"
+    },
+    {
+     "posted_at": "2026-02-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-11",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-10-17",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-06",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-10-17",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-08-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lisa.durham",
+    "https://facebook.example/angela.durham63",
+    "https://facebook.example/crystal.durham"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@durhamm69",
+   "site": "tiktok",
+   "handle": "durhamm69",
+   "name": "Monica Durham",
+   "bio": "48 y/o · New York",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 463,
+   "posts": [
+    {
+     "posted_at": "2026-11-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-22",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-11-24",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/lisa.durham",
+   "site": "facebook",
+   "handle": "lisa.durham",
+   "name": "Lisa Durham",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 341,
+   "posts": [
+    {
+     "posted_at": "2026-09-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/durhamm1978"
+   ]
+  },
+  {
+   "url": "https://facebook.example/crystal.durham",
+   "site": "facebook",
+   "handle": "crystal.durham",
+   "name": "Crystal Durham",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 830,
+   "posts": [
+    {
+     "posted_at": "2026-06-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-16",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/durhamm1978"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/durhamm1978",
+ "expect": {
+  "same": [
+   "https://instagram.example/durhamm1978"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@durhamm69",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/lisa.durham",
+   "https://facebook.example/angela.durham63",
+   "https://facebook.example/crystal.durham"
+  ]
+ },
+ "why": "one true instagram account; decoys: age"
+}

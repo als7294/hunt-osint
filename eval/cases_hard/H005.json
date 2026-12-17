@@ -1,0 +1,184 @@
+{
+ "id": "H005",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH005",
+ "typed": {
+  "names": [
+   "Nicholas Flores",
+   "Nicholas Isaac Flores"
+  ],
+  "dob": "1981-12-15",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "nfloresyikzq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/danny.flores49",
+   "site": "facebook",
+   "handle": "danny.flores49",
+   "name": "Danny Flores",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 650,
+   "posts": [
+    {
+     "posted_at": "2026-05-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nflores88"
+   ]
+  },
+  {
+   "url": "https://facebook.example/maria.flores86",
+   "site": "facebook",
+   "handle": "maria.flores86",
+   "name": "Maria Flores",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 741,
+   "posts": [
+    {
+     "posted_at": "2026-08-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nflores88"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@nicholas_flores",
+   "site": "tiktok",
+   "handle": "nicholas_flores",
+   "name": "Nicholas Flores",
+   "bio": "Erie, PA",
+   "location": "Erie, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 607,
+   "posts": [
+    {
+     "posted_at": "2025-08-14",
+     "text": "Sunday in Erie"
+    },
+    {
+     "posted_at": "2025-05-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/nflores88",
+   "site": "facebook",
+   "handle": "nflores88",
+   "name": "Nick Flores",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "December 15",
+   "private": false,
+   "followers": 60,
+   "posts": [
+    {
+     "posted_at": "2026-04-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/maria.flores86",
+    "https://facebook.example/joanneflores",
+    "https://facebook.example/danny.flores49"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joanneflores",
+   "site": "facebook",
+   "handle": "joanneflores",
+   "name": "Joanne Flores",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 824,
+   "posts": [
+    {
+     "posted_at": "2026-05-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Sunday in Albuquerque"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nflores88"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/nflores88",
+ "expect": {
+  "same": [
+   "https://facebook.example/nflores88"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@nicholas_flores",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/maria.flores86",
+   "https://facebook.example/joanneflores",
+   "https://facebook.example/danny.flores49"
+  ]
+ },
+ "why": "'Nick Flores' is Nicholas by a common nickname, with their birthday and relatives among its friends: same. The 'Nicholas Flores' in Erie, a city they never lived in: not same (city)."
+}

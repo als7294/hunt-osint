@@ -1,0 +1,181 @@
+{
+ "id": "H038",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH038",
+ "typed": {
+  "names": [
+   "Scott Diaz",
+   "Scott Donald Diaz"
+  ],
+  "dob": "1963-05-02",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "sdiazm0bww@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/joshuadiaz",
+   "site": "facebook",
+   "handle": "joshuadiaz",
+   "name": "Joshua Diaz",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 449,
+   "posts": [
+    {
+     "posted_at": "2026-06-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sdiaz"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@scott.diaz",
+   "site": "tiktok",
+   "handle": "scott.diaz",
+   "name": "Scott Diaz",
+   "bio": "Boise, ID",
+   "location": "Boise, ID",
+   "birthday": null,
+   "private": false,
+   "followers": 559,
+   "posts": [
+    {
+     "posted_at": "2026-06-17",
+     "text": "Sunday in Boise"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-24",
+     "text": "Sunday in Boise"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/monicadiaz",
+   "site": "facebook",
+   "handle": "monicadiaz",
+   "name": "Monica Diaz",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 72,
+   "posts": [
+    {
+     "posted_at": "2026-09-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sdiaz"
+   ]
+  },
+  {
+   "url": "https://instagram.example/sdiaz",
+   "site": "instagram",
+   "handle": "sdiaz",
+   "name": "Scott Diaz",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": "May 2",
+   "private": false,
+   "followers": 152,
+   "posts": [
+    {
+     "posted_at": "2026-07-10",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2025-08-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-12",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/joshuadiaz",
+    "https://facebook.example/monicadiaz",
+    "https://facebook.example/jessica.diaz99"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessica.diaz99",
+   "site": "facebook",
+   "handle": "jessica.diaz99",
+   "name": "Jessica Diaz",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 322,
+   "posts": [
+    {
+     "posted_at": "2026-02-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-27",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sdiaz"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/sdiaz",
+ "expect": {
+  "same": [
+   "https://instagram.example/sdiaz"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@scott.diaz"
+  ],
+  "relatives": [
+   "https://facebook.example/joshuadiaz",
+   "https://facebook.example/monicadiaz",
+   "https://facebook.example/jessica.diaz99"
+  ]
+ },
+ "why": "The true account's bio still says Des Moines, where they lived until 2023-06-10: a city from their history, with relatives among its friends: same. 'Scott Diaz' in Boise (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

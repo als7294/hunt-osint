@@ -1,0 +1,242 @@
+{
+ "id": "C028",
+ "kind": "match",
+ "person": "P028",
+ "typed": {
+  "names": [
+   "Jill Anderson",
+   "Jill Amanda Anderson"
+  ],
+  "dob": "1971-07-08",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "jill.andersonntf22@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/andersonj11",
+   "site": "x",
+   "handle": "andersonj11",
+   "name": "Jill Billy Anderson",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 718,
+   "posts": [
+    {
+     "posted_at": "2026-06-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-09",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-09-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-12",
+     "text": "Sunday in San Diego"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@jillanderson1964",
+   "site": "tiktok",
+   "handle": "jillanderson1964",
+   "name": "Jill Anderson",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": "July 8",
+   "private": false,
+   "followers": 167,
+   "posts": [
+    {
+     "posted_at": "2026-11-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-24",
+     "text": "Dinner with Eric Anderson"
+    },
+    {
+     "posted_at": "2025-07-08",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-08",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/eric_anderson2000",
+    "https://facebook.example/michael_anderson",
+    "https://facebook.example/andersonj"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jill.anderson1993",
+   "site": "tiktok",
+   "handle": "jill.anderson1993",
+   "name": "Jill Anderson",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 290,
+   "posts": [
+    {
+     "posted_at": "2025-11-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-22",
+     "text": "New spot in San Diego, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/eric_anderson2000",
+   "site": "facebook",
+   "handle": "eric_anderson2000",
+   "name": "Eric Anderson",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 477,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-12-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-22",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jillanderson1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/andersonj",
+   "site": "facebook",
+   "handle": "andersonj",
+   "name": "Jose Anderson",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 728,
+   "posts": [
+    {
+     "posted_at": "2026-11-15",
+     "text": "Sunday in Anchorage"
+    },
+    {
+     "posted_at": "2026-05-25",
+     "text": "Sunday in Anchorage"
+    },
+    {
+     "posted_at": "2024-11-04",
+     "text": "New spot in Anchorage, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jillanderson1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael_anderson",
+   "site": "facebook",
+   "handle": "michael_anderson",
+   "name": "Michael Anderson",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 514,
+   "posts": [
+    {
+     "posted_at": "2026-09-27",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-10-18",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jillanderson1964"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@jillanderson1964",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jillanderson1964"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/andersonj11",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@jill.anderson1993"
+  ],
+  "relatives": [
+   "https://facebook.example/eric_anderson2000",
+   "https://facebook.example/michael_anderson",
+   "https://facebook.example/andersonj"
+  ]
+ },
+ "why": "one true tiktok account; decoys: relative, middle_name"
+}

@@ -1,0 +1,274 @@
+{
+ "id": "C015",
+ "kind": "match",
+ "person": "P015",
+ "typed": {
+  "names": [
+   "Aimee Beck",
+   "Aimee Susan Beck"
+  ],
+  "dob": "1988-12-18",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "aimeebecky0q3y@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/mbeck",
+   "site": "facebook",
+   "handle": "mbeck",
+   "name": "Matthew Beck",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 177,
+   "posts": [
+    {
+     "posted_at": "2026-08-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/becka1979"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sbeck1960",
+   "site": "facebook",
+   "handle": "sbeck1960",
+   "name": "Steven Beck",
+   "bio": "Cheyenne, WY",
+   "location": "Cheyenne, WY",
+   "birthday": null,
+   "private": false,
+   "followers": 674,
+   "posts": [
+    {
+     "posted_at": "2025-12-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/becka1979"
+   ]
+  },
+  {
+   "url": "https://facebook.example/beckb11",
+   "site": "facebook",
+   "handle": "beckb11",
+   "name": "Bethany Beck",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 635,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-26",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2025-08-23",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/becka1979"
+   ]
+  },
+  {
+   "url": "https://facebook.example/abeck",
+   "site": "facebook",
+   "handle": "abeck",
+   "name": "Aimee Andrew Beck",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 718,
+   "posts": [
+    {
+     "posted_at": "2026-09-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-09",
+     "text": "Sunday in San Diego"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/becka1979",
+   "site": "instagram",
+   "handle": "becka1979",
+   "name": "Aimee Beck",
+   "bio": "San Diego | Diaz, Glass and Parsons Shipping Corp",
+   "location": "San Diego, CA",
+   "birthday": "December 18",
+   "private": false,
+   "followers": 612,
+   "posts": [
+    {
+     "posted_at": "2026-11-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-11",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2026-02-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "Dinner with Matthew Beck"
+    },
+    {
+     "posted_at": "2025-12-18",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-12-18",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mbeck",
+    "https://facebook.example/sbeck1960",
+    "https://facebook.example/beckb11"
+   ]
+  },
+  {
+   "url": "https://facebook.example/aimee.beck",
+   "site": "facebook",
+   "handle": "aimee.beck",
+   "name": "Aimee Beck",
+   "bio": "17 y/o · San Diego",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 807,
+   "posts": [
+    {
+     "posted_at": "2025-10-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-15",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@aimee_beck62",
+   "site": "tiktok",
+   "handle": "aimee_beck62",
+   "name": "Aimee Beck",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 710,
+   "posts": [
+    {
+     "posted_at": "2025-12-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-14",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/becka1979",
+ "expect": {
+  "same": [
+   "https://instagram.example/becka1979"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/aimee.beck",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://facebook.example/abeck",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://tiktok.example/@aimee_beck62",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mbeck",
+   "https://facebook.example/sbeck1960",
+   "https://facebook.example/beckb11"
+  ]
+ },
+ "why": "one true instagram account; decoys: age, middle_name, city"
+}

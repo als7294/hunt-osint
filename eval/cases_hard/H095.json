@@ -1,0 +1,91 @@
+{
+ "id": "H095",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH095",
+ "typed": {
+  "names": [
+   "Raymond Deleon"
+  ],
+  "dob": "1988-04-07",
+  "city": "Detroit, MI",
+  "handles": [],
+  "emails": [
+   "raymonddeleoncwfll@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rdeleon92",
+   "site": "facebook",
+   "handle": "rdeleon92",
+   "name": "Raymond Deleon",
+   "bio": "Vivo en Detroit · cumple 7 de mayo",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 170,
+   "posts": [
+    {
+     "posted_at": "2026-11-18",
+     "text": "Sunday in Detroit"
+    },
+    {
+     "posted_at": "2026-07-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@raymond_deleon39",
+   "site": "tiktok",
+   "handle": "raymond_deleon39",
+   "name": "Raymond Deleon",
+   "bio": "Cumpleaños 7 de abril 🎉 · Vivo en Detroit",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 473,
+   "posts": [
+    {
+     "posted_at": "2026-10-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@raymond_deleon39",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@raymond_deleon39"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/rdeleon92",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 7 de abril' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 7 de mayo' is another day: not same (birthday)."
+}

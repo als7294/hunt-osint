@@ -1,0 +1,92 @@
+{
+ "id": "H094",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH094",
+ "typed": {
+  "names": [
+   "Meredith Hayes",
+   "Meredith Sherry Hayes"
+  ],
+  "dob": "1982-05-16",
+  "city": "Seattle, WA",
+  "handles": [],
+  "emails": [
+   "meredith.hayeshiy1n@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@meredithhayes4",
+   "site": "tiktok",
+   "handle": "meredithhayes4",
+   "name": "Meredith Hayes",
+   "bio": "Cumpleaños 16 de mayo 🎉 · Vivo en Seattle",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 438,
+   "posts": [
+    {
+     "posted_at": "2026-08-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-14",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2025-08-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-12",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/meredith_hayes42",
+   "site": "facebook",
+   "handle": "meredith_hayes42",
+   "name": "Meredith Hayes",
+   "bio": "Vivo en Seattle · cumple 16 de junio",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 719,
+   "posts": [
+    {
+     "posted_at": "2026-04-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-29",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@meredithhayes4",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@meredithhayes4"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/meredith_hayes42",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 16 de mayo' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 16 de junio' is another day: not same (birthday)."
+}

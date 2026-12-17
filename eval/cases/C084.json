@@ -1,0 +1,244 @@
+{
+ "id": "C084",
+ "kind": "match",
+ "person": "P084",
+ "typed": {
+  "names": [
+   "Emily Flowers",
+   "Emily Katherine Flowers"
+  ],
+  "dob": "1994-01-08",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "eflowersnziku@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@emily_flowers1972",
+   "site": "tiktok",
+   "handle": "emily_flowers1972",
+   "name": "Emily Flowers",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": "February 8",
+   "private": false,
+   "followers": 263,
+   "posts": [
+    {
+     "posted_at": "2026-02-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2025-08-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-22",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-01-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-02-08",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/flowersa1967",
+   "site": "facebook",
+   "handle": "flowersa1967",
+   "name": "Alex Flowers",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 629,
+   "posts": [
+    {
+     "posted_at": "2026-09-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/emily_flowers77"
+   ]
+  },
+  {
+   "url": "https://instagram.example/emily_flowers77",
+   "site": "instagram",
+   "handle": "emily_flowers77",
+   "name": "Emily Flowers",
+   "bio": "Las Vegas | Garcia, Hernandez and Peterson Corp",
+   "location": "Las Vegas, NV",
+   "birthday": "January 8",
+   "private": false,
+   "followers": 238,
+   "posts": [
+    {
+     "posted_at": "2026-10-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-25",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2026-02-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-20",
+     "text": "Dinner with Alex Flowers"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-08",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-01-08",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/flowersa1967",
+    "https://facebook.example/flowersm",
+    "https://facebook.example/flowersj48"
+   ]
+  },
+  {
+   "url": "https://facebook.example/emily.flowers1996",
+   "site": "facebook",
+   "handle": "emily.flowers1996",
+   "name": "Emily Flowers",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 268,
+   "posts": [
+    {
+     "posted_at": "2026-08-07",
+     "text": "New spot in Denver, would go again"
+    },
+    {
+     "posted_at": "2026-06-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/flowersj48",
+   "site": "facebook",
+   "handle": "flowersj48",
+   "name": "Jessica Flowers",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 337,
+   "posts": [
+    {
+     "posted_at": "2026-03-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-03",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/emily_flowers77"
+   ]
+  },
+  {
+   "url": "https://facebook.example/flowersm",
+   "site": "facebook",
+   "handle": "flowersm",
+   "name": "Mary Flowers",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 796,
+   "posts": [
+    {
+     "posted_at": "2025-07-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-03",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/emily_flowers77"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/emily_flowers77",
+ "expect": {
+  "same": [
+   "https://instagram.example/emily_flowers77"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@emily_flowers1972",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://facebook.example/emily.flowers1996",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/flowersa1967",
+   "https://facebook.example/flowersm",
+   "https://facebook.example/flowersj48"
+  ]
+ },
+ "why": "one true instagram account; decoys: birthday, city"
+}

@@ -1,0 +1,256 @@
+{
+ "id": "C032",
+ "kind": "match",
+ "person": "P032",
+ "typed": {
+  "names": [
+   "Edward Lopez",
+   "Edward Robert Lopez"
+  ],
+  "dob": "2005-02-26",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "elopezcorse@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@lopeze1981",
+   "site": "tiktok",
+   "handle": "lopeze1981",
+   "name": "Edward R. Lopez",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "February 26",
+   "private": false,
+   "followers": 232,
+   "posts": [
+    {
+     "posted_at": "2026-10-19",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2026-07-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-21",
+     "text": "Dinner with Melanie Lopez"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-01-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-02-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mlopez1995",
+    "https://facebook.example/thomaslopez",
+    "https://facebook.example/michael.lopez"
+   ]
+  },
+  {
+   "url": "https://instagram.example/elopez1975",
+   "site": "instagram",
+   "handle": "elopez1975",
+   "name": "Edward Lopez",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 611,
+   "posts": [
+    {
+     "posted_at": "2026-10-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-20",
+     "text": "New spot in Austin, would go again"
+    },
+    {
+     "posted_at": "2026-02-04",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/thomaslopez",
+   "site": "facebook",
+   "handle": "thomaslopez",
+   "name": "Thomas Lopez",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 524,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-20",
+     "text": "New spot in Washington, would go again"
+    },
+    {
+     "posted_at": "2025-09-24",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@lopeze1981"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.lopez",
+   "site": "facebook",
+   "handle": "michael.lopez",
+   "name": "Michael Lopez",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 95,
+   "posts": [
+    {
+     "posted_at": "2026-06-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-15",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@lopeze1981"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mlopez1995",
+   "site": "facebook",
+   "handle": "mlopez1995",
+   "name": "Melanie Lopez",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 496,
+   "posts": [
+    {
+     "posted_at": "2026-06-26",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-03-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@lopeze1981"
+   ]
+  },
+  {
+   "url": "https://x.example/edward_lopez1989",
+   "site": "x",
+   "handle": "edward_lopez1989",
+   "name": "Edward Lopez",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "March 26",
+   "private": false,
+   "followers": 490,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-03-26",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@lopeze1981",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@lopeze1981"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/edward_lopez1989",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://instagram.example/elopez1975",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mlopez1995",
+   "https://facebook.example/thomaslopez",
+   "https://facebook.example/michael.lopez"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, city"
+}

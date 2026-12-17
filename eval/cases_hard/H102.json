@@ -1,0 +1,184 @@
+{
+ "id": "H102",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH102",
+ "typed": {
+  "names": [
+   "Catherine Johnson",
+   "Catherine Ashley Johnson"
+  ],
+  "dob": "2006-01-20",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "catherine.johnsonucjun@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/catherine_johnson34",
+   "site": "x",
+   "handle": "catherine_johnson34",
+   "name": "Catherine Alan Johnson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 645,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2025-02-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Sunday in Philadelphia"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/laura_johnson",
+   "site": "facebook",
+   "handle": "laura_johnson",
+   "name": "Lena Johnson",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 523,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@cjohnson"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@cjohnson",
+   "site": "tiktok",
+   "handle": "cjohnson",
+   "name": "Catherine A. Johnson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "January 20",
+   "private": false,
+   "followers": 513,
+   "posts": [
+    {
+     "posted_at": "2026-09-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-26",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/joshua_johnson",
+    "https://facebook.example/laura_johnson",
+    "https://facebook.example/lindsay_johnson19"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lindsay_johnson19",
+   "site": "facebook",
+   "handle": "lindsay_johnson19",
+   "name": "Lindsay Johnson",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 74,
+   "posts": [
+    {
+     "posted_at": "2026-11-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@cjohnson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joshua_johnson",
+   "site": "facebook",
+   "handle": "joshua_johnson",
+   "name": "Joshua Johnson",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 711,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@cjohnson"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@cjohnson",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@cjohnson"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/catherine_johnson34",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/joshua_johnson",
+   "https://facebook.example/laura_johnson",
+   "https://facebook.example/lindsay_johnson19"
+  ]
+ },
+ "why": "'Catherine A. Johnson' fits Ashley by its initial, with relatives among its friends: same. 'Catherine Alan Johnson' in the same city starts with the same letter but Alan is not Ashley: not same (middle_name)."
+}

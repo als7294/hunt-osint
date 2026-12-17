@@ -1,0 +1,184 @@
+{
+ "id": "H107",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH107",
+ "typed": {
+  "names": [
+   "Richard Manning",
+   "Richard Dennis Manning"
+  ],
+  "dob": "2005-03-27",
+  "city": "Salt Lake City, UT",
+  "handles": [],
+  "emails": [
+   "richardmanningb0s82@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jessica_manning8",
+   "site": "facebook",
+   "handle": "jessica_manning8",
+   "name": "Jessica Manning",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 776,
+   "posts": [
+    {
+     "posted_at": "2026-04-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richardmanning4"
+   ]
+  },
+  {
+   "url": "https://facebook.example/laura_manning32",
+   "site": "facebook",
+   "handle": "laura_manning32",
+   "name": "Lena Manning",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 350,
+   "posts": [
+    {
+     "posted_at": "2025-09-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richardmanning4"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessica_manning",
+   "site": "facebook",
+   "handle": "jessica_manning",
+   "name": "Jessica Manning",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": null,
+   "private": false,
+   "followers": 731,
+   "posts": [
+    {
+     "posted_at": "2026-05-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-10",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2025-07-26",
+     "text": "Sunday in Charlotte"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richardmanning4"
+   ]
+  },
+  {
+   "url": "https://facebook.example/richardmanning",
+   "site": "facebook",
+   "handle": "richardmanning",
+   "name": "Richard Doris Manning",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 131,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-27",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-06-20",
+     "text": "Sunday in Salt Lake City"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/richardmanning4",
+   "site": "facebook",
+   "handle": "richardmanning4",
+   "name": "Richard D. Manning",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": "March 27",
+   "private": false,
+   "followers": 530,
+   "posts": [
+    {
+     "posted_at": "2026-08-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-12",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-06-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/laura_manning32",
+    "https://facebook.example/jessica_manning",
+    "https://facebook.example/jessica_manning8"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/richardmanning4",
+ "expect": {
+  "same": [
+   "https://facebook.example/richardmanning4"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/richardmanning",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/laura_manning32",
+   "https://facebook.example/jessica_manning",
+   "https://facebook.example/jessica_manning8"
+  ]
+ },
+ "why": "'Richard D. Manning' fits Dennis by its initial, with relatives among its friends: same. 'Richard Doris Manning' in the same city starts with the same letter but Doris is not Dennis: not same (middle_name)."
+}

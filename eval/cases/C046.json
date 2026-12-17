@@ -1,0 +1,209 @@
+{
+ "id": "C046",
+ "kind": "match",
+ "person": "P046",
+ "typed": {
+  "names": [
+   "James Sullivan"
+  ],
+  "dob": "1998-10-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "jsullivanpq2fl@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/james_sullivan",
+   "site": "x",
+   "handle": "james_sullivan",
+   "name": "James Sullivan",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 689,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2026-01-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-24",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2025-02-04",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2024-07-07",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/christine.sullivan60",
+   "site": "facebook",
+   "handle": "christine.sullivan60",
+   "name": "Christine Sullivan",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 166,
+   "posts": [
+    {
+     "posted_at": "2025-08-28",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jsullivan94"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sullivant24",
+   "site": "facebook",
+   "handle": "sullivant24",
+   "name": "Timothy Sullivan",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 673,
+   "posts": [
+    {
+     "posted_at": "2026-01-12",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-03-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-03",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jsullivan94"
+   ]
+  },
+  {
+   "url": "https://facebook.example/justin_sullivan42",
+   "site": "facebook",
+   "handle": "justin_sullivan42",
+   "name": "Justin Sullivan",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 845,
+   "posts": [
+    {
+     "posted_at": "2026-07-29",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jsullivan94"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jsullivan94",
+   "site": "facebook",
+   "handle": "jsullivan94",
+   "name": "James Sullivan",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "October 3",
+   "private": false,
+   "followers": 437,
+   "posts": [
+    {
+     "posted_at": "2026-10-21",
+     "text": "Dinner with Justin Sullivan"
+    },
+    {
+     "posted_at": "2026-08-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-06",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-03",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-03",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/justin_sullivan42",
+    "https://facebook.example/sullivant24",
+    "https://facebook.example/christine.sullivan60"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/jsullivan94",
+ "expect": {
+  "same": [
+   "https://facebook.example/jsullivan94"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/james_sullivan",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/justin_sullivan42",
+   "https://facebook.example/sullivant24",
+   "https://facebook.example/christine.sullivan60"
+  ]
+ },
+ "why": "one true facebook account; decoys: city"
+}

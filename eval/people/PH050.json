@@ -1,0 +1,79 @@
+{
+ "id": "PH050",
+ "name": "Andrea Gordon",
+ "first": "Andrea",
+ "middle": null,
+ "last": "Gordon",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1977-09-15",
+ "age": 49,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "742 Cynthia Street",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2013-12-03",
+   "to": null
+  },
+  {
+   "address": "8145 Savage Light Road",
+   "city": "Cheyenne",
+   "state": "WY",
+   "from": "2005-06-06",
+   "to": "2013-12-03"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Sarah Gordon",
+   "relation": "mother",
+   "age": 65,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Gabrielle Gordon",
+   "relation": "cousin",
+   "age": 75,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Tommy Gordon",
+   "relation": "aunt",
+   "age": 46,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Douglas Gordon",
+   "relation": "brother",
+   "age": 45,
+   "city": "Portland",
+   "state": "ME"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Carey LLC",
+   "title": "Paramedic/EMT",
+   "from": "2025-04-16",
+   "to": null
+  },
+  {
+   "name": "Smith Care LLC",
+   "title": "Firefighter",
+   "from": "2000-07-08",
+   "to": "2025-04-16"
+  }
+ ],
+ "emails": [
+  "andreagordonweas0@mail.example"
+ ],
+ "phones": [
+  "+18475525677"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

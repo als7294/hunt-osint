@@ -1,0 +1,68 @@
+{
+ "id": "P016",
+ "name": "Brandon Delgado",
+ "first": "Brandon",
+ "middle": "Robert",
+ "last": "Delgado",
+ "maiden_name": null,
+ "aliases": [
+  "Brandon R Delgado"
+ ],
+ "dob": "1975-06-08",
+ "age": 51,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5945 Welch Row",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2015-09-20",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Daniel Delgado",
+   "relation": "father",
+   "age": 67,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Richard Delgado",
+   "relation": "son",
+   "age": 79,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Michael Delgado",
+   "relation": "brother",
+   "age": 19,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Manuel Delgado",
+   "relation": "mother",
+   "age": 34,
+   "city": "Chicago",
+   "state": "IL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Navarro Inc",
+   "title": "Carpenter",
+   "from": "2025-12-19",
+   "to": null
+  }
+ ],
+ "emails": [
+  "bdelgadov8bs1@mail.example"
+ ],
+ "phones": [
+  "+19099250622"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

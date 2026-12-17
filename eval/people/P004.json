@@ -1,0 +1,87 @@
+{
+ "id": "P004",
+ "name": "Corey Morgan",
+ "first": "Corey",
+ "middle": "Eric",
+ "last": "Morgan",
+ "maiden_name": null,
+ "aliases": [
+  "Corey E Morgan"
+ ],
+ "dob": "1988-05-02",
+ "age": 38,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5034 Joshua Street",
+   "city": "Las Vegas",
+   "state": "NV",
+   "from": "2018-01-07",
+   "to": null
+  },
+  {
+   "address": "57296 Baker Plain Road",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2016-04-12",
+   "to": "2018-01-07"
+  },
+  {
+   "address": "79365 Schroeder Fall Road",
+   "city": "Manchester",
+   "state": "NH",
+   "from": "2012-09-25",
+   "to": "2016-04-12"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jennifer Morgan",
+   "relation": "mother",
+   "age": 24,
+   "city": "Billings",
+   "state": "MT"
+  },
+  {
+   "name": "Daniel Morgan",
+   "relation": "aunt",
+   "age": 53,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "John Morgan",
+   "relation": "father",
+   "age": 22,
+   "city": "Washington",
+   "state": "DC"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Flores, Baird and Cooper Inc",
+   "title": "Administrative Assistant",
+   "from": "2020-02-02",
+   "to": null
+  },
+  {
+   "name": "Garcia, Leblanc and Ray Education LLC",
+   "title": "Administrative Assistant",
+   "from": "2006-10-09",
+   "to": "2010-11-07"
+  },
+  {
+   "name": "Meyer Transport Inc",
+   "title": "Warehouse Worker",
+   "from": "2010-11-07",
+   "to": "2020-02-02"
+  }
+ ],
+ "emails": [
+  "coreymorgancm8j0@mail.example"
+ ],
+ "phones": [
+  "+12107233134"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

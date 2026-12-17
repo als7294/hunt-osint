@@ -1,0 +1,78 @@
+{
+ "id": "C123",
+ "kind": "abstain",
+ "person": "P123",
+ "typed": {
+  "names": [
+   "Gary Wilson",
+   "Gary Christopher Wilson"
+  ],
+  "dob": "1967-02-19",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "garywilsonjfkf7@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@wilsong74",
+   "site": "tiktok",
+   "handle": "wilsong74",
+   "name": "Gary Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 59,
+   "posts": [
+    {
+     "posted_at": "2024-12-31",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/garywilson81",
+   "site": "instagram",
+   "handle": "garywilson81",
+   "name": "Gary Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 35,
+   "posts": [
+    {
+     "posted_at": "2026-02-13",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/gary.wilson1982",
+   "site": "x",
+   "handle": "gary.wilson1982",
+   "name": "Gary Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 14,
+   "posts": [
+    {
+     "posted_at": "2026-08-02",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

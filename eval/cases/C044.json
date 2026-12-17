@@ -1,0 +1,271 @@
+{
+ "id": "C044",
+ "kind": "match",
+ "person": "P044",
+ "typed": {
+  "names": [
+   "Seth Hill"
+  ],
+  "dob": "2004-03-30",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "shillvav2f@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sethhill",
+   "site": "facebook",
+   "handle": "sethhill",
+   "name": "Seth Hill",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 817,
+   "posts": [
+    {
+     "posted_at": "2025-10-25",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-09",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@sethhill",
+   "site": "tiktok",
+   "handle": "sethhill",
+   "name": "Seth Hill",
+   "bio": "51 y/o · New York",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 534,
+   "posts": [
+    {
+     "posted_at": "2026-11-02",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-04-15",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-03-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-28",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/shill",
+   "site": "instagram",
+   "handle": "shill",
+   "name": "Seth Hill",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "March 30",
+   "private": false,
+   "followers": 228,
+   "posts": [
+    {
+     "posted_at": "2026-02-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Dinner with Victoria Hill"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-03-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-03-30",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/victoria_hill1967",
+    "https://facebook.example/karlhill1989",
+    "https://facebook.example/cameronhill1999"
+   ]
+  },
+  {
+   "url": "https://facebook.example/karlhill1989",
+   "site": "facebook",
+   "handle": "karlhill1989",
+   "name": "Karl Hill",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 117,
+   "posts": [
+    {
+     "posted_at": "2026-11-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-11",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/shill"
+   ]
+  },
+  {
+   "url": "https://facebook.example/cameronhill1999",
+   "site": "facebook",
+   "handle": "cameronhill1999",
+   "name": "Cameron Hill",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 756,
+   "posts": [
+    {
+     "posted_at": "2026-06-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-20",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-11-03",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/shill"
+   ]
+  },
+  {
+   "url": "https://instagram.example/seth.hill38",
+   "site": "instagram",
+   "handle": "seth.hill38",
+   "name": "Seth Hill",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 358,
+   "posts": [
+    {
+     "posted_at": "2025-05-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-09-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/victoria_hill1967",
+   "site": "facebook",
+   "handle": "victoria_hill1967",
+   "name": "Victoria Hill",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 883,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-26",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-09-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/shill"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/shill",
+ "expect": {
+  "same": [
+   "https://instagram.example/shill"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/seth.hill38",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://tiktok.example/@sethhill",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/sethhill"
+  ],
+  "relatives": [
+   "https://facebook.example/victoria_hill1967",
+   "https://facebook.example/karlhill1989",
+   "https://facebook.example/cameronhill1999"
+  ]
+ },
+ "why": "one true instagram account; decoys: city, relative, age"
+}

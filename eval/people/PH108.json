@@ -1,0 +1,68 @@
+{
+ "id": "PH108",
+ "name": "John Tucker",
+ "first": "John",
+ "middle": "Kyle",
+ "last": "Tucker",
+ "maiden_name": null,
+ "aliases": [
+  "John K Tucker"
+ ],
+ "dob": "1951-10-13",
+ "age": 75,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "3000 Williamson Trail",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2023-02-03",
+   "to": null
+  },
+  {
+   "address": "411 Emily Forge Road",
+   "city": "Bridgeport",
+   "state": "CT",
+   "from": "2002-09-14",
+   "to": "2023-02-03"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Maxwell Tucker",
+   "relation": "mother",
+   "age": 75,
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "name": "Renee Tucker",
+   "relation": "daughter",
+   "age": 67,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Christopher Tucker",
+   "relation": "father",
+   "age": 66,
+   "city": "Honolulu",
+   "state": "HI"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Mitchell-Jones LLC",
+   "title": "Cleaner",
+   "from": "2025-07-11",
+   "to": null
+  }
+ ],
+ "emails": [
+  "john.tuckern17e3@mail.example"
+ ],
+ "phones": [
+  "+17744516159"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

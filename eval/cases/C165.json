@@ -1,0 +1,78 @@
+{
+ "id": "C165",
+ "kind": "abstain",
+ "person": "P165",
+ "typed": {
+  "names": [
+   "Michael Moran",
+   "Michael Nicholas Moran"
+  ],
+  "dob": "1976-10-24",
+  "city": "Atlanta, GA",
+  "handles": [],
+  "emails": [
+   "michael.moranwjebs@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/michael.moran1979",
+   "site": "x",
+   "handle": "michael.moran1979",
+   "name": "Michael Moran",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 53,
+   "posts": [
+    {
+     "posted_at": "2024-06-21",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@moranm1964",
+   "site": "tiktok",
+   "handle": "moranm1964",
+   "name": "Michael Moran",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 45,
+   "posts": [
+    {
+     "posted_at": "2026-08-05",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/michaelmoran2003",
+   "site": "instagram",
+   "handle": "michaelmoran2003",
+   "name": "Michael Moran",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 7,
+   "posts": [
+    {
+     "posted_at": "2026-02-27",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

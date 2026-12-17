@@ -1,0 +1,82 @@
+{
+ "id": "P014",
+ "name": "Richard Smith",
+ "first": "Richard",
+ "middle": "Anthony",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "Richard A Smith"
+ ],
+ "dob": "1960-06-25",
+ "age": 66,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "94558 Palmer Cove Road",
+   "city": "San Antonio",
+   "state": "TX",
+   "from": "2018-10-02",
+   "to": null
+  },
+  {
+   "address": "8967 Bates Well Road",
+   "city": "Tucson",
+   "state": "AZ",
+   "from": "2003-07-07",
+   "to": "2018-10-02"
+  },
+  {
+   "address": "852 Foster Prairie",
+   "city": "Austin",
+   "state": "TX",
+   "from": "1989-10-01",
+   "to": "2003-07-07"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Susan Smith",
+   "relation": "mother",
+   "age": 48,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Troy Smith",
+   "relation": "aunt",
+   "age": 33,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Melanie Smith",
+   "relation": "father",
+   "age": 18,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Susan Smith",
+   "relation": "daughter",
+   "age": 58,
+   "city": "San Diego",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Cannon-Pena Catering LLC",
+   "title": "Childcare Worker",
+   "from": "1992-08-03",
+   "to": "2000-09-24"
+  }
+ ],
+ "emails": [
+  "rsmithas5eu@mail.example"
+ ],
+ "phones": [
+  "+15139374213"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

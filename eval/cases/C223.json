@@ -1,0 +1,163 @@
+{
+ "id": "C223",
+ "kind": "note",
+ "person": "P223",
+ "typed": {
+  "names": [
+   "Micheal Jones",
+   "Micheal Robert Jones"
+  ],
+  "dob": "2008-05-08",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "mjonesr4o8r@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jonesm95",
+   "site": "facebook",
+   "handle": "jonesm95",
+   "name": "Micheal Jones",
+   "bio": "Family first · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": "May 8",
+   "private": false,
+   "followers": 630,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-25",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2026-07-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Dinner with Kristen Jones"
+    },
+    {
+     "posted_at": "2025-05-08",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-05-08",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kristen_jones",
+    "https://facebook.example/keithjones",
+    "https://facebook.example/gjones"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kristen_jones",
+   "site": "facebook",
+   "handle": "kristen_jones",
+   "name": "Kristen Jones",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 886,
+   "posts": [
+    {
+     "posted_at": "2025-10-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jonesm95"
+   ]
+  },
+  {
+   "url": "https://facebook.example/keithjones",
+   "site": "facebook",
+   "handle": "keithjones",
+   "name": "Keith Jones",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 272,
+   "posts": [
+    {
+     "posted_at": "2026-11-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-10-22",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2026-05-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jonesm95"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gjones",
+   "site": "facebook",
+   "handle": "gjones",
+   "name": "Gerald Jones",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 692,
+   "posts": [
+    {
+     "posted_at": "2026-03-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-28",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jonesm95"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/jonesm95"
+ ],
+ "target": "https://facebook.example/jonesm95",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

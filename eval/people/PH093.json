@@ -1,0 +1,68 @@
+{
+ "id": "PH093",
+ "name": "Cindy Garcia",
+ "first": "Cindy",
+ "middle": "Susan",
+ "last": "Garcia",
+ "maiden_name": null,
+ "aliases": [
+  "Cindy S Garcia"
+ ],
+ "dob": "2001-01-05",
+ "age": 25,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "7164 Martin Street",
+   "city": "New York",
+   "state": "NY",
+   "from": "2009-10-19",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jacob Garcia",
+   "relation": "sister",
+   "age": 35,
+   "city": "Milwaukee",
+   "state": "WI"
+  },
+  {
+   "name": "Karen Garcia",
+   "relation": "mother",
+   "age": 67,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Jennifer Garcia",
+   "relation": "daughter",
+   "age": 26,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Remy Garcia",
+   "relation": "cousin",
+   "age": 78,
+   "city": "Houston",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Powers Inc",
+   "title": "Social Worker",
+   "from": "2024-12-07",
+   "to": null
+  }
+ ],
+ "emails": [
+  "cindygarciadyb2r@mail.example"
+ ],
+ "phones": [
+  "+14048281700"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

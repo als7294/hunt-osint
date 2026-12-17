@@ -1,0 +1,96 @@
+{
+ "id": "P152",
+ "name": "Lisa Lopez",
+ "first": "Lisa",
+ "middle": "Tonya",
+ "last": "Lopez",
+ "maiden_name": null,
+ "aliases": [
+  "Lisa T Lopez"
+ ],
+ "dob": "1966-03-13",
+ "age": 60,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "17896 Susan Brook Road",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2023-07-23",
+   "to": null
+  },
+  {
+   "address": "38 Hoffman Circle",
+   "city": "Washington",
+   "state": "DC",
+   "from": "2021-03-24",
+   "to": "2023-07-23"
+  },
+  {
+   "address": "1 Sandra Lane",
+   "city": "Austin",
+   "state": "TX",
+   "from": "2019-07-08",
+   "to": "2021-03-24"
+  },
+  {
+   "address": "90574 Christopher Village Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-02-27",
+   "to": "2019-07-08"
+  },
+  {
+   "address": "64612 Mandy Mountain Road",
+   "city": "Las Vegas",
+   "state": "NV",
+   "from": "2014-05-26",
+   "to": "2017-02-27"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kimberly Lopez",
+   "relation": "spouse",
+   "age": 25,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Angel Lopez",
+   "relation": "daughter",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Bailey Lopez",
+   "relation": "mother",
+   "age": 33,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Ethan Lopez",
+   "relation": "brother",
+   "age": 73,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Romero, Lee and Thomas Stores Inc",
+   "title": "Hair Stylist",
+   "from": "1998-04-05",
+   "to": "2023-07-20"
+  }
+ ],
+ "emails": [
+  "lisalopezgppdo@mail.example"
+ ],
+ "phones": [
+  "+13187513769"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

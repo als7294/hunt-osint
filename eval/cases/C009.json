@@ -1,0 +1,286 @@
+{
+ "id": "C009",
+ "kind": "match",
+ "person": "P009",
+ "typed": {
+  "names": [
+   "Amanda Lopez",
+   "Amanda Lisa Lopez"
+  ],
+  "dob": "1994-10-29",
+  "city": "Omaha, NE",
+  "handles": [],
+  "emails": [
+   "amandalopezop6zf@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/dlopez31",
+   "site": "facebook",
+   "handle": "dlopez31",
+   "name": "Donna Lopez",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 445,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-11-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-15",
+     "text": "Sunday in Philadelphia"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lopeza1998"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lopeza1998",
+   "site": "facebook",
+   "handle": "lopeza1998",
+   "name": "Amanda Lopez",
+   "bio": "Omaha | Morales Works Inc",
+   "location": "Omaha, NE",
+   "birthday": "October 29",
+   "private": false,
+   "followers": 887,
+   "posts": [
+    {
+     "posted_at": "2026-03-10",
+     "text": "Dinner with Susan Lopez"
+    },
+    {
+     "posted_at": "2026-01-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Sunday in Omaha"
+    },
+    {
+     "posted_at": "2025-05-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-29",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-09-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/susan.lopez11",
+    "https://facebook.example/danielle.lopez2005",
+    "https://facebook.example/dlopez31"
+   ]
+  },
+  {
+   "url": "https://facebook.example/danielle.lopez2005",
+   "site": "facebook",
+   "handle": "danielle.lopez2005",
+   "name": "Danielle Lopez",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 115,
+   "posts": [
+    {
+     "posted_at": "2026-11-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-25",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lopeza1998"
+   ]
+  },
+  {
+   "url": "https://facebook.example/amanda.lopez",
+   "site": "facebook",
+   "handle": "amanda.lopez",
+   "name": "Amanda Lopez",
+   "bio": "59 y/o · Omaha",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 244,
+   "posts": [
+    {
+     "posted_at": "2025-11-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/lopeza",
+   "site": "facebook",
+   "handle": "lopeza",
+   "name": "Amanda Lopez",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 760,
+   "posts": [
+    {
+     "posted_at": "2026-08-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/susan.lopez11",
+   "site": "facebook",
+   "handle": "susan.lopez11",
+   "name": "Susan Lopez",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 289,
+   "posts": [
+    {
+     "posted_at": "2026-07-15",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-04-24",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2025-12-28",
+     "text": "New spot in Indianapolis, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lopeza1998"
+   ]
+  },
+  {
+   "url": "https://instagram.example/amandalopez1982",
+   "site": "instagram",
+   "handle": "amandalopez1982",
+   "name": "Amanda Alexis Lopez",
+   "bio": "Omaha, NE",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 506,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "New spot in Omaha, would go again"
+    },
+    {
+     "posted_at": "2026-08-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-03",
+     "text": "New spot in Omaha, would go again"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-18",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/lopeza1998",
+ "expect": {
+  "same": [
+   "https://facebook.example/lopeza1998"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/amanda.lopez",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://facebook.example/lopeza",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://instagram.example/amandalopez1982",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/susan.lopez11",
+   "https://facebook.example/danielle.lopez2005",
+   "https://facebook.example/dlopez31"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, city, middle_name"
+}

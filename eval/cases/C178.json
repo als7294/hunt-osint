@@ -1,0 +1,60 @@
+{
+ "id": "C178",
+ "kind": "abstain",
+ "person": "P178",
+ "typed": {
+  "names": [
+   "Megan Simmons",
+   "Megan Tara Simmons"
+  ],
+  "dob": "1986-12-19",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "megansimmonsmd39w@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@msimmons1981",
+   "site": "tiktok",
+   "handle": "msimmons1981",
+   "name": "Megan Simmons",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 15,
+   "posts": [
+    {
+     "posted_at": "2024-08-30",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/simmonsm",
+   "site": "instagram",
+   "handle": "simmonsm",
+   "name": "Megan Simmons",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 59,
+   "posts": [
+    {
+     "posted_at": "2026-05-29",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "P144",
+ "name": "Scott Schaefer",
+ "first": "Scott",
+ "middle": null,
+ "last": "Schaefer",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1961-01-01",
+ "age": 65,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "199 Ricky Common",
+   "city": "New York",
+   "state": "NY",
+   "from": "2021-06-19",
+   "to": null
+  },
+  {
+   "address": "3006 Bradford Crossroad",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2017-08-26",
+   "to": "2021-06-19"
+  },
+  {
+   "address": "465 Timothy Mill Road",
+   "city": "Fargo",
+   "state": "ND",
+   "from": "2015-01-28",
+   "to": "2017-08-26"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kristina Schaefer",
+   "relation": "cousin",
+   "age": 70,
+   "city": "Charleston",
+   "state": "WV"
+  },
+  {
+   "name": "Lisa Schaefer",
+   "relation": "spouse",
+   "age": 79,
+   "city": "Honolulu",
+   "state": "HI"
+  },
+  {
+   "name": "Sean Schaefer",
+   "relation": "aunt",
+   "age": 68,
+   "city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "name": "Seth Schaefer",
+   "relation": "daughter",
+   "age": 60,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Christine Schaefer",
+   "relation": "mother",
+   "age": 59,
+   "city": "Tampa",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Nelson, Collins and Wright Stores Corp",
+   "title": "Cashier",
+   "from": "1997-08-22",
+   "to": "2002-04-14"
+  }
+ ],
+ "emails": [
+  "scottschaeferczzv0@mail.example"
+ ],
+ "phones": [
+  "+19787275009"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

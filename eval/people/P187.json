@@ -1,0 +1,87 @@
+{
+ "id": "P187",
+ "name": "Erica Kim",
+ "first": "Erica",
+ "middle": "Wendy",
+ "last": "Kim",
+ "maiden_name": null,
+ "aliases": [
+  "Erica W Kim"
+ ],
+ "dob": "1992-11-27",
+ "age": 34,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "521 Jody Lake Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "from": "2021-12-14",
+   "to": null
+  },
+  {
+   "address": "1770 Jordan Stream Road",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "2017-03-02",
+   "to": "2021-12-14"
+  },
+  {
+   "address": "9424 Smith Neck",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2014-12-26",
+   "to": "2017-03-02"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Linda Kim",
+   "relation": "cousin",
+   "age": 32,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Amanda Kim",
+   "relation": "brother",
+   "age": 41,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Kelly Kim",
+   "relation": "father",
+   "age": 55,
+   "city": "El Paso",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Trevino-Williams Corp",
+   "title": "General Laborer",
+   "from": "2016-01-07",
+   "to": null
+  },
+  {
+   "name": "Brooks Transport LLC",
+   "title": "Warehouse Worker",
+   "from": "2010-12-11",
+   "to": "2012-07-12"
+  },
+  {
+   "name": "Rodriguez-Sullivan Learning LLC",
+   "title": "Cleaner",
+   "from": "2012-07-12",
+   "to": "2016-01-07"
+  }
+ ],
+ "emails": [
+  "ericakimnbego@mail.example"
+ ],
+ "phones": [
+  "+12602933440"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

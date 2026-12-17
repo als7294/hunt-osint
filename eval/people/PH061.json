@@ -1,0 +1,96 @@
+{
+ "id": "PH061",
+ "name": "Edward Lopez",
+ "first": "Edward",
+ "middle": "Robert",
+ "last": "Lopez",
+ "maiden_name": null,
+ "aliases": [
+  "Edward R Lopez"
+ ],
+ "dob": "2005-02-26",
+ "age": 21,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "97470 Anthony Run",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2025-04-06",
+   "to": null
+  },
+  {
+   "address": "646 Malone Radial",
+   "city": "New York",
+   "state": "NY",
+   "from": "2023-05-11",
+   "to": "2025-04-06"
+  },
+  {
+   "address": "1217 Michael Way",
+   "city": "Little Rock",
+   "state": "AR",
+   "from": "2020-06-17",
+   "to": "2023-05-11"
+  },
+  {
+   "address": "68758 Jeremy Road",
+   "city": "Columbia",
+   "state": "SC",
+   "from": "2017-11-01",
+   "to": "2020-06-17"
+  },
+  {
+   "address": "118 Hernandez Flat Road",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2014-05-22",
+   "to": "2017-11-01"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Edward Lopez",
+   "relation": "father",
+   "age": 51,
+   "city": "Erie",
+   "state": "PA"
+  },
+  {
+   "name": "Melanie Lopez",
+   "relation": "sister",
+   "age": 30,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Thomas Lopez",
+   "relation": "cousin",
+   "age": 65,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Michael Lopez",
+   "relation": "brother",
+   "age": 18,
+   "city": "Portland",
+   "state": "OR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Holmes-Johnson Catering",
+   "title": "Bartender",
+   "from": "1990-07-17",
+   "to": "2024-02-28"
+  }
+ ],
+ "emails": [
+  "elopezcorse@mail.example"
+ ],
+ "phones": [
+  "+15013427682"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

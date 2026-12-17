@@ -1,0 +1,260 @@
+{
+ "id": "C050",
+ "kind": "match",
+ "person": "P050",
+ "typed": {
+  "names": [
+   "Joshua Stark",
+   "Joshua Christopher Stark"
+  ],
+  "dob": "1956-08-17",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "joshuastarkelf6y@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@starkj",
+   "site": "tiktok",
+   "handle": "starkj",
+   "name": "Joshua Stark",
+   "bio": "44 y/o · Houston",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 142,
+   "posts": [
+    {
+     "posted_at": "2026-09-10",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2026-08-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-10",
+     "text": "New spot in Houston, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/starkj1974",
+   "site": "facebook",
+   "handle": "starkj1974",
+   "name": "Jamie Stark",
+   "bio": "Miami, FL",
+   "location": "Miami, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 153,
+   "posts": [
+    {
+     "posted_at": "2026-09-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-14",
+     "text": "Sunday in Miami"
+    },
+    {
+     "posted_at": "2024-09-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@joshua_stark"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@joshua_stark",
+   "site": "tiktok",
+   "handle": "joshua_stark",
+   "name": "Joshua Stark",
+   "bio": "Family first · Houston",
+   "location": "Houston, TX",
+   "birthday": "August 17",
+   "private": false,
+   "followers": 599,
+   "posts": [
+    {
+     "posted_at": "2026-11-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-10",
+     "text": "Dinner with Jamie Stark"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-07-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-18",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-17",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/starkj1974",
+    "https://facebook.example/starkr29",
+    "https://facebook.example/albert_stark1968"
+   ]
+  },
+  {
+   "url": "https://facebook.example/albert_stark1968",
+   "site": "facebook",
+   "handle": "albert_stark1968",
+   "name": "Albert Stark",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 781,
+   "posts": [
+    {
+     "posted_at": "2026-08-27",
+     "text": "Sunday in Providence"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@joshua_stark"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joshua_stark1994",
+   "site": "facebook",
+   "handle": "joshua_stark1994",
+   "name": "Joshua Stark",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "September 17",
+   "private": false,
+   "followers": 494,
+   "posts": [
+    {
+     "posted_at": "2026-11-28",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2026-10-20",
+     "text": "New spot in Houston, would go again"
+    },
+    {
+     "posted_at": "2025-11-08",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-09-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-17",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/starkr29",
+   "site": "facebook",
+   "handle": "starkr29",
+   "name": "Raymond Stark",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 261,
+   "posts": [
+    {
+     "posted_at": "2026-10-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-26",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2024-06-17",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@joshua_stark"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@joshua_stark",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@joshua_stark"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/joshua_stark1994",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://tiktok.example/@starkj",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/starkj1974",
+   "https://facebook.example/starkr29",
+   "https://facebook.example/albert_stark1968"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, age"
+}

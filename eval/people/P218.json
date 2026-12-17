@@ -1,0 +1,75 @@
+{
+ "id": "P218",
+ "name": "Paul Jones",
+ "first": "Paul",
+ "middle": "Ronald",
+ "last": "Jones",
+ "maiden_name": null,
+ "aliases": [
+  "Paul R Jones"
+ ],
+ "dob": "2008-03-05",
+ "age": 18,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "627 Tiffany Way",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2013-08-02",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kimberly Jones",
+   "relation": "son",
+   "age": 46,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Debra Jones",
+   "relation": "daughter",
+   "age": 40,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "James Jones",
+   "relation": "spouse",
+   "age": 41,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Joseph Jones",
+   "relation": "mother",
+   "age": 29,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Louis Jones",
+   "relation": "cousin",
+   "age": 57,
+   "city": "San Diego",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Walters Group Inc",
+   "title": "Veterinary Technician",
+   "from": "2021-05-19",
+   "to": null
+  }
+ ],
+ "emails": [
+  "pauljonesf1psc@mail.example"
+ ],
+ "phones": [
+  "+14142657564"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

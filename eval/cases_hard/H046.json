@@ -1,0 +1,184 @@
+{
+ "id": "H046",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH046",
+ "typed": {
+  "names": [
+   "Robert Roberts",
+   "Robert Sean Roberts"
+  ],
+  "dob": "1962-12-12",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "robertrobertssv83i@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/brandonroberts97",
+   "site": "facebook",
+   "handle": "brandonroberts97",
+   "name": "Brandon Roberts",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 827,
+   "posts": [
+    {
+     "posted_at": "2026-05-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robert_roberts"
+   ]
+  },
+  {
+   "url": "https://instagram.example/robert_roberts",
+   "site": "instagram",
+   "handle": "robert_roberts",
+   "name": "Robert Roberts",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": "December 12",
+   "private": false,
+   "followers": 436,
+   "posts": [
+    {
+     "posted_at": "2026-05-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-12",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2025-12-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/karen.roberts",
+    "https://facebook.example/brandonroberts97",
+    "https://facebook.example/sergio_roberts"
+   ]
+  },
+  {
+   "url": "https://x.example/rroberts",
+   "site": "x",
+   "handle": "rroberts",
+   "name": "Robert Roberts",
+   "bio": "16 y/o · San Jose 🏀",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 414,
+   "posts": [
+    {
+     "posted_at": "2026-11-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-23",
+     "text": "Sunday in San Jose"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/karen.roberts",
+   "site": "facebook",
+   "handle": "karen.roberts",
+   "name": "Karen Roberts",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 467,
+   "posts": [
+    {
+     "posted_at": "2025-09-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robert_roberts"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sergio_roberts",
+   "site": "facebook",
+   "handle": "sergio_roberts",
+   "name": "Sergio Roberts",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 402,
+   "posts": [
+    {
+     "posted_at": "2026-06-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/robert_roberts"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/robert_roberts",
+ "expect": {
+  "same": [
+   "https://instagram.example/robert_roberts"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/rroberts",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/karen.roberts",
+   "https://facebook.example/brandonroberts97",
+   "https://facebook.example/sergio_roberts"
+  ]
+ },
+ "why": "'Robert Roberts' is 63; a namesake in San Jose whose recent bio says 16 y/o and whose posts are all from the last months: not same (age). The account with their birthday and relatives: same."
+}

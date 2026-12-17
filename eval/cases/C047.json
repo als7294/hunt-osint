@@ -1,0 +1,294 @@
+{
+ "id": "C047",
+ "kind": "match",
+ "person": "P047",
+ "typed": {
+  "names": [
+   "Dorian Miller",
+   "Dorian Richard Miller"
+  ],
+  "dob": "2006-05-07",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "aaronmillermyn4o@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/robertmiller",
+   "site": "facebook",
+   "handle": "robertmiller",
+   "name": "Robert Miller",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 849,
+   "posts": [
+    {
+     "posted_at": "2026-11-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-11-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "New spot in Las Vegas, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/aaron_miller2005"
+   ]
+  },
+  {
+   "url": "https://facebook.example/millerk",
+   "site": "facebook",
+   "handle": "millerk",
+   "name": "Kristin Miller",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 664,
+   "posts": [
+    {
+     "posted_at": "2026-06-14",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-03-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/aaron_miller2005"
+   ]
+  },
+  {
+   "url": "https://instagram.example/aaronmiller1969",
+   "site": "instagram",
+   "handle": "aaronmiller1969",
+   "name": "Dorian Abigail Miller",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 663,
+   "posts": [
+    {
+     "posted_at": "2026-02-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-17",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-06-26",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/aaron_miller2005",
+   "site": "facebook",
+   "handle": "aaron_miller2005",
+   "name": "Dorian R. Miller",
+   "bio": "New York | George Inc",
+   "location": "New York, NY",
+   "birthday": "May 7",
+   "private": false,
+   "followers": 488,
+   "posts": [
+    {
+     "posted_at": "2026-10-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-09-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-24",
+     "text": "Dinner with Kristin Miller"
+    },
+    {
+     "posted_at": "2026-02-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-07",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-05-07",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/millerk",
+    "https://facebook.example/millerd",
+    "https://facebook.example/robertmiller"
+   ]
+  },
+  {
+   "url": "https://facebook.example/millerd",
+   "site": "facebook",
+   "handle": "millerd",
+   "name": "Douglas Miller",
+   "bio": "Omaha, NE",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 677,
+   "posts": [
+    {
+     "posted_at": "2026-03-26",
+     "text": "Sunday in Omaha"
+    },
+    {
+     "posted_at": "2025-12-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-13",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/aaron_miller2005"
+   ]
+  },
+  {
+   "url": "https://instagram.example/dorian.miller",
+   "site": "instagram",
+   "handle": "dorian.miller",
+   "name": "Dorian Miller",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 449,
+   "posts": [
+    {
+     "posted_at": "2026-10-28",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-12-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@dorian.miller1981",
+   "site": "tiktok",
+   "handle": "dorian.miller1981",
+   "name": "Dorian Miller",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "June 7",
+   "private": false,
+   "followers": 82,
+   "posts": [
+    {
+     "posted_at": "2025-06-07",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-27",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-09-04",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-06-07",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/aaron_miller2005",
+ "expect": {
+  "same": [
+   "https://facebook.example/aaron_miller2005"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@dorian.miller1981",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://instagram.example/aaronmiller1969",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://instagram.example/dorian.miller",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/millerk",
+   "https://facebook.example/millerd",
+   "https://facebook.example/robertmiller"
+  ]
+ },
+ "why": "one true facebook account; decoys: birthday, middle_name, city"
+}

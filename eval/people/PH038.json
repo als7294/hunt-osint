@@ -1,0 +1,94 @@
+{
+ "id": "PH038",
+ "name": "Scott Diaz",
+ "first": "Scott",
+ "middle": "Donald",
+ "last": "Diaz",
+ "maiden_name": null,
+ "aliases": [
+  "Scott D Diaz"
+ ],
+ "dob": "1963-05-02",
+ "age": 63,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "3978 Karen Run",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2023-06-10",
+   "to": null
+  },
+  {
+   "address": "574 Welch Cliff",
+   "city": "Des Moines",
+   "state": "IA",
+   "from": "2020-08-26",
+   "to": "2023-06-10"
+  },
+  {
+   "address": "45567 Wilkerson Fall Road",
+   "city": "Cleveland",
+   "state": "OH",
+   "from": "2015-10-17",
+   "to": "2020-08-26"
+  },
+  {
+   "address": "8290 Vega Bridge",
+   "city": "Boise",
+   "state": "ID",
+   "from": "2000-12-14",
+   "to": "2015-10-17"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Joshua Diaz",
+   "relation": "cousin",
+   "age": 18,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Monica Diaz",
+   "relation": "daughter",
+   "age": 39,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Jessica Diaz",
+   "relation": "father",
+   "age": 60,
+   "city": "Chicago",
+   "state": "IL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Jackson-Green",
+   "title": "IT Support Specialist",
+   "from": "2024-09-28",
+   "to": null
+  },
+  {
+   "name": "Meadows Solutions Corp",
+   "title": "IT Support Specialist",
+   "from": "1984-10-12",
+   "to": "1997-05-06"
+  },
+  {
+   "name": "Johnson Creative Inc",
+   "title": "IT Support Specialist",
+   "from": "1997-05-06",
+   "to": "2024-09-28"
+  }
+ ],
+ "emails": [
+  "sdiazm0bww@mail.example"
+ ],
+ "phones": [
+  "+13363588666"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

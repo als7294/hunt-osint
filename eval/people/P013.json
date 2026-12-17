@@ -1,0 +1,68 @@
+{
+ "id": "P013",
+ "name": "Amanda Richards",
+ "first": "Amanda",
+ "middle": "Jeanette",
+ "last": "Richards",
+ "maiden_name": null,
+ "aliases": [
+  "Amanda J Richards"
+ ],
+ "dob": "1995-06-30",
+ "age": 31,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "9446 Wagner Bypass",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2014-09-20",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Amanda Richards",
+   "relation": "sister",
+   "age": 18,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Ryan Richards",
+   "relation": "cousin",
+   "age": 74,
+   "city": "Boise",
+   "state": "ID"
+  },
+  {
+   "name": "Katrina Richards",
+   "relation": "aunt",
+   "age": 66,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Jesse Richards",
+   "relation": "spouse",
+   "age": 62,
+   "city": "Louisville",
+   "state": "KY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Harris, Olson and Wallace",
+   "title": "Librarian",
+   "from": "2018-07-06",
+   "to": null
+  }
+ ],
+ "emails": [
+  "amanda.richardsdkjpr@mail.example"
+ ],
+ "phones": [
+  "+18635733562"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

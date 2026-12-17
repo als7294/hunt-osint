@@ -1,0 +1,96 @@
+{
+ "id": "P127",
+ "name": "Paul Curry",
+ "first": "Paul",
+ "middle": "Daniel",
+ "last": "Curry",
+ "maiden_name": null,
+ "aliases": [
+  "Paul D Curry"
+ ],
+ "dob": "1982-10-10",
+ "age": 44,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "954 Victoria Bypass",
+   "city": "New York",
+   "state": "NY",
+   "from": "2019-08-20",
+   "to": null
+  },
+  {
+   "address": "8776 Taylor Ville",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "from": "2016-08-06",
+   "to": "2019-08-20"
+  },
+  {
+   "address": "914 Davis Circle",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2011-09-09",
+   "to": "2016-08-06"
+  },
+  {
+   "address": "757 Kelly Trace",
+   "city": "Bridgeport",
+   "state": "CT",
+   "from": "2004-04-13",
+   "to": "2011-09-09"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Stacey Curry",
+   "relation": "father",
+   "age": 59,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Tanner Curry",
+   "relation": "brother",
+   "age": 24,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "William Curry",
+   "relation": "aunt",
+   "age": 36,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Dorian Curry",
+   "relation": "cousin",
+   "age": 40,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Angela Curry",
+   "relation": "sister",
+   "age": 58,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Miles Group Corp",
+   "title": "Marketing Manager",
+   "from": "2021-06-25",
+   "to": null
+  }
+ ],
+ "emails": [
+  "pcurryyay6j@mail.example"
+ ],
+ "phones": [
+  "+14125738364"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

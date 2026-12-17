@@ -1,0 +1,153 @@
+{
+ "id": "H072",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH072",
+ "typed": {
+  "names": [
+   "Brian Smith",
+   "Brian Johnny Smith"
+  ],
+  "dob": "2004-12-09",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "bsmithl20q5@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tammie.smith",
+   "site": "facebook",
+   "handle": "tammie.smith",
+   "name": "Tammie Smith",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 788,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Sunday in New Orleans"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/briansmith70"
+   ]
+  },
+  {
+   "url": "https://facebook.example/amysmith",
+   "site": "facebook",
+   "handle": "amysmith",
+   "name": "Amy Smith",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 763,
+   "posts": [
+    {
+     "posted_at": "2026-04-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/briansmith70"
+   ]
+  },
+  {
+   "url": "https://facebook.example/briansmith70",
+   "site": "facebook",
+   "handle": "briansmith70",
+   "name": "Brian ✨ Smith",
+   "bio": "Chicaog 💯",
+   "location": "Chicago, IL",
+   "birthday": "December 9",
+   "private": false,
+   "followers": 707,
+   "posts": [
+    {
+     "posted_at": "2026-10-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-20",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/esmith7",
+    "https://facebook.example/tammie.smith",
+    "https://facebook.example/amysmith"
+   ]
+  },
+  {
+   "url": "https://facebook.example/esmith7",
+   "site": "facebook",
+   "handle": "esmith7",
+   "name": "Elizabeth Smith",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 600,
+   "posts": [
+    {
+     "posted_at": "2026-02-02",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-24",
+     "text": "Sunday in New Orleans"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/briansmith70"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/briansmith70",
+ "expect": {
+  "same": [
+   "https://facebook.example/briansmith70"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/esmith7",
+   "https://facebook.example/tammie.smith",
+   "https://facebook.example/amysmith"
+  ]
+ },
+ "why": "'Brian ✨ Smith' and 'Chicaog' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

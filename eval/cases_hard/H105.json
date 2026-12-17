@@ -1,0 +1,184 @@
+{
+ "id": "H105",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH105",
+ "typed": {
+  "names": [
+   "Craig Perkins",
+   "Craig Garrett Perkins"
+  ],
+  "dob": "1995-03-23",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "craigperkinsko3ok@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/beth_perkins20",
+   "site": "facebook",
+   "handle": "beth_perkins20",
+   "name": "Beth Perkins",
+   "bio": "Cheyenne, WY",
+   "location": "Cheyenne, WY",
+   "birthday": null,
+   "private": false,
+   "followers": 613,
+   "posts": [
+    {
+     "posted_at": "2026-04-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cperkins22"
+   ]
+  },
+  {
+   "url": "https://x.example/craig.perkins",
+   "site": "x",
+   "handle": "craig.perkins",
+   "name": "Craig Gail Perkins",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 701,
+   "posts": [
+    {
+     "posted_at": "2026-10-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/cperkins22",
+   "site": "facebook",
+   "handle": "cperkins22",
+   "name": "Craig G. Perkins",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "March 23",
+   "private": false,
+   "followers": 434,
+   "posts": [
+    {
+     "posted_at": "2026-07-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-19",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lori_perkins",
+    "https://facebook.example/beth_perkins20",
+    "https://facebook.example/lisa_perkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lisa_perkins",
+   "site": "facebook",
+   "handle": "lisa_perkins",
+   "name": "Lisa Perkins",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 491,
+   "posts": [
+    {
+     "posted_at": "2026-10-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cperkins22"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lori_perkins",
+   "site": "facebook",
+   "handle": "lori_perkins",
+   "name": "Lori Perkins",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 215,
+   "posts": [
+    {
+     "posted_at": "2026-05-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cperkins22"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/cperkins22",
+ "expect": {
+  "same": [
+   "https://facebook.example/cperkins22"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/craig.perkins",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/lori_perkins",
+   "https://facebook.example/beth_perkins20",
+   "https://facebook.example/lisa_perkins"
+  ]
+ },
+ "why": "'Craig G. Perkins' fits Garrett by its initial, with relatives among its friends: same. 'Craig Gail Perkins' in the same city starts with the same letter but Gail is not Garrett: not same (middle_name)."
+}

@@ -1,0 +1,171 @@
+{
+ "id": "C254",
+ "kind": "note",
+ "person": "P004",
+ "typed": {
+  "names": [
+   "Corey Morgan",
+   "Corey Eric Morgan"
+  ],
+  "dob": "1988-05-02",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "coreymorgancm8j0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@coreymorgan",
+   "site": "tiktok",
+   "handle": "coreymorgan",
+   "name": "Corey E. Morgan",
+   "bio": "Family first · Las Vegas",
+   "location": "Las Vegas, NV",
+   "birthday": "May 2",
+   "private": false,
+   "followers": 119,
+   "posts": [
+    {
+     "posted_at": "2026-06-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Dinner with Jennifer Morgan"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-05-02",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jmorgan29",
+    "https://facebook.example/morgand",
+    "https://facebook.example/morganj2"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jmorgan29",
+   "site": "facebook",
+   "handle": "jmorgan29",
+   "name": "Jennifer Morgan",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 657,
+   "posts": [
+    {
+     "posted_at": "2026-09-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-25",
+     "text": "New spot in Billings, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@coreymorgan"
+   ]
+  },
+  {
+   "url": "https://facebook.example/morgand",
+   "site": "facebook",
+   "handle": "morgand",
+   "name": "Daniel Morgan",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 360,
+   "posts": [
+    {
+     "posted_at": "2025-09-28",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "New spot in Philadelphia, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@coreymorgan"
+   ]
+  },
+  {
+   "url": "https://facebook.example/morganj2",
+   "site": "facebook",
+   "handle": "morganj2",
+   "name": "John Morgan",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 453,
+   "posts": [
+    {
+     "posted_at": "2026-08-11",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2026-03-27",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2025-07-25",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@coreymorgan"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://tiktok.example/@coreymorgan"
+ ],
+ "target": "https://tiktok.example/@coreymorgan",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

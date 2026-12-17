@@ -1,0 +1,18 @@
+<!-- A property appraiser's home page, Miami-Dade style: radios pick Address / Owner Name / Folio, and the owner box
+stays hidden until "Owner Name" is picked; a page that never settles (a slideshow keeps loading). Fictional. -->
+<html><body>
+<label><input type="radio" name="propertySearchType" value="propertySearchAddress" checked> Address</label>
+<label><input type="radio" name="propertySearchType" value="propertySearchOwnerName"> Owner Name</label>
+<label><input type="radio" name="propertySearchType" value="propertySearchFolio"> Folio</label>
+<div id="a"><input type="text" id="propertyAddressInput" name="address" placeholder="Enter Address"><button>Search</button></div>
+<form id="o" action="results" style="display:none"><input type="text" id="propertyOwnerInput" name="owner" placeholder="Enter Owner Name">
+<button type="submit" id="propertyOwnerSubmit">Search</button></form>
+<div id="f" style="display:none"><input type="text" id="propertyFolioInput" placeholder="__-___-___-____"></div>
+<script>
+document.querySelectorAll('input[name=propertySearchType]').forEach(r => r.addEventListener('change', () => {
+  a.style.display = r.value.endsWith('Address') ? 'block' : 'none';
+  o.style.display = r.value.endsWith('OwnerName') ? 'block' : 'none';
+  f.style.display = r.value.endsWith('Folio') ? 'block' : 'none';
+}));
+setInterval(() => fetch('/one_box.html?tick=' + Date.now()), 300);  // never network-idle
+</script></body></html>

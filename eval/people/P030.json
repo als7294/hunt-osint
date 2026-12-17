@@ -1,0 +1,71 @@
+{
+ "id": "P030",
+ "name": "Mark Carroll",
+ "first": "Mark",
+ "middle": null,
+ "last": "Carroll",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1970-03-13",
+ "age": 56,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "423 Kevin Fort",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2009-06-06",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Robert Carroll",
+   "relation": "sister",
+   "age": 76,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Gabrielle Carroll",
+   "relation": "father",
+   "age": 75,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Toni Carroll",
+   "relation": "son",
+   "age": 50,
+   "city": "Houston",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Rodriguez LLC",
+   "title": "Office Manager",
+   "from": "2015-09-17",
+   "to": null
+  },
+  {
+   "name": "Mcclain, Miller and Haney Public Services LLC",
+   "title": "Accountant",
+   "from": "1995-06-18",
+   "to": "2001-11-16"
+  },
+  {
+   "name": "Casey, Anderson and Hanson Banking LLC",
+   "title": "Bookkeeper",
+   "from": "2001-11-16",
+   "to": "2015-09-17"
+  }
+ ],
+ "emails": [
+  "mark.carrolli9lf8@mail.example"
+ ],
+ "phones": [
+  "+17187159441"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

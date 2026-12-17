@@ -1,0 +1,89 @@
+{
+ "id": "P027",
+ "name": "Heather Edwards",
+ "first": "Heather",
+ "middle": "Sandra",
+ "last": "Edwards",
+ "maiden_name": null,
+ "aliases": [
+  "Heather S Edwards"
+ ],
+ "dob": "1994-10-28",
+ "age": 32,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "8127 Douglas Street",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2023-08-18",
+   "to": null
+  },
+  {
+   "address": "485 Donna Square",
+   "city": "Burlington",
+   "state": "VT",
+   "from": "2021-04-24",
+   "to": "2023-08-18"
+  },
+  {
+   "address": "831 Vicki Manor",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2013-08-12",
+   "to": "2021-04-24"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Rebekah Edwards",
+   "relation": "sister",
+   "age": 57,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Angel Edwards",
+   "relation": "spouse",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Erika Edwards",
+   "relation": "cousin",
+   "age": 51,
+   "city": "Memphis",
+   "state": "TN"
+  },
+  {
+   "name": "Christopher Edwards",
+   "relation": "brother",
+   "age": 35,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Michelle Edwards",
+   "relation": "daughter",
+   "age": 41,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Martinez LLC",
+   "title": "General Laborer",
+   "from": "2025-05-22",
+   "to": null
+  }
+ ],
+ "emails": [
+  "heatheredwardsqltcz@mail.example"
+ ],
+ "phones": [
+  "+14019939823"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

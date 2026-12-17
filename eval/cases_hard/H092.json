@@ -1,0 +1,91 @@
+{
+ "id": "H092",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH092",
+ "typed": {
+  "names": [
+   "David Russell"
+  ],
+  "dob": "1994-01-19",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "david.russellz99db@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/david_russell11",
+   "site": "facebook",
+   "handle": "david_russell11",
+   "name": "David Russell",
+   "bio": "Cumpleaños 19 de enero 🎉 · Vivo en New York",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 614,
+   "posts": [
+    {
+     "posted_at": "2026-04-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-13",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/davidrussell",
+   "site": "x",
+   "handle": "davidrussell",
+   "name": "David Russell",
+   "bio": "Vivo en New York · cumple 19 de febrero",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 311,
+   "posts": [
+    {
+     "posted_at": "2026-11-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/david_russell11",
+ "expect": {
+  "same": [
+   "https://facebook.example/david_russell11"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/davidrussell",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 19 de enero' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 19 de febrero' is another day: not same (birthday)."
+}

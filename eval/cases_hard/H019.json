@@ -1,0 +1,181 @@
+{
+ "id": "H019",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH019",
+ "typed": {
+  "names": [
+   "Rachel Christian",
+   "Rachel Monica Christian"
+  ],
+  "dob": "1991-01-17",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "rachelchristianf4a2q@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jchristian93",
+   "site": "facebook",
+   "handle": "jchristian93",
+   "name": "Jared Christian",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 892,
+   "posts": [
+    {
+     "posted_at": "2025-10-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchristian54"
+   ]
+  },
+  {
+   "url": "https://facebook.example/walterchristian",
+   "site": "facebook",
+   "handle": "walterchristian",
+   "name": "Walter Christian",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 719,
+   "posts": [
+    {
+     "posted_at": "2026-09-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchristian54"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@rachelchristian",
+   "site": "tiktok",
+   "handle": "rachelchristian",
+   "name": "R. Christian",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 72,
+   "posts": [
+    {
+     "posted_at": "2026-10-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-30",
+     "text": "Sunday in Denver"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/achristian29",
+   "site": "facebook",
+   "handle": "achristian29",
+   "name": "Alexander Christian",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 728,
+   "posts": [
+    {
+     "posted_at": "2026-04-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchristian54"
+   ]
+  },
+  {
+   "url": "https://instagram.example/rchristian54",
+   "site": "instagram",
+   "handle": "rchristian54",
+   "name": "R. Christian",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": "January 17",
+   "private": false,
+   "followers": 184,
+   "posts": [
+    {
+     "posted_at": "2026-07-29",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2026-06-11",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-07",
+     "text": "Sunday in Denver"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/walterchristian",
+    "https://facebook.example/jchristian93",
+    "https://facebook.example/achristian29"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/rchristian54",
+ "expect": {
+  "same": [
+   "https://instagram.example/rchristian54"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@rachelchristian"
+  ],
+  "relatives": [
+   "https://facebook.example/walterchristian",
+   "https://facebook.example/jchristian93",
+   "https://facebook.example/achristian29"
+  ]
+ },
+ "why": "'R. Christian' has their birthday (January 17) and relatives among its friends: same. The other 'R. Christian' in Denver has only the initial and the city: not enough."
+}

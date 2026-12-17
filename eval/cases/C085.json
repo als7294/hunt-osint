@@ -1,0 +1,214 @@
+{
+ "id": "C085",
+ "kind": "match",
+ "person": "P085",
+ "typed": {
+  "names": [
+   "David Lewis",
+   "David Jose Lewis"
+  ],
+  "dob": "1975-01-10",
+  "city": "Billings, MT",
+  "handles": [],
+  "emails": [
+   "dlewisl749y@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tlewis1995",
+   "site": "facebook",
+   "handle": "tlewis1995",
+   "name": "Tammie Lewis",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 517,
+   "posts": [
+    {
+     "posted_at": "2025-05-26",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Sunday in New Orleans"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidlewis61"
+   ]
+  },
+  {
+   "url": "https://instagram.example/davidlewis1971",
+   "site": "instagram",
+   "handle": "davidlewis1971",
+   "name": "David Lewis",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": "February 10",
+   "private": false,
+   "followers": 561,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "New spot in Billings, would go again"
+    },
+    {
+     "posted_at": "2025-11-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-10",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-02-10",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/tony_lewis",
+   "site": "facebook",
+   "handle": "tony_lewis",
+   "name": "Tony Lewis",
+   "bio": "Tucson, AZ",
+   "location": "Tucson, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 271,
+   "posts": [
+    {
+     "posted_at": "2026-08-24",
+     "text": "New spot in Tucson, would go again"
+    },
+    {
+     "posted_at": "2026-06-18",
+     "text": "Sunday in Tucson"
+    },
+    {
+     "posted_at": "2024-10-09",
+     "text": "New spot in Tucson, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidlewis61"
+   ]
+  },
+  {
+   "url": "https://facebook.example/davidlewis61",
+   "site": "facebook",
+   "handle": "davidlewis61",
+   "name": "David Lewis",
+   "bio": "Billings | Adams, White and Powers LLC",
+   "location": "Billings, MT",
+   "birthday": "January 10",
+   "private": false,
+   "followers": 402,
+   "posts": [
+    {
+     "posted_at": "2026-08-06",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2026-08-04",
+     "text": "Dinner with Tony Lewis"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-27",
+     "text": "New spot in Billings, would go again"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-12-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-01-10",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tony_lewis",
+    "https://facebook.example/tlewis1995",
+    "https://facebook.example/louis_lewis1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/louis_lewis1960",
+   "site": "facebook",
+   "handle": "louis_lewis1960",
+   "name": "Louis Lewis",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 250,
+   "posts": [
+    {
+     "posted_at": "2025-01-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidlewis61"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/davidlewis61",
+ "expect": {
+  "same": [
+   "https://facebook.example/davidlewis61"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/davidlewis1971",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/tony_lewis",
+   "https://facebook.example/tlewis1995",
+   "https://facebook.example/louis_lewis1960"
+  ]
+ },
+ "why": "one true facebook account; decoys: birthday"
+}

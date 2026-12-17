@@ -1,0 +1,294 @@
+{
+ "id": "C098",
+ "kind": "match",
+ "person": "P098",
+ "typed": {
+  "names": [
+   "Richard Manning",
+   "Richard Dennis Manning"
+  ],
+  "dob": "2005-03-27",
+  "city": "Salt Lake City, UT",
+  "handles": [],
+  "emails": [
+   "richardmanningb0s82@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@manningr1986",
+   "site": "tiktok",
+   "handle": "manningr1986",
+   "name": "Richard Manning",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 271,
+   "posts": [
+    {
+     "posted_at": "2026-05-26",
+     "text": "New spot in San Francisco, would go again"
+    },
+    {
+     "posted_at": "2025-11-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-27",
+     "text": "New spot in San Francisco, would go again"
+    },
+    {
+     "posted_at": "2025-08-31",
+     "text": "Sunday in San Francisco"
+    },
+    {
+     "posted_at": "2025-04-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/rmanning",
+   "site": "instagram",
+   "handle": "rmanning",
+   "name": "Richard Manning",
+   "bio": "16 y/o · Salt Lake City",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 470,
+   "posts": [
+    {
+     "posted_at": "2025-09-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/richard.manning",
+   "site": "facebook",
+   "handle": "richard.manning",
+   "name": "Richard Manning",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": "March 27",
+   "private": false,
+   "followers": 831,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-04",
+     "text": "Dinner with Lena Manning"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-03-27",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/manningl42",
+    "https://facebook.example/jessicamanning",
+    "https://facebook.example/jessica.manning1976"
+   ]
+  },
+  {
+   "url": "https://x.example/richard.manning39",
+   "site": "x",
+   "handle": "richard.manning39",
+   "name": "Richard Manning",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": "April 27",
+   "private": false,
+   "followers": 314,
+   "posts": [
+    {
+     "posted_at": "2025-06-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-27",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-04-27",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/manningl42",
+   "site": "facebook",
+   "handle": "manningl42",
+   "name": "Lena Manning",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 760,
+   "posts": [
+    {
+     "posted_at": "2025-04-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richard.manning"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessicamanning",
+   "site": "facebook",
+   "handle": "jessicamanning",
+   "name": "Jessica Manning",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": null,
+   "private": false,
+   "followers": 174,
+   "posts": [
+    {
+     "posted_at": "2026-05-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richard.manning"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessica.manning1976",
+   "site": "facebook",
+   "handle": "jessica.manning1976",
+   "name": "Jessica Manning",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 119,
+   "posts": [
+    {
+     "posted_at": "2026-09-05",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-10-05",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2024-06-19",
+     "text": "New spot in Phoenix, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richard.manning"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/richard.manning",
+ "expect": {
+  "same": [
+   "https://facebook.example/richard.manning"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/rmanning",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://tiktok.example/@manningr1986",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://x.example/richard.manning39",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/manningl42",
+   "https://facebook.example/jessicamanning",
+   "https://facebook.example/jessica.manning1976"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, city, birthday"
+}

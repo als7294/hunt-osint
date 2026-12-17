@@ -1,0 +1,82 @@
+{
+ "id": "P102",
+ "name": "Gregory Gardner",
+ "first": "Gregory",
+ "middle": "Benjamin",
+ "last": "Gardner",
+ "maiden_name": null,
+ "aliases": [
+  "Gregory B Gardner"
+ ],
+ "dob": "2007-09-01",
+ "age": 19,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "280 Jones Fall Road",
+   "city": "Columbia",
+   "state": "SC",
+   "from": "2023-09-07",
+   "to": null
+  },
+  {
+   "address": "27022 Fox Terrace",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "from": "2020-07-15",
+   "to": "2023-09-07"
+  },
+  {
+   "address": "294 Shane Causeway",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2019-02-05",
+   "to": "2020-07-15"
+  },
+  {
+   "address": "1316 Barr Road",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2015-08-24",
+   "to": "2019-02-05"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Skyler Gardner",
+   "relation": "daughter",
+   "age": 25,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Jacob Gardner",
+   "relation": "aunt",
+   "age": 42,
+   "city": "Milwaukee",
+   "state": "WI"
+  },
+  {
+   "name": "Gail Gardner",
+   "relation": "brother",
+   "age": 29,
+   "city": "Birmingham",
+   "state": "AL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bowman-Espinoza",
+   "title": "Fitness Trainer",
+   "from": "2026-11-23",
+   "to": null
+  }
+ ],
+ "emails": [
+  "gregorygardnerpv5ze@mail.example"
+ ],
+ "phones": [
+  "+17709535070"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

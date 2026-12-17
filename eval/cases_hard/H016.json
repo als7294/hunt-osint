@@ -1,0 +1,181 @@
+{
+ "id": "H016",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH016",
+ "typed": {
+  "names": [
+   "Steven Wright",
+   "Steven Jerry Wright"
+  ],
+  "dob": "1984-05-08",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "stevenwrightc47ym@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/steven.wright",
+   "site": "facebook",
+   "handle": "steven.wright",
+   "name": "S. Wright",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 768,
+   "posts": [
+    {
+     "posted_at": "2025-09-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/diane_wright74",
+   "site": "facebook",
+   "handle": "diane_wright74",
+   "name": "Diane Wright",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 555,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Sunday in Albuquerque"
+    },
+    {
+     "posted_at": "2026-06-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-24",
+     "text": "Sunday in Albuquerque"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@swright42"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@swright42",
+   "site": "tiktok",
+   "handle": "swright42",
+   "name": "S. Wright",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "May 8",
+   "private": false,
+   "followers": 340,
+   "posts": [
+    {
+     "posted_at": "2026-08-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/diane_wright74",
+    "https://facebook.example/nicholas.wright47",
+    "https://facebook.example/tina_wright92"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicholas.wright47",
+   "site": "facebook",
+   "handle": "nicholas.wright47",
+   "name": "Nicholas Wright",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 219,
+   "posts": [
+    {
+     "posted_at": "2026-09-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-03",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@swright42"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tina_wright92",
+   "site": "facebook",
+   "handle": "tina_wright92",
+   "name": "Tina Wright",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 760,
+   "posts": [
+    {
+     "posted_at": "2025-08-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2025-02-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@swright42"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@swright42",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@swright42"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/steven.wright"
+  ],
+  "relatives": [
+   "https://facebook.example/diane_wright74",
+   "https://facebook.example/nicholas.wright47",
+   "https://facebook.example/tina_wright92"
+  ]
+ },
+ "why": "'S. Wright' has their birthday (May 8) and relatives among its friends: same. The other 'S. Wright' in Philadelphia has only the initial and the city: not enough."
+}

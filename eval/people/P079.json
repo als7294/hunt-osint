@@ -1,0 +1,89 @@
+{
+ "id": "P079",
+ "name": "Leonard Morris",
+ "first": "Leonard",
+ "middle": "Steven",
+ "last": "Morris",
+ "maiden_name": null,
+ "aliases": [
+  "Leonard S Morris"
+ ],
+ "dob": "1949-01-22",
+ "age": 77,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "4856 Perez Spring Road",
+   "city": "New Orleans",
+   "state": "LA",
+   "from": "2023-11-22",
+   "to": null
+  },
+  {
+   "address": "6737 Nicholas Mountain Road",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2020-01-21",
+   "to": "2023-11-22"
+  },
+  {
+   "address": "97314 Rivera Vista",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2016-07-11",
+   "to": "2020-01-21"
+  },
+  {
+   "address": "22003 Adriana Row",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2013-08-31",
+   "to": "2016-07-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Hannah Morris",
+   "relation": "sister",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Amanda Morris",
+   "relation": "father",
+   "age": 18,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Jamie Morris",
+   "relation": "spouse",
+   "age": 76,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Yvette Morris",
+   "relation": "daughter",
+   "age": 22,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bryant, Hines and Mcclain Public Works Inc",
+   "title": "Cleaner",
+   "from": "1983-03-25",
+   "to": "2022-12-22"
+  }
+ ],
+ "emails": [
+  "leonardmorrisbvk5f@mail.example"
+ ],
+ "phones": [
+  "+18568842182"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

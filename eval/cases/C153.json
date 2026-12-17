@@ -1,0 +1,60 @@
+{
+ "id": "C153",
+ "kind": "abstain",
+ "person": "P153",
+ "typed": {
+  "names": [
+   "Cindy Garcia",
+   "Cindy Susan Garcia"
+  ],
+  "dob": "2001-01-05",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "cindygarciadyb2r@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cindy.garcia91",
+   "site": "facebook",
+   "handle": "cindy.garcia91",
+   "name": "Cindy Garcia",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 20,
+   "posts": [
+    {
+     "posted_at": "2025-01-29",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@cgarcia1969",
+   "site": "tiktok",
+   "handle": "cgarcia1969",
+   "name": "Cindy Garcia",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 17,
+   "posts": [
+    {
+     "posted_at": "2025-11-05",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

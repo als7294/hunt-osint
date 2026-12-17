@@ -1,0 +1,256 @@
+{
+ "id": "C002",
+ "kind": "match",
+ "person": "P002",
+ "typed": {
+  "names": [
+   "Jessica Morrison",
+   "Jessica Katherine Morrison"
+  ],
+  "dob": "1947-08-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "jessicamorrisoni725t@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cody_morrison1995",
+   "site": "facebook",
+   "handle": "cody_morrison1995",
+   "name": "Cody Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 664,
+   "posts": [
+    {
+     "posted_at": "2026-10-30",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-07-21",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-07-12",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jessica_morrison"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jessica.morrison1991",
+   "site": "tiktok",
+   "handle": "jessica.morrison1991",
+   "name": "Jessica Amy Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 687,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-05-20",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-04-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/jessica_morrison",
+   "site": "instagram",
+   "handle": "jessica_morrison",
+   "name": "Jessica Morrison",
+   "bio": "New York | Rojas, Brown and Lopez Publishing LLC",
+   "location": "New York, NY",
+   "birthday": "August 3",
+   "private": false,
+   "followers": 760,
+   "posts": [
+    {
+     "posted_at": "2026-08-14",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-06-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-03",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Dinner with Cody Morrison"
+    },
+    {
+     "posted_at": "2025-02-16",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-09-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-03",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cody_morrison1995",
+    "https://facebook.example/sarah.morrison1979",
+    "https://facebook.example/jason_morrison1982"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jessicamorrison61",
+   "site": "tiktok",
+   "handle": "jessicamorrison61",
+   "name": "Jessica Morrison",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "September 3",
+   "private": false,
+   "followers": 620,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-06",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-01-27",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jason_morrison1982",
+   "site": "facebook",
+   "handle": "jason_morrison1982",
+   "name": "Jason Morrison",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 589,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "New spot in Nashville, would go again"
+    },
+    {
+     "posted_at": "2025-04-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jessica_morrison"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sarah.morrison1979",
+   "site": "facebook",
+   "handle": "sarah.morrison1979",
+   "name": "Sarah Morrison",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 179,
+   "posts": [
+    {
+     "posted_at": "2025-04-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "Sunday in Columbus"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jessica_morrison"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/jessica_morrison",
+ "expect": {
+  "same": [
+   "https://instagram.example/jessica_morrison"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@jessica.morrison1991",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://tiktok.example/@jessicamorrison61",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/cody_morrison1995",
+   "https://facebook.example/sarah.morrison1979",
+   "https://facebook.example/jason_morrison1982"
+  ]
+ },
+ "why": "one true instagram account; decoys: middle_name, birthday"
+}

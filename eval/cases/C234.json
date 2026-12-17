@@ -1,0 +1,175 @@
+{
+ "id": "C234",
+ "kind": "note",
+ "person": "P234",
+ "typed": {
+  "names": [
+   "David Porter",
+   "David Michael Porter"
+  ],
+  "dob": "1999-09-06",
+  "city": "Milwaukee, WI",
+  "handles": [],
+  "emails": [
+   "davidportermi6sp@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/davidporter1964",
+   "site": "facebook",
+   "handle": "davidporter1964",
+   "name": "David Porter",
+   "bio": "Family first · Milwaukee",
+   "location": "Milwaukee, WI",
+   "birthday": "September 6",
+   "private": false,
+   "followers": 427,
+   "posts": [
+    {
+     "posted_at": "2026-09-11",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-06",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-27",
+     "text": "Dinner with Karen Porter"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2024-10-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-06",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-08-31",
+     "text": "New spot in Milwaukee, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/porterk84",
+    "https://facebook.example/chad_porter2001",
+    "https://facebook.example/jporter4"
+   ]
+  },
+  {
+   "url": "https://facebook.example/porterk84",
+   "site": "facebook",
+   "handle": "porterk84",
+   "name": "Karen Porter",
+   "bio": "Birmingham, AL",
+   "location": "Birmingham, AL",
+   "birthday": null,
+   "private": false,
+   "followers": 361,
+   "posts": [
+    {
+     "posted_at": "2026-06-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-19",
+     "text": "Sunday in Birmingham"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidporter1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/chad_porter2001",
+   "site": "facebook",
+   "handle": "chad_porter2001",
+   "name": "Chad Porter",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 842,
+   "posts": [
+    {
+     "posted_at": "2026-08-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-13",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidporter1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jporter4",
+   "site": "facebook",
+   "handle": "jporter4",
+   "name": "Jessica Porter",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 850,
+   "posts": [
+    {
+     "posted_at": "2025-09-03",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2025-08-11",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Sunday in Boston"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidporter1964"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/davidporter1964"
+ ],
+ "target": "https://facebook.example/davidporter1964",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

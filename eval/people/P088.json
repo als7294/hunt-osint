@@ -1,0 +1,73 @@
+{
+ "id": "P088",
+ "name": "Sydney Thornton",
+ "first": "Sydney",
+ "middle": null,
+ "last": "Thornton",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1996-11-07",
+ "age": 30,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "36393 Dougherty Loop",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2017-06-10",
+   "to": null
+  },
+  {
+   "address": "626 Elliott Drive",
+   "city": "Omaha",
+   "state": "NE",
+   "from": "2012-08-23",
+   "to": "2017-06-10"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Mark Thornton",
+   "relation": "son",
+   "age": 29,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Alan Thornton",
+   "relation": "cousin",
+   "age": 52,
+   "city": "Columbia",
+   "state": "SC"
+  },
+  {
+   "name": "Manuel Thornton",
+   "relation": "mother",
+   "age": 73,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Clinton Thornton",
+   "relation": "aunt",
+   "age": 38,
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bell, Dyer and Harris",
+   "title": "Medical Assistant",
+   "from": "2020-10-22",
+   "to": null
+  }
+ ],
+ "emails": [
+  "sthorntonctvc7@mail.example"
+ ],
+ "phones": [
+  "+16628202640"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

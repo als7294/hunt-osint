@@ -1,0 +1,80 @@
+{
+ "id": "P122",
+ "name": "Luis Snyder",
+ "first": "Luis",
+ "middle": null,
+ "last": "Snyder",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1984-01-12",
+ "age": 42,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "956 Schneider Knoll",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2013-04-11",
+   "to": null
+  },
+  {
+   "address": "253 Parrish Union Road",
+   "city": "Austin",
+   "state": "TX",
+   "from": "2007-05-12",
+   "to": "2013-04-11"
+  },
+  {
+   "address": "286 Joseph Forge Road",
+   "city": "Atlanta",
+   "state": "GA",
+   "from": "2002-07-11",
+   "to": "2007-05-12"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Richard Snyder",
+   "relation": "father",
+   "age": 32,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Melissa Snyder",
+   "relation": "mother",
+   "age": 37,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Allen Snyder",
+   "relation": "sister",
+   "age": 40,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Heather Snyder",
+   "relation": "cousin",
+   "age": 55,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Frank, Watson and Frazier Hospitality LLC",
+   "title": "Chef",
+   "from": "2013-07-28",
+   "to": "2021-03-18"
+  }
+ ],
+ "emails": [
+  "luissnyderm7zq4@mail.example"
+ ],
+ "phones": [
+  "+17813905569"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

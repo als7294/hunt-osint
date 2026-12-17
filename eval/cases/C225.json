@@ -1,0 +1,166 @@
+{
+ "id": "C225",
+ "kind": "note",
+ "person": "P225",
+ "typed": {
+  "names": [
+   "Holly Rose"
+  ],
+  "dob": "1989-09-20",
+  "city": "Milwaukee, WI",
+  "handles": [],
+  "emails": [
+   "hroseljuly@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/roseh",
+   "site": "instagram",
+   "handle": "roseh",
+   "name": "Holly Rose",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": "September 20",
+   "private": false,
+   "followers": 690,
+   "posts": [
+    {
+     "posted_at": "2026-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "New spot in Milwaukee, would go again"
+    },
+    {
+     "posted_at": "2025-09-20",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-08-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "Dinner with Jay Rose"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jrose12",
+    "https://facebook.example/jessicarose",
+    "https://facebook.example/courtney.rose"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jrose12",
+   "site": "facebook",
+   "handle": "jrose12",
+   "name": "Jay Rose",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 837,
+   "posts": [
+    {
+     "posted_at": "2025-01-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-04",
+     "text": "New spot in Columbia, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/roseh"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessicarose",
+   "site": "facebook",
+   "handle": "jessicarose",
+   "name": "Jessica Rose",
+   "bio": "Miami, FL",
+   "location": "Miami, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 661,
+   "posts": [
+    {
+     "posted_at": "2026-09-07",
+     "text": "New spot in Miami, would go again"
+    },
+    {
+     "posted_at": "2026-09-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-30",
+     "text": "New spot in Miami, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/roseh"
+   ]
+  },
+  {
+   "url": "https://facebook.example/courtney.rose",
+   "site": "facebook",
+   "handle": "courtney.rose",
+   "name": "Courtney Rose",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 558,
+   "posts": [
+    {
+     "posted_at": "2026-05-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/roseh"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/roseh"
+ ],
+ "target": "https://instagram.example/roseh",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

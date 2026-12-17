@@ -1,0 +1,75 @@
+{
+ "id": "P214",
+ "name": "Shannon Martinez",
+ "first": "Shannon",
+ "middle": "Angela",
+ "last": "Martinez",
+ "maiden_name": null,
+ "aliases": [
+  "Shannon A Martinez"
+ ],
+ "dob": "1962-06-30",
+ "age": 64,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "474 Irwin Pine Road",
+   "city": "Providence",
+   "state": "RI",
+   "from": "2021-02-05",
+   "to": null
+  },
+  {
+   "address": "8880 Cortez Estate Road",
+   "city": "Atlanta",
+   "state": "GA",
+   "from": "1983-01-23",
+   "to": "2021-02-05"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Michael Martinez",
+   "relation": "aunt",
+   "age": 19,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Matthew Martinez",
+   "relation": "daughter",
+   "age": 61,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Keith Martinez",
+   "relation": "spouse",
+   "age": 29,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Jessica Martinez",
+   "relation": "sister",
+   "age": 29,
+   "city": "Miami",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Washington",
+   "title": "IT Support Specialist",
+   "from": "2021-02-22",
+   "to": null
+  }
+ ],
+ "emails": [
+  "shannonmartinezq6d20@mail.example"
+ ],
+ "phones": [
+  "+18168847534"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

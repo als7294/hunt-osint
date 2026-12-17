@@ -1,0 +1,87 @@
+{
+ "id": "P006",
+ "name": "Glenda Lopez",
+ "first": "Glenda",
+ "middle": null,
+ "last": "Lopez",
+ "maiden_name": "Webster",
+ "aliases": [],
+ "dob": "1979-04-05",
+ "age": 47,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "73254 Moore Street",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2010-10-04",
+   "to": null
+  },
+  {
+   "address": "64714 Molly Well Road",
+   "city": "Austin",
+   "state": "TX",
+   "from": "2008-12-28",
+   "to": "2010-10-04"
+  },
+  {
+   "address": "100 Ramirez Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2003-04-10",
+   "to": "2008-12-28"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Shane Lopez",
+   "relation": "brother",
+   "age": 50,
+   "city": "Anchorage",
+   "state": "AK"
+  },
+  {
+   "name": "Michael Webster",
+   "relation": "mother",
+   "age": 67,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "name": "Dakota Lopez",
+   "relation": "sister",
+   "age": 57,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Lee Webster",
+   "relation": "father",
+   "age": 49,
+   "city": "Portland",
+   "state": "OR"
+  },
+  {
+   "name": "Patrick Lopez",
+   "relation": "daughter",
+   "age": 34,
+   "city": "Chicago",
+   "state": "IL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lee-Hamilton Inc",
+   "title": "Machinist",
+   "from": "2025-04-24",
+   "to": null
+  }
+ ],
+ "emails": [
+  "glendalopezx2ew6@mail.example"
+ ],
+ "phones": [
+  "+12569854962"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

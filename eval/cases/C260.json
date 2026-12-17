@@ -1,0 +1,167 @@
+{
+ "id": "C260",
+ "kind": "note",
+ "person": "P010",
+ "typed": {
+  "names": [
+   "Christopher Espinoza",
+   "Christopher Joshua Espinoza"
+  ],
+  "dob": "1997-03-28",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "cespinozalwrni@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/christopherespinoza",
+   "site": "facebook",
+   "handle": "christopherespinoza",
+   "name": "Christopher Espinoza",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "March 28",
+   "private": false,
+   "followers": 832,
+   "posts": [
+    {
+     "posted_at": "2026-06-11",
+     "text": "Dinner with Debra Espinoza"
+    },
+    {
+     "posted_at": "2025-10-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-03-28",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/espinozad87",
+    "https://facebook.example/kespinoza76",
+    "https://facebook.example/espinozaj"
+   ]
+  },
+  {
+   "url": "https://facebook.example/espinozad87",
+   "site": "facebook",
+   "handle": "espinozad87",
+   "name": "Debra Espinoza",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 811,
+   "posts": [
+    {
+     "posted_at": "2026-09-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-01",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christopherespinoza"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kespinoza76",
+   "site": "facebook",
+   "handle": "kespinoza76",
+   "name": "Kelly Espinoza",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 825,
+   "posts": [
+    {
+     "posted_at": "2026-10-13",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-12-07",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Sunday in Philadelphia"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christopherespinoza"
+   ]
+  },
+  {
+   "url": "https://facebook.example/espinozaj",
+   "site": "facebook",
+   "handle": "espinozaj",
+   "name": "John Espinoza",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 596,
+   "posts": [
+    {
+     "posted_at": "2026-10-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-01-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christopherespinoza"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/christopherespinoza"
+ ],
+ "target": "https://facebook.example/christopherespinoza",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

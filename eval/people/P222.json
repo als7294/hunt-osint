@@ -1,0 +1,75 @@
+{
+ "id": "P222",
+ "name": "Emerson Anderson",
+ "first": "Emerson",
+ "middle": "Sasha",
+ "last": "Anderson",
+ "maiden_name": null,
+ "aliases": [
+  "Emerson S Anderson"
+ ],
+ "dob": "1973-08-25",
+ "age": 53,
+ "gender": "Non-Binary",
+ "addresses": [
+  {
+   "address": "4877 Sanchez Harbor",
+   "city": "Providence",
+   "state": "RI",
+   "from": "2009-07-07",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Debra Anderson",
+   "relation": "mother",
+   "age": 40,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Riley Anderson",
+   "relation": "aunt",
+   "age": 56,
+   "city": "Milwaukee",
+   "state": "WI"
+  },
+  {
+   "name": "Parker Anderson",
+   "relation": "cousin",
+   "age": 60,
+   "city": "Little Rock",
+   "state": "AR"
+  },
+  {
+   "name": "Steven Anderson",
+   "relation": "father",
+   "age": 28,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Jason Anderson",
+   "relation": "daughter",
+   "age": 55,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Sexton Group Capital",
+   "title": "Insurance Agent",
+   "from": "2015-06-19",
+   "to": "2021-07-28"
+  }
+ ],
+ "emails": [
+  "eandersontw3jo@mail.example"
+ ],
+ "phones": [
+  "+12286700028"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

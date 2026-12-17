@@ -1,0 +1,75 @@
+{
+ "id": "P086",
+ "name": "Jamie Bishop",
+ "first": "Jamie",
+ "middle": "Beverly",
+ "last": "Bishop",
+ "maiden_name": null,
+ "aliases": [
+  "Jamie B Bishop"
+ ],
+ "dob": "1972-08-11",
+ "age": 54,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "984 Barbara Spur Road",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2016-03-24",
+   "to": null
+  },
+  {
+   "address": "131 Jackson Road",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "1993-11-20",
+   "to": "2016-03-24"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Bryan Bishop",
+   "relation": "mother",
+   "age": 72,
+   "city": "Cheyenne",
+   "state": "WY"
+  },
+  {
+   "name": "Miguel Bishop",
+   "relation": "spouse",
+   "age": 67,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Lena Bishop",
+   "relation": "daughter",
+   "age": 48,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Michael Bishop",
+   "relation": "son",
+   "age": 31,
+   "city": "El Paso",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Johnson Hotels LLC",
+   "title": "Retail Sales Associate",
+   "from": "2014-04-06",
+   "to": "2016-12-07"
+  }
+ ],
+ "emails": [
+  "jamie.bishopieoz1@mail.example"
+ ],
+ "phones": [
+  "+14695522020"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

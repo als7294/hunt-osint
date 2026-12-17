@@ -1,0 +1,108 @@
+{
+ "id": "PH012",
+ "name": "Jeffrey Rogers",
+ "first": "Jeffrey",
+ "middle": "Paul",
+ "last": "Rogers",
+ "maiden_name": null,
+ "aliases": [
+  "Jeffrey P Rogers"
+ ],
+ "dob": "1987-07-05",
+ "age": 39,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "87833 May Turnpike",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2024-08-23",
+   "to": null
+  },
+  {
+   "address": "311 Jonathan Avenue",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2019-04-28",
+   "to": "2024-08-23"
+  },
+  {
+   "address": "78021 Andersen Crest",
+   "city": "Wilmington",
+   "state": "DE",
+   "from": "2017-10-21",
+   "to": "2019-04-28"
+  },
+  {
+   "address": "54123 Michelle Ville",
+   "city": "Fort Worth",
+   "state": "TX",
+   "from": "2014-12-29",
+   "to": "2017-10-21"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Danielle Rogers",
+   "relation": "daughter",
+   "age": 18,
+   "city": "Wichita",
+   "state": "KS"
+  },
+  {
+   "name": "Walter Rogers",
+   "relation": "brother",
+   "age": 53,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Jennifer Rogers",
+   "relation": "father",
+   "age": 72,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Michael Rogers",
+   "relation": "spouse",
+   "age": 64,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Jonathan Rogers",
+   "relation": "son",
+   "age": 61,
+   "city": "Austin",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Cox-Wilkins",
+   "title": "Financial Analyst",
+   "from": "2021-12-17",
+   "to": null
+  },
+  {
+   "name": "Burton-Campos Care LLC",
+   "title": "Cleaner",
+   "from": "2009-10-23",
+   "to": "2013-03-23"
+  },
+  {
+   "name": "Wood Group Transport",
+   "title": "Warehouse Worker",
+   "from": "2013-03-23",
+   "to": "2021-12-17"
+  }
+ ],
+ "emails": [
+  "jrogersds7iz@mail.example"
+ ],
+ "phones": [
+  "+17477950152"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

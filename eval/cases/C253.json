@@ -1,0 +1,176 @@
+{
+ "id": "C253",
+ "kind": "note",
+ "person": "P003",
+ "typed": {
+  "names": [
+   "Monica Grant",
+   "Monica Janice Grant",
+   "Monica White"
+  ],
+  "dob": "1982-05-09",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "monica.grantfemtw@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/mgrant",
+   "site": "instagram",
+   "handle": "mgrant",
+   "name": "Monica Grant",
+   "bio": "Family first · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": "May 9",
+   "private": false,
+   "followers": 447,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-11-01",
+     "text": "Dinner with Eric White"
+    },
+    {
+     "posted_at": "2026-10-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-09",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-04-03",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-11-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-05-09",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/eric_white1975",
+    "https://facebook.example/caseywhite",
+    "https://facebook.example/wendy.grant"
+   ]
+  },
+  {
+   "url": "https://facebook.example/eric_white1975",
+   "site": "facebook",
+   "handle": "eric_white1975",
+   "name": "Eric White",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 356,
+   "posts": [
+    {
+     "posted_at": "2025-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2024-09-16",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mgrant"
+   ]
+  },
+  {
+   "url": "https://facebook.example/caseywhite",
+   "site": "facebook",
+   "handle": "caseywhite",
+   "name": "Casey White",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 404,
+   "posts": [
+    {
+     "posted_at": "2026-09-15",
+     "text": "New spot in San Francisco, would go again"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-29",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mgrant"
+   ]
+  },
+  {
+   "url": "https://facebook.example/wendy.grant",
+   "site": "facebook",
+   "handle": "wendy.grant",
+   "name": "Wendy Grant",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 494,
+   "posts": [
+    {
+     "posted_at": "2026-09-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Sunday in San Diego"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mgrant"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/mgrant"
+ ],
+ "target": "https://instagram.example/mgrant",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "C160",
+ "kind": "abstain",
+ "person": "P160",
+ "typed": {
+  "names": [
+   "Ashley Walton",
+   "Ashley Lisa Walton",
+   "Ashley Porter"
+  ],
+  "dob": "1979-01-26",
+  "city": "Little Rock, AR",
+  "handles": [],
+  "emails": [
+   "awaltonkgfvd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/ashley.walton56",
+   "site": "instagram",
+   "handle": "ashley.walton56",
+   "name": "Ashley Walton",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 19,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ashleywalton1998",
+   "site": "facebook",
+   "handle": "ashleywalton1998",
+   "name": "Ashley Walton",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 12,
+   "posts": [
+    {
+     "posted_at": "2024-08-23",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

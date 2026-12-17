@@ -1,0 +1,30 @@
+{
+ "id": "C220",
+ "kind": "next",
+ "person": "P220",
+ "typed": {
+  "names": [
+   "David Combs",
+   "David Charles Combs"
+  ],
+  "dob": "1967-02-18",
+  "city": "Honolulu, HI",
+  "handles": [],
+  "emails": [
+   "dcombszgw6i@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "David Combs Honolulu"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "dcombszgw6i",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

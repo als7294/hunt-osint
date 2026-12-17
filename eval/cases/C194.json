@@ -1,0 +1,29 @@
+{
+ "id": "C194",
+ "kind": "next",
+ "person": "P194",
+ "typed": {
+  "names": [
+   "Michael Holden"
+  ],
+  "dob": "1980-04-24",
+  "city": "Atlanta, GA",
+  "handles": [],
+  "emails": [
+   "mholdenttjaa@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Michael Holden Atlanta"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "mholdenttjaa",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

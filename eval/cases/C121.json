@@ -1,0 +1,78 @@
+{
+ "id": "C121",
+ "kind": "abstain",
+ "person": "P121",
+ "typed": {
+  "names": [
+   "Erica Davis",
+   "Erica Amy Davis"
+  ],
+  "dob": "1966-07-07",
+  "city": "Jacksonville, FL",
+  "handles": [],
+  "emails": [
+   "edavisp0e21@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/davise2005",
+   "site": "facebook",
+   "handle": "davise2005",
+   "name": "Erica Davis",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 11,
+   "posts": [
+    {
+     "posted_at": "2026-03-02",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@ericadavis2",
+   "site": "tiktok",
+   "handle": "ericadavis2",
+   "name": "Erica Davis",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 50,
+   "posts": [
+    {
+     "posted_at": "2024-07-26",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/davise",
+   "site": "x",
+   "handle": "davise",
+   "name": "Erica Davis",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 44,
+   "posts": [
+    {
+     "posted_at": "2024-08-25",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

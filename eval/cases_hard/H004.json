@@ -1,0 +1,184 @@
+{
+ "id": "H004",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH004",
+ "typed": {
+  "names": [
+   "Steven Jones",
+   "Steven Anthony Jones"
+  ],
+  "dob": "1984-02-03",
+  "city": "Nashville, TN",
+  "handles": [],
+  "emails": [
+   "steven.jonesb3chg@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sjones37",
+   "site": "facebook",
+   "handle": "sjones37",
+   "name": "Steve Jones",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": "February 3",
+   "private": false,
+   "followers": 55,
+   "posts": [
+    {
+     "posted_at": "2026-08-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-20",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/kathryn.jones",
+    "https://facebook.example/franciscojones75",
+    "https://facebook.example/christopher.jones43"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kathryn.jones",
+   "site": "facebook",
+   "handle": "kathryn.jones",
+   "name": "Kathryn Jones",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 705,
+   "posts": [
+    {
+     "posted_at": "2026-05-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-04",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2025-11-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sjones37"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sjones2",
+   "site": "facebook",
+   "handle": "sjones2",
+   "name": "Steven Jones",
+   "bio": "Topeka, KS",
+   "location": "Topeka, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 783,
+   "posts": [
+    {
+     "posted_at": "2026-03-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-03",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/christopher.jones43",
+   "site": "facebook",
+   "handle": "christopher.jones43",
+   "name": "Christopher Jones",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 328,
+   "posts": [
+    {
+     "posted_at": "2025-12-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sjones37"
+   ]
+  },
+  {
+   "url": "https://facebook.example/franciscojones75",
+   "site": "facebook",
+   "handle": "franciscojones75",
+   "name": "Francisco Jones",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 659,
+   "posts": [
+    {
+     "posted_at": "2026-05-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sjones37"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/sjones37",
+ "expect": {
+  "same": [
+   "https://facebook.example/sjones37"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/sjones2",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/kathryn.jones",
+   "https://facebook.example/franciscojones75",
+   "https://facebook.example/christopher.jones43"
+  ]
+ },
+ "why": "'Steve Jones' is Steven by a common nickname, with their birthday and relatives among its friends: same. The 'Steven Jones' in Topeka, a city they never lived in: not same (city)."
+}

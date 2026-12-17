@@ -1,0 +1,82 @@
+{
+ "id": "PH047",
+ "name": "Tracey Gardner",
+ "first": "Tracey",
+ "middle": "Angel",
+ "last": "Gardner",
+ "maiden_name": null,
+ "aliases": [
+  "Tracey A Gardner"
+ ],
+ "dob": "2006-09-20",
+ "age": 20,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "26016 Fisher Cape",
+   "city": "New York",
+   "state": "NY",
+   "from": "2016-10-13",
+   "to": null
+  },
+  {
+   "address": "26055 Joseph Square",
+   "city": "San Jose",
+   "state": "CA",
+   "from": "2004-02-08",
+   "to": "2016-10-13"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Douglas Gardner",
+   "relation": "son",
+   "age": 45,
+   "city": "Omaha",
+   "state": "NE"
+  },
+  {
+   "name": "Justin Gardner",
+   "relation": "daughter",
+   "age": 27,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Mitchell Gardner",
+   "relation": "father",
+   "age": 28,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Lisa Gardner",
+   "relation": "aunt",
+   "age": 57,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Tina Gardner",
+   "relation": "sister",
+   "age": 71,
+   "city": "Burlington",
+   "state": "VT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Walker-Norman Corp",
+   "title": "Security Guard",
+   "from": "2025-11-19",
+   "to": null
+  }
+ ],
+ "emails": [
+  "traceygardnerumqy9@mail.example"
+ ],
+ "phones": [
+  "+13136145850"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

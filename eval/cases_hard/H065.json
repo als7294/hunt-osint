@@ -1,0 +1,158 @@
+{
+ "id": "H065",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH065",
+ "typed": {
+  "names": [
+   "Michael Brown",
+   "Michael Mark Brown"
+  ],
+  "dob": "2007-02-17",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "mbrownauoo9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/mbrown",
+   "site": "instagram",
+   "handle": "mbrown",
+   "name": "Michael Brown",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "February 17",
+   "private": false,
+   "followers": 75,
+   "posts": [
+    {
+     "posted_at": "2026-07-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-07",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/timbrown93",
+    "https://facebook.example/jbrown",
+    "https://facebook.example/michael.brownsr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.brownsr",
+   "site": "facebook",
+   "handle": "michael.brownsr",
+   "name": "Michael Brown",
+   "bio": "Reno, NV · proud parent & grandparent",
+   "location": "Reno, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 590,
+   "posts": [
+    {
+     "posted_at": "2026-02-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-29",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mbrown"
+   ]
+  },
+  {
+   "url": "https://facebook.example/timbrown93",
+   "site": "facebook",
+   "handle": "timbrown93",
+   "name": "Tim Brown",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 550,
+   "posts": [
+    {
+     "posted_at": "2026-10-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-30",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2026-04-22",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mbrown"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jbrown",
+   "site": "facebook",
+   "handle": "jbrown",
+   "name": "Joseph Brown",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 302,
+   "posts": [
+    {
+     "posted_at": "2026-08-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mbrown"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/mbrown",
+ "expect": {
+  "same": [
+   "https://instagram.example/mbrown"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/michael.brownsr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/timbrown93",
+   "https://facebook.example/jbrown",
+   "https://facebook.example/michael.brownsr"
+  ]
+ },
+ "why": "Their father has the same name, Michael Brown, lives in Reno (the file says so; they never lived there) and is 49: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

@@ -1,0 +1,155 @@
+{
+ "id": "H023",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH023",
+ "typed": {
+  "names": [
+   "Sara Reyes",
+   "Sara Melissa Reyes",
+   "Sara Okafor"
+  ],
+  "dob": "1981-01-10",
+  "city": "Tampa, FL",
+  "handles": [],
+  "emails": [
+   "sarareyespal4m@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/sara.reyes",
+   "site": "x",
+   "handle": "sara.reyes",
+   "name": "Sara Reyes",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 335,
+   "posts": [
+    {
+     "posted_at": "2026-04-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/benjaminokafor15",
+   "site": "facebook",
+   "handle": "benjaminokafor15",
+   "name": "Benjamin Okafor",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 538,
+   "posts": [
+    {
+     "posted_at": "2026-07-23",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-04-18",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sarareyes35"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kevin.okafor",
+   "site": "facebook",
+   "handle": "kevin.okafor",
+   "name": "Kevin Okafor",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 511,
+   "posts": [
+    {
+     "posted_at": "2026-03-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-13",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/sarareyes35"
+   ]
+  },
+  {
+   "url": "https://instagram.example/sarareyes35",
+   "site": "instagram",
+   "handle": "sarareyes35",
+   "name": "Sara Okafor",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": "January 10",
+   "private": false,
+   "followers": 209,
+   "posts": [
+    {
+     "posted_at": "2026-03-19",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2025-10-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/benjaminokafor15",
+    "https://facebook.example/kevin.okafor"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/sarareyes35",
+ "expect": {
+  "same": [
+   "https://instagram.example/sarareyes35"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/sara.reyes",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/benjaminokafor15",
+   "https://facebook.example/kevin.okafor"
+  ]
+ },
+ "why": "Her account under her maiden name Okafor, her mother's side among its friends and her birthday on it: same. 'Sara Reyes' in Billings, never lived there: not same (city)."
+}

@@ -1,0 +1,61 @@
+{
+ "id": "P035",
+ "name": "Catherine Johnson",
+ "first": "Catherine",
+ "middle": "Ashley",
+ "last": "Johnson",
+ "maiden_name": null,
+ "aliases": [
+  "Catherine A Johnson"
+ ],
+ "dob": "2006-01-20",
+ "age": 20,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "4108 Jessica Flat Road",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2011-10-08",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Joshua Johnson",
+   "relation": "daughter",
+   "age": 73,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Lena Johnson",
+   "relation": "sister",
+   "age": 76,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Lindsay Johnson",
+   "relation": "aunt",
+   "age": 34,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Wyatt Group LLC",
+   "title": "Retail Sales Associate",
+   "from": "2024-03-09",
+   "to": null
+  }
+ ],
+ "emails": [
+  "catherine.johnsonucjun@mail.example"
+ ],
+ "phones": [
+  "+13014554790"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "C191",
+ "kind": "next",
+ "person": "P191",
+ "typed": {
+  "names": [
+   "Tara Clark",
+   "Tara Cynthia Clark"
+  ],
+  "dob": "1968-03-05",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "me@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Tara Clark Los Angeles",
+  "me@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Michael Clark New York",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

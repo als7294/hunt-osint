@@ -1,0 +1,210 @@
+{
+ "id": "C111",
+ "kind": "match",
+ "person": "P111",
+ "typed": {
+  "names": [
+   "Ronald George",
+   "Ronald Timothy George"
+  ],
+  "dob": "1950-09-16",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "ronald.georgeqth66@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rebecca.george1965",
+   "site": "facebook",
+   "handle": "rebecca.george1965",
+   "name": "Rebecca George",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 665,
+   "posts": [
+    {
+     "posted_at": "2025-11-17",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-13",
+     "text": "New spot in Phoenix, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/georger1973"
+   ]
+  },
+  {
+   "url": "https://facebook.example/johngeorge",
+   "site": "facebook",
+   "handle": "johngeorge",
+   "name": "John George",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 346,
+   "posts": [
+    {
+     "posted_at": "2026-10-30",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2026-09-13",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/georger1973"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tony_george63",
+   "site": "facebook",
+   "handle": "tony_george63",
+   "name": "Tony George",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 652,
+   "posts": [
+    {
+     "posted_at": "2026-10-25",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-05-25",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-05-08",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/georger1973"
+   ]
+  },
+  {
+   "url": "https://instagram.example/rgeorge",
+   "site": "instagram",
+   "handle": "rgeorge",
+   "name": "Ronald George",
+   "bio": "96 y/o · New York",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 898,
+   "posts": [
+    {
+     "posted_at": "2026-06-05",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-04-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/georger1973",
+   "site": "facebook",
+   "handle": "georger1973",
+   "name": "Ronald T. George",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "September 16",
+   "private": false,
+   "followers": 745,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Dinner with John George"
+    },
+    {
+     "posted_at": "2026-07-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-18",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-01-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-09-16",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/johngeorge",
+    "https://facebook.example/tony_george63",
+    "https://facebook.example/rebecca.george1965"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/georger1973",
+ "expect": {
+  "same": [
+   "https://facebook.example/georger1973"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/rgeorge",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/johngeorge",
+   "https://facebook.example/tony_george63",
+   "https://facebook.example/rebecca.george1965"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

@@ -1,0 +1,172 @@
+{
+ "id": "C236",
+ "kind": "note",
+ "person": "P236",
+ "typed": {
+  "names": [
+   "Jasmine Case",
+   "Jasmine Angela Case",
+   "Jasmine Robles"
+  ],
+  "dob": "1961-09-25",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "jcasegyd6v@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/casej",
+   "site": "facebook",
+   "handle": "casej",
+   "name": "Jasmine A. Case",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "September 25",
+   "private": false,
+   "followers": 431,
+   "posts": [
+    {
+     "posted_at": "2026-04-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-20",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-12-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Dinner with Nicholas Case"
+    },
+    {
+     "posted_at": "2024-12-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-25",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-07-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-29",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nicholas_case1971",
+    "https://facebook.example/karicase68",
+    "https://facebook.example/scase1982"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicholas_case1971",
+   "site": "facebook",
+   "handle": "nicholas_case1971",
+   "name": "Nicholas Case",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 346,
+   "posts": [
+    {
+     "posted_at": "2025-07-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-05",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-10-07",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/casej"
+   ]
+  },
+  {
+   "url": "https://facebook.example/karicase68",
+   "site": "facebook",
+   "handle": "karicase68",
+   "name": "Kari Case",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 822,
+   "posts": [
+    {
+     "posted_at": "2026-01-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/casej"
+   ]
+  },
+  {
+   "url": "https://facebook.example/scase1982",
+   "site": "facebook",
+   "handle": "scase1982",
+   "name": "Steven Case",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 211,
+   "posts": [
+    {
+     "posted_at": "2025-01-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-16",
+     "text": "New spot in San Diego, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/casej"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/casej"
+ ],
+ "target": "https://facebook.example/casej",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

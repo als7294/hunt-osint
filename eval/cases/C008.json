@@ -1,0 +1,276 @@
+{
+ "id": "C008",
+ "kind": "match",
+ "person": "P008",
+ "typed": {
+  "names": [
+   "Robert Lee",
+   "Robert Francisco Lee"
+  ],
+  "dob": "2008-08-07",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "rleerhlac@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jameslee",
+   "site": "facebook",
+   "handle": "jameslee",
+   "name": "James Lee",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 562,
+   "posts": [
+    {
+     "posted_at": "2026-06-07",
+     "text": "New spot in Albuquerque, would go again"
+    },
+    {
+     "posted_at": "2026-04-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/leer1967"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@robert.lee94",
+   "site": "tiktok",
+   "handle": "robert.lee94",
+   "name": "Robert Lee",
+   "bio": "37 y/o · Baltimore",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 544,
+   "posts": [
+    {
+     "posted_at": "2026-03-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-19",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/samantha_lee64",
+   "site": "facebook",
+   "handle": "samantha_lee64",
+   "name": "Samantha Lee",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 348,
+   "posts": [
+    {
+     "posted_at": "2026-06-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-26",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/leer1967"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@rlee",
+   "site": "tiktok",
+   "handle": "rlee",
+   "name": "Robert Lee",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 323,
+   "posts": [
+    {
+     "posted_at": "2026-04-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-16",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/rlee",
+   "site": "facebook",
+   "handle": "rlee",
+   "name": "Robert Andrew Lee",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 255,
+   "posts": [
+    {
+     "posted_at": "2026-02-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/barbara_lee1971",
+   "site": "facebook",
+   "handle": "barbara_lee1971",
+   "name": "Barbara Lee",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 262,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2026-01-12",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/leer1967"
+   ]
+  },
+  {
+   "url": "https://instagram.example/leer1967",
+   "site": "instagram",
+   "handle": "leer1967",
+   "name": "Robert F. Lee",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": "August 7",
+   "private": false,
+   "followers": 658,
+   "posts": [
+    {
+     "posted_at": "2026-11-07",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2026-09-20",
+     "text": "Dinner with Barbara Lee"
+    },
+    {
+     "posted_at": "2026-08-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-29",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2026-01-29",
+     "text": "New spot in Baltimore, would go again"
+    },
+    {
+     "posted_at": "2025-08-07",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-08-07",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/barbara_lee1971",
+    "https://facebook.example/samantha_lee64",
+    "https://facebook.example/jameslee"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/leer1967",
+ "expect": {
+  "same": [
+   "https://instagram.example/leer1967"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/rlee",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://tiktok.example/@robert.lee94",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [
+   "https://tiktok.example/@rlee"
+  ],
+  "relatives": [
+   "https://facebook.example/barbara_lee1971",
+   "https://facebook.example/samantha_lee64",
+   "https://facebook.example/jameslee"
+  ]
+ },
+ "why": "one true instagram account; decoys: middle_name, relative, age"
+}

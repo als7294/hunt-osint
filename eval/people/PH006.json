@@ -1,0 +1,68 @@
+{
+ "id": "PH006",
+ "name": "Stephanie Bradley",
+ "first": "Stephanie",
+ "middle": "Katherine",
+ "last": "Bradley",
+ "maiden_name": null,
+ "aliases": [
+  "Stephanie K Bradley"
+ ],
+ "dob": "1986-11-02",
+ "age": 40,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "7119 Simpson Brook Road",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2017-05-27",
+   "to": null
+  },
+  {
+   "address": "565 Robert Key",
+   "city": "New York",
+   "state": "NY",
+   "from": "2015-05-17",
+   "to": "2017-05-27"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Keith Bradley",
+   "relation": "spouse",
+   "age": 29,
+   "city": "Bridgeport",
+   "state": "CT"
+  },
+  {
+   "name": "Raymond Bradley",
+   "relation": "brother",
+   "age": 47,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Emma Bradley",
+   "relation": "mother",
+   "age": 30,
+   "city": "Austin",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Smith, Wood and Reyes LLC",
+   "title": "Warehouse Worker",
+   "from": "2024-04-08",
+   "to": null
+  }
+ ],
+ "emails": [
+  "stephaniebradleyc9bhf@mail.example"
+ ],
+ "phones": [
+  "+17032859163"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

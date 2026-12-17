@@ -1,0 +1,68 @@
+{
+ "id": "P137",
+ "name": "Mark Chandler",
+ "first": "Mark",
+ "middle": "Derrick",
+ "last": "Chandler",
+ "maiden_name": null,
+ "aliases": [
+  "Mark D Chandler"
+ ],
+ "dob": "2006-03-04",
+ "age": 20,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5586 Jensen Forest",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2011-03-18",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Debra Chandler",
+   "relation": "son",
+   "age": 38,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Ricky Chandler",
+   "relation": "sister",
+   "age": 23,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Jamie Chandler",
+   "relation": "aunt",
+   "age": 36,
+   "city": "Birmingham",
+   "state": "AL"
+  },
+  {
+   "name": "Stephanie Chandler",
+   "relation": "daughter",
+   "age": 50,
+   "city": "Houston",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lynn, Olson and Martin Resorts LLC",
+   "title": "Fitness Trainer",
+   "from": "1989-05-14",
+   "to": "1997-01-22"
+  }
+ ],
+ "emails": [
+  "markchandlerwgu2e@mail.example"
+ ],
+ "phones": [
+  "+19497060606"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

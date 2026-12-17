@@ -1,0 +1,75 @@
+{
+ "id": "P245",
+ "name": "Lena Sanford",
+ "first": "Lena",
+ "middle": "Sandra",
+ "last": "Sanford",
+ "maiden_name": "Johnson",
+ "aliases": [
+  "Lena S Sanford"
+ ],
+ "dob": "1996-07-16",
+ "age": 30,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "1827 Russell Pine Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2014-05-06",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Stacey Sanford",
+   "relation": "sister",
+   "age": 27,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Tracy Johnson",
+   "relation": "aunt",
+   "age": 31,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "Kristi Sanford",
+   "relation": "cousin",
+   "age": 23,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Kathleen Sanford",
+   "relation": "brother",
+   "age": 50,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Kathleen Johnson",
+   "relation": "mother",
+   "age": 24,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lucas-Wright LLC",
+   "title": "Real Estate Agent",
+   "from": "2024-05-09",
+   "to": null
+  }
+ ],
+ "emails": [
+  "lsanfordhvodn@mail.example"
+ ],
+ "phones": [
+  "+16404873582"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

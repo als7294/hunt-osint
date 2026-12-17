@@ -1,0 +1,81 @@
+{
+ "id": "P073",
+ "name": "Ernest Chavez",
+ "first": "Ernest",
+ "middle": "William",
+ "last": "Chavez",
+ "maiden_name": null,
+ "aliases": [
+  "Ernest W Chavez"
+ ],
+ "dob": "1992-10-16",
+ "age": 34,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "367 Becker Spring Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2024-12-04",
+   "to": null
+  },
+  {
+   "address": "982 Shelton Neck",
+   "city": "Billings",
+   "state": "MT",
+   "from": "2009-01-15",
+   "to": "2024-12-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Wendy Chavez",
+   "relation": "daughter",
+   "age": 50,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Julie Chavez",
+   "relation": "son",
+   "age": 72,
+   "city": "Anchorage",
+   "state": "AK"
+  },
+  {
+   "name": "Alejandra Chavez",
+   "relation": "cousin",
+   "age": 39,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Vanessa Chavez",
+   "relation": "mother",
+   "age": 40,
+   "city": "El Paso",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Goodman-Lawrence",
+   "title": "Bartender",
+   "from": "2023-08-20",
+   "to": null
+  },
+  {
+   "name": "Buckley and Sons Hotels Inc",
+   "title": "Retail Sales Associate",
+   "from": "2010-10-28",
+   "to": "2023-08-20"
+  }
+ ],
+ "emails": [
+  "echavezsl10w@mail.example"
+ ],
+ "phones": [
+  "+19404999546"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

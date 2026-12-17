@@ -1,0 +1,68 @@
+{
+ "id": "P021",
+ "name": "Alex George",
+ "first": "Alex",
+ "middle": "Phoenix",
+ "last": "George",
+ "maiden_name": null,
+ "aliases": [
+  "Alex P George"
+ ],
+ "dob": "1958-03-10",
+ "age": 68,
+ "gender": "Non-Binary",
+ "addresses": [
+  {
+   "address": "5323 James Knoll",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-11-14",
+   "to": null
+  },
+  {
+   "address": "8152 Price Field Road",
+   "city": "Boise",
+   "state": "ID",
+   "from": "2011-03-16",
+   "to": "2017-11-14"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kaitlin George",
+   "relation": "sister",
+   "age": 18,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Lena George",
+   "relation": "father",
+   "age": 75,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "Cynthia George",
+   "relation": "spouse",
+   "age": 28,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Johnson-Cunningham Trading LLC",
+   "title": "Waiter/Waitress",
+   "from": "1995-03-09",
+   "to": "2021-03-05"
+  }
+ ],
+ "emails": [
+  "alexgeorgehba8g@mail.example"
+ ],
+ "phones": [
+  "+16305208970"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

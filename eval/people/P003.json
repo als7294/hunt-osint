@@ -1,0 +1,75 @@
+{
+ "id": "P003",
+ "name": "Monica Grant",
+ "first": "Monica",
+ "middle": "Janice",
+ "last": "Grant",
+ "maiden_name": "White",
+ "aliases": [
+  "Monica J Grant"
+ ],
+ "dob": "1982-05-09",
+ "age": 44,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "17535 Hamilton Path",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2008-04-04",
+   "to": null
+  },
+  {
+   "address": "76341 Marshall Neck",
+   "city": "Portland",
+   "state": "OR",
+   "from": "2002-11-12",
+   "to": "2008-04-04"
+  },
+  {
+   "address": "4573 Jake Meadow Road",
+   "city": "Wilmington",
+   "state": "DE",
+   "from": "1999-11-02",
+   "to": "2002-11-12"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Eric White",
+   "relation": "aunt",
+   "age": 36,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Casey White",
+   "relation": "mother",
+   "age": 19,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Wendy Grant",
+   "relation": "spouse",
+   "age": 25,
+   "city": "San Diego",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Galvez Trust Corp",
+   "title": "Financial Advisor",
+   "from": "2012-01-10",
+   "to": "2015-05-04"
+  }
+ ],
+ "emails": [
+  "monica.grantfemtw@mail.example"
+ ],
+ "phones": [
+  "+19378325290"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

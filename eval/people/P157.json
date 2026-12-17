@@ -1,0 +1,87 @@
+{
+ "id": "P157",
+ "name": "Kyle Thomas",
+ "first": "Kyle",
+ "middle": null,
+ "last": "Thomas",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2007-11-04",
+ "age": 19,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "4554 Jimmy Well Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2017-09-01",
+   "to": null
+  },
+  {
+   "address": "268 Sims Terrace",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2016-01-23",
+   "to": "2017-09-01"
+  },
+  {
+   "address": "2884 Jacob Grove",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2014-02-09",
+   "to": "2016-01-23"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Stephen Thomas",
+   "relation": "daughter",
+   "age": 69,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Cassandra Thomas",
+   "relation": "spouse",
+   "age": 34,
+   "city": "Wilmington",
+   "state": "DE"
+  },
+  {
+   "name": "Donald Thomas",
+   "relation": "aunt",
+   "age": 24,
+   "city": "Billings",
+   "state": "MT"
+  },
+  {
+   "name": "Kara Thomas",
+   "relation": "brother",
+   "age": 57,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Joanne Thomas",
+   "relation": "son",
+   "age": 35,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Jones-Schultz Inc",
+   "title": "Cook",
+   "from": "2025-01-11",
+   "to": null
+  }
+ ],
+ "emails": [
+  "kthomasssnt4@mail.example"
+ ],
+ "phones": [
+  "+12296785024"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

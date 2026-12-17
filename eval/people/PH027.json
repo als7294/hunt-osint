@@ -1,0 +1,74 @@
+{
+ "id": "PH027",
+ "name": "Deanna Nelson",
+ "first": "Deanna",
+ "middle": "Brenda",
+ "last": "Nelson",
+ "maiden_name": "Russo",
+ "aliases": [
+  "Deanna B Nelson"
+ ],
+ "dob": "1985-08-20",
+ "age": 41,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "4017 Jennifer Course",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2011-01-19",
+   "to": null
+  },
+  {
+   "address": "42 David Mountain Road",
+   "city": "Fargo",
+   "state": "ND",
+   "from": "2010-03-20",
+   "to": "2011-01-19"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "William Russo",
+   "relation": "aunt",
+   "age": 56,
+   "city": "Wilmington",
+   "state": "DE"
+  },
+  {
+   "name": "Charles Nelson",
+   "relation": "cousin",
+   "age": 18,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Jeremy Nelson",
+   "relation": "daughter",
+   "age": 34,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Phillips, Shelton and Sandoval Corp",
+   "title": "Waiter/Waitress",
+   "from": "2016-02-01",
+   "to": null
+  },
+  {
+   "name": "Lee, Long and Sandoval Catering LLC",
+   "title": "Hair Stylist",
+   "from": "2003-10-06",
+   "to": "2016-02-01"
+  }
+ ],
+ "emails": [
+  "deannanelsonbb0an@mail.example"
+ ],
+ "phones": [
+  "+19319084476"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

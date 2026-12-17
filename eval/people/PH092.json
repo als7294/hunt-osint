@@ -1,0 +1,87 @@
+{
+ "id": "PH092",
+ "name": "David Russell",
+ "first": "David",
+ "middle": null,
+ "last": "Russell",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1994-01-19",
+ "age": 32,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "57823 King Extension",
+   "city": "New York",
+   "state": "NY",
+   "from": "2015-04-10",
+   "to": null
+  },
+  {
+   "address": "5211 Patrick Rest",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2013-11-07",
+   "to": "2015-04-10"
+  },
+  {
+   "address": "27 Breanna Lock Road",
+   "city": "Albuquerque",
+   "state": "NM",
+   "from": "2011-02-08",
+   "to": "2013-11-07"
+  },
+  {
+   "address": "3739 Karen Cliff",
+   "city": "New York",
+   "state": "NY",
+   "from": "2010-12-13",
+   "to": "2011-02-08"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Nicole Russell",
+   "relation": "sister",
+   "age": 73,
+   "city": "Baltimore",
+   "state": "MD"
+  },
+  {
+   "name": "Kelly Russell",
+   "relation": "aunt",
+   "age": 42,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Amy Russell",
+   "relation": "cousin",
+   "age": 66,
+   "city": "Albuquerque",
+   "state": "NM"
+  },
+  {
+   "name": "Raymond Russell",
+   "relation": "son",
+   "age": 58,
+   "city": "San Jose",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Watkins, Hoffman and Hamilton Inc",
+   "title": "Customer Service Representative",
+   "from": "2024-02-24",
+   "to": null
+  }
+ ],
+ "emails": [
+  "david.russellz99db@mail.example"
+ ],
+ "phones": [
+  "+17708403481"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

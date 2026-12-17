@@ -1,0 +1,60 @@
+{
+ "id": "C131",
+ "kind": "abstain",
+ "person": "P131",
+ "typed": {
+  "names": [
+   "Christine Walker",
+   "Christine Scott"
+  ],
+  "dob": "1985-08-12",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "christinewalkern6awv@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/cwalker58",
+   "site": "instagram",
+   "handle": "cwalker58",
+   "name": "Christine Walker",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 23,
+   "posts": [
+    {
+     "posted_at": "2025-10-12",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/christine.walker14",
+   "site": "facebook",
+   "handle": "christine.walker14",
+   "name": "Christine Walker",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 3,
+   "posts": [
+    {
+     "posted_at": "2026-06-07",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

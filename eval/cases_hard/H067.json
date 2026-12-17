@@ -1,0 +1,158 @@
+{
+ "id": "H067",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH067",
+ "typed": {
+  "names": [
+   "Katrina Howell",
+   "Katrina Nicole Howell"
+  ],
+  "dob": "1991-10-21",
+  "city": "Tucson, AZ",
+  "handles": [],
+  "emails": [
+   "katrinahowellfwhpp@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tannerhowell",
+   "site": "facebook",
+   "handle": "tannerhowell",
+   "name": "Tanner Howell",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 447,
+   "posts": [
+    {
+     "posted_at": "2026-05-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-04",
+     "text": "Sunday in San Francisco"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@katrina.howell"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@katrina.howell",
+   "site": "tiktok",
+   "handle": "katrina.howell",
+   "name": "Katrina Howell",
+   "bio": "Tucson, AZ",
+   "location": "Tucson, AZ",
+   "birthday": "October 21",
+   "private": false,
+   "followers": 645,
+   "posts": [
+    {
+     "posted_at": "2026-08-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tannerhowell",
+    "https://facebook.example/manuel.howell",
+    "https://facebook.example/katrina_howellsr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/manuel.howell",
+   "site": "facebook",
+   "handle": "manuel.howell",
+   "name": "Manuel Howell",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 131,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-06",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@katrina.howell"
+   ]
+  },
+  {
+   "url": "https://facebook.example/katrina_howellsr",
+   "site": "facebook",
+   "handle": "katrina_howellsr",
+   "name": "Katrina Howell",
+   "bio": "Bangor, ME · proud parent & grandparent",
+   "location": "Bangor, ME",
+   "birthday": null,
+   "private": false,
+   "followers": 413,
+   "posts": [
+    {
+     "posted_at": "2026-09-18",
+     "text": "Sunday in Bangor"
+    },
+    {
+     "posted_at": "2025-11-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@katrina.howell"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@katrina.howell",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@katrina.howell"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/katrina_howellsr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/tannerhowell",
+   "https://facebook.example/manuel.howell",
+   "https://facebook.example/katrina_howellsr"
+  ]
+ },
+ "why": "Their mother has the same name, Katrina Howell, lives in Bangor (the file says so; they never lived there) and is 59: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

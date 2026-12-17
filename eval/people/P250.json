@@ -1,0 +1,94 @@
+{
+ "id": "P250",
+ "name": "Daniel Mason",
+ "first": "Daniel",
+ "middle": "Jonathan",
+ "last": "Mason",
+ "maiden_name": null,
+ "aliases": [
+  "Daniel J Mason"
+ ],
+ "dob": "1991-04-24",
+ "age": 35,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "64766 Michelle Forge Road",
+   "city": "Fargo",
+   "state": "ND",
+   "from": "2016-05-25",
+   "to": null
+  },
+  {
+   "address": "86430 Jared Summit Road",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2013-03-01",
+   "to": "2016-05-25"
+  },
+  {
+   "address": "1067 Thompson Lock Road",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2012-04-01",
+   "to": "2013-03-01"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Brandon Mason",
+   "relation": "mother",
+   "age": 18,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Brandon Mason",
+   "relation": "sister",
+   "age": 18,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Patrick Mason",
+   "relation": "father",
+   "age": 77,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Haley Mason",
+   "relation": "brother",
+   "age": 59,
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Smith-Ramirez LLC",
+   "title": "Insurance Agent",
+   "from": "2025-06-18",
+   "to": null
+  },
+  {
+   "name": "Peterson-Lee Consulting",
+   "title": "Bookkeeper",
+   "from": "2018-06-18",
+   "to": "2020-09-20"
+  },
+  {
+   "name": "Mitchell Services Inc",
+   "title": "Loan Officer",
+   "from": "2020-09-20",
+   "to": "2025-06-18"
+  }
+ ],
+ "emails": [
+  "dmasontzmt3@mail.example"
+ ],
+ "phones": [
+  "+17089213304"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

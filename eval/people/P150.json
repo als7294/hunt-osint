@@ -1,0 +1,73 @@
+{
+ "id": "P150",
+ "name": "Chris Cox",
+ "first": "Chris",
+ "middle": null,
+ "last": "Cox",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2007-03-21",
+ "age": 19,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "56416 John Course",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2015-06-23",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "John Cox",
+   "relation": "son",
+   "age": 72,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Scott Cox",
+   "relation": "spouse",
+   "age": 44,
+   "city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "name": "Karen Cox",
+   "relation": "aunt",
+   "age": 33,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Stephanie Cox",
+   "relation": "sister",
+   "age": 50,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Lena Cox",
+   "relation": "mother",
+   "age": 46,
+   "city": "Albuquerque",
+   "state": "NM"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Miller, Lee and Baker Inc",
+   "title": "Waiter/Waitress",
+   "from": "2025-03-25",
+   "to": null
+  }
+ ],
+ "emails": [
+  "chriscoxmaj0i@mail.example"
+ ],
+ "phones": [
+  "+14012658694"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

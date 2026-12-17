@@ -1,0 +1,73 @@
+{
+ "id": "PH040",
+ "name": "Jeffrey Fleming",
+ "first": "Jeffrey",
+ "middle": null,
+ "last": "Fleming",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2007-05-10",
+ "age": 19,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "89989 Brown Shore Road",
+   "city": "San Jose",
+   "state": "CA",
+   "from": "2020-07-01",
+   "to": null
+  },
+  {
+   "address": "937 Sparks Court",
+   "city": "Austin",
+   "state": "TX",
+   "from": "2017-04-03",
+   "to": "2020-07-01"
+  },
+  {
+   "address": "35991 Cory Well Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2015-03-23",
+   "to": "2017-04-03"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Brandon Fleming",
+   "relation": "father",
+   "age": 18,
+   "city": "Portland",
+   "state": "OR"
+  },
+  {
+   "name": "Tony Fleming",
+   "relation": "cousin",
+   "age": 24,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Gabrielle Fleming",
+   "relation": "aunt",
+   "age": 75,
+   "city": "Louisville",
+   "state": "KY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Allen Markets Inc",
+   "title": "Cook",
+   "from": "2015-05-12",
+   "to": "2023-06-23"
+  }
+ ],
+ "emails": [
+  "jeffreyfleminghlhb2@mail.example"
+ ],
+ "phones": [
+  "+15033384048"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

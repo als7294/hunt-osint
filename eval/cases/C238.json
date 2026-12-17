@@ -1,0 +1,167 @@
+{
+ "id": "C238",
+ "kind": "note",
+ "person": "P238",
+ "typed": {
+  "names": [
+   "David Flores",
+   "David Russell Flores"
+  ],
+  "dob": "1993-03-09",
+  "city": "Fargo, ND",
+  "handles": [],
+  "emails": [
+   "dfloresbdjk2@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/david.flores",
+   "site": "facebook",
+   "handle": "david.flores",
+   "name": "David Flores",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": "March 9",
+   "private": false,
+   "followers": 196,
+   "posts": [
+    {
+     "posted_at": "2026-08-29",
+     "text": "Dinner with Scott Flores"
+    },
+    {
+     "posted_at": "2026-05-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-03-09",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sflores",
+    "https://facebook.example/sergio.flores85",
+    "https://facebook.example/lflores2004"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sflores",
+   "site": "facebook",
+   "handle": "sflores",
+   "name": "Scott Flores",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 167,
+   "posts": [
+    {
+     "posted_at": "2026-03-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "Sunday in El Paso"
+    },
+    {
+     "posted_at": "2025-06-15",
+     "text": "Sunday in El Paso"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/david.flores"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sergio.flores85",
+   "site": "facebook",
+   "handle": "sergio.flores85",
+   "name": "Sergio Flores",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 898,
+   "posts": [
+    {
+     "posted_at": "2025-11-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-20",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/david.flores"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lflores2004",
+   "site": "facebook",
+   "handle": "lflores2004",
+   "name": "Lee Flores",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 605,
+   "posts": [
+    {
+     "posted_at": "2026-08-18",
+     "text": "Sunday in Louisville"
+    },
+    {
+     "posted_at": "2026-05-24",
+     "text": "New spot in Louisville, would go again"
+    },
+    {
+     "posted_at": "2026-02-04",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/david.flores"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/david.flores"
+ ],
+ "target": "https://facebook.example/david.flores",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

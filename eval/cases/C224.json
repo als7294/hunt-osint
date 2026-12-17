@@ -1,0 +1,164 @@
+{
+ "id": "C224",
+ "kind": "note",
+ "person": "P224",
+ "typed": {
+  "names": [
+   "Casey Ramirez",
+   "Casey Mary Ramirez",
+   "Casey Perkins"
+  ],
+  "dob": "1964-05-10",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "cramirezoc9wu@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@ramirezc16",
+   "site": "tiktok",
+   "handle": "ramirezc16",
+   "name": "Casey Ramirez",
+   "bio": "New York | Summers and Sons LLC",
+   "location": "New York, NY",
+   "birthday": "May 10",
+   "private": false,
+   "followers": 699,
+   "posts": [
+    {
+     "posted_at": "2025-11-24",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-10-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-29",
+     "text": "Dinner with Christopher Ramirez"
+    },
+    {
+     "posted_at": "2025-05-10",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-05-10",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christopherramirez1979",
+    "https://facebook.example/ramirezm",
+    "https://facebook.example/jaclyn.ramirez1995"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christopherramirez1979",
+   "site": "facebook",
+   "handle": "christopherramirez1979",
+   "name": "Christopher Ramirez",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 795,
+   "posts": [
+    {
+     "posted_at": "2026-11-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-17",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ramirezc16"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ramirezm",
+   "site": "facebook",
+   "handle": "ramirezm",
+   "name": "Michael Ramirez",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 489,
+   "posts": [
+    {
+     "posted_at": "2026-04-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ramirezc16"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jaclyn.ramirez1995",
+   "site": "facebook",
+   "handle": "jaclyn.ramirez1995",
+   "name": "Jaclyn Ramirez",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 131,
+   "posts": [
+    {
+     "posted_at": "2026-07-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "New spot in Oklahoma City, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ramirezc16"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://tiktok.example/@ramirezc16"
+ ],
+ "target": "https://tiktok.example/@ramirezc16",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

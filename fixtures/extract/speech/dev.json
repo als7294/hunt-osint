@@ -1,0 +1,56 @@
+{
+ "url": "https://www.tiktok.com/@dvell.lifts/video/7700312432961076301",
+ "posted_at": "2026-10-24T18:00:00",
+ "lines": [
+  [
+   0.0,
+   " What's up guys, it's moving day here in Tulsa."
+  ],
+  [
+   3.2,
+   " Me and my brother Jake are carrying the couch"
+  ],
+  [
+   6.0,
+   " up three flights."
+  ],
+  [
+   8.4,
+   " I deadlifted 405 pounds last week at Example Iron Gym."
+  ],
+  [
+   12.9,
+   " My back has been fine since the accident on March 2nd."
+  ],
+  [
+   17.1,
+   " I work at Example Moving Co., been there since 2019."
+  ]
+ ],
+ "truth": [
+  [
+   "activity",
+   "lifting"
+  ],
+  [
+   "relative",
+   "Jake"
+  ],
+  [
+   "place",
+   "Tulsa"
+  ],
+  [
+   "date",
+   "3-2"
+  ],
+  [
+   "activity",
+   "injury"
+  ],
+  [
+   "employer",
+   "Example Moving Co."
+  ]
+ ]
+}

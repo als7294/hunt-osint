@@ -1,0 +1,284 @@
+{
+ "id": "C105",
+ "kind": "match",
+ "person": "P105",
+ "typed": {
+  "names": [
+   "Meredith Hayes",
+   "Meredith Sherry Hayes"
+  ],
+  "dob": "1982-05-16",
+  "city": "Seattle, WA",
+  "handles": [],
+  "emails": [
+   "meredith.hayeshiy1n@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/meredith.hayes1962",
+   "site": "facebook",
+   "handle": "meredith.hayes1962",
+   "name": "Meredith Hayes",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": "May 16",
+   "private": false,
+   "followers": 277,
+   "posts": [
+    {
+     "posted_at": "2026-10-31",
+     "text": "Dinner with Ryan Hayes"
+    },
+    {
+     "posted_at": "2026-07-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-12",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2025-10-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-10-04",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2024-06-26",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2024-05-16",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ryan_hayes27",
+    "https://facebook.example/tony.hayes1983",
+    "https://facebook.example/hayesj82"
+   ]
+  },
+  {
+   "url": "https://facebook.example/hayesm1960",
+   "site": "facebook",
+   "handle": "hayesm1960",
+   "name": "Meredith Hayes",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 332,
+   "posts": [
+    {
+     "posted_at": "2026-05-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-21",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2025-10-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/meredith_hayes2003",
+   "site": "x",
+   "handle": "meredith_hayes2003",
+   "name": "Meredith Andrew Hayes",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 474,
+   "posts": [
+    {
+     "posted_at": "2026-08-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/meredith.hayes25",
+   "site": "instagram",
+   "handle": "meredith.hayes25",
+   "name": "Meredith Hayes",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": "June 16",
+   "private": false,
+   "followers": 169,
+   "posts": [
+    {
+     "posted_at": "2026-02-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-03-17",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2024-08-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-16",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ryan_hayes27",
+   "site": "facebook",
+   "handle": "ryan_hayes27",
+   "name": "Ryan Hayes",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 197,
+   "posts": [
+    {
+     "posted_at": "2026-06-17",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-06-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/meredith.hayes1962"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tony.hayes1983",
+   "site": "facebook",
+   "handle": "tony.hayes1983",
+   "name": "Tony Hayes",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 614,
+   "posts": [
+    {
+     "posted_at": "2026-01-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-03",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/meredith.hayes1962"
+   ]
+  },
+  {
+   "url": "https://facebook.example/hayesj82",
+   "site": "facebook",
+   "handle": "hayesj82",
+   "name": "Jerry Hayes",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 122,
+   "posts": [
+    {
+     "posted_at": "2025-10-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-11",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-12-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/meredith.hayes1962"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/meredith.hayes1962",
+ "expect": {
+  "same": [
+   "https://facebook.example/meredith.hayes1962"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/meredith.hayes25",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://x.example/meredith_hayes2003",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/hayesm1960"
+  ],
+  "relatives": [
+   "https://facebook.example/ryan_hayes27",
+   "https://facebook.example/tony.hayes1983",
+   "https://facebook.example/hayesj82"
+  ]
+ },
+ "why": "one true facebook account; decoys: birthday, relative, middle_name"
+}

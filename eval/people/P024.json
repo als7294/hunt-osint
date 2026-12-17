@@ -1,0 +1,94 @@
+{
+ "id": "P024",
+ "name": "Sydney Johnston",
+ "first": "Sydney",
+ "middle": null,
+ "last": "Johnston",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1995-10-26",
+ "age": 31,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "71944 Taylor Meadow Road",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2021-12-22",
+   "to": null
+  },
+  {
+   "address": "3602 Adkins Oval",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2019-02-25",
+   "to": "2021-12-22"
+  },
+  {
+   "address": "15270 Tiffany Lodge Road",
+   "city": "Birmingham",
+   "state": "AL",
+   "from": "2017-12-16",
+   "to": "2019-02-25"
+  },
+  {
+   "address": "8251 White Plaza",
+   "city": "Portland",
+   "state": "OR",
+   "from": "2015-09-03",
+   "to": "2017-12-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Brandi Johnston",
+   "relation": "daughter",
+   "age": 67,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Julia Johnston",
+   "relation": "brother",
+   "age": 44,
+   "city": "Cheyenne",
+   "state": "WY"
+  },
+  {
+   "name": "Rebecca Johnston",
+   "relation": "spouse",
+   "age": 78,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michael Johnston",
+   "relation": "aunt",
+   "age": 29,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Jennifer Johnston",
+   "relation": "father",
+   "age": 24,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Harper-Green Community Services Inc",
+   "title": "Cleaner",
+   "from": "2013-09-19",
+   "to": "2025-06-15"
+  }
+ ],
+ "emails": [
+  "sydneyjohnstonyz2ap@mail.example"
+ ],
+ "phones": [
+  "+19184105985"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

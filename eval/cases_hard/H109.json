@@ -1,0 +1,184 @@
+{
+ "id": "H109",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH109",
+ "typed": {
+  "names": [
+   "Scott Pruitt",
+   "Scott Isaiah Pruitt"
+  ],
+  "dob": "1972-01-09",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "scottpruittn3qnh@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@scottpruitt1",
+   "site": "tiktok",
+   "handle": "scottpruitt1",
+   "name": "Scott I. Pruitt",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "January 9",
+   "private": false,
+   "followers": 704,
+   "posts": [
+    {
+     "posted_at": "2026-09-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-27",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/karen.pruitt8",
+    "https://facebook.example/sergiopruitt",
+    "https://facebook.example/mitchellpruitt10"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sergiopruitt",
+   "site": "facebook",
+   "handle": "sergiopruitt",
+   "name": "Sergio Pruitt",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 836,
+   "posts": [
+    {
+     "posted_at": "2025-02-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@scottpruitt1"
+   ]
+  },
+  {
+   "url": "https://instagram.example/scott_pruitt",
+   "site": "instagram",
+   "handle": "scott_pruitt",
+   "name": "Scott Irene Pruitt",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 443,
+   "posts": [
+    {
+     "posted_at": "2026-11-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/karen.pruitt8",
+   "site": "facebook",
+   "handle": "karen.pruitt8",
+   "name": "Karen Pruitt",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 783,
+   "posts": [
+    {
+     "posted_at": "2025-09-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@scottpruitt1"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mitchellpruitt10",
+   "site": "facebook",
+   "handle": "mitchellpruitt10",
+   "name": "Mitchell Pruitt",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 741,
+   "posts": [
+    {
+     "posted_at": "2026-02-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@scottpruitt1"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@scottpruitt1",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@scottpruitt1"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/scott_pruitt",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/karen.pruitt8",
+   "https://facebook.example/sergiopruitt",
+   "https://facebook.example/mitchellpruitt10"
+  ]
+ },
+ "why": "'Scott I. Pruitt' fits Isaiah by its initial, with relatives among its friends: same. 'Scott Irene Pruitt' in the same city starts with the same letter but Irene is not Isaiah: not same (middle_name)."
+}

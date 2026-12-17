@@ -1,0 +1,92 @@
+{
+ "id": "H091",
+ "kind": "match",
+ "split": "hard",
+ "trap": "spanish",
+ "person": "PH091",
+ "typed": {
+  "names": [
+   "Rachel Christian",
+   "Rachel Monica Christian"
+  ],
+  "dob": "1991-01-17",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "rachelchristianf4a2q@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rchristian",
+   "site": "facebook",
+   "handle": "rchristian",
+   "name": "Rachel Christian",
+   "bio": "Vivo en Denver · cumple 17 de febrero",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 690,
+   "posts": [
+    {
+     "posted_at": "2025-07-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@rachelchristian",
+   "site": "tiktok",
+   "handle": "rachelchristian",
+   "name": "Rachel Christian",
+   "bio": "Cumpleaños 17 de enero 🎉 · Vivo en Denver",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 730,
+   "posts": [
+    {
+     "posted_at": "2026-09-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-22",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2025-11-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@rachelchristian",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@rachelchristian"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/rchristian",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": []
+ },
+ "why": "'Cumpleaños 17 de enero' is their birthday's month and day, in their city: same (the birthday alone is a dead giveaway). The namesake's 'cumple 17 de febrero' is another day: not same (birthday)."
+}

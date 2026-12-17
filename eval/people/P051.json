@@ -1,0 +1,80 @@
+{
+ "id": "P051",
+ "name": "Pamela Mack",
+ "first": "Pamela",
+ "middle": "Jennifer",
+ "last": "Mack",
+ "maiden_name": null,
+ "aliases": [
+  "Pamela J Mack"
+ ],
+ "dob": "1997-02-20",
+ "age": 29,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "335 Zavala Lodge Road",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2009-06-22",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Cassandra Mack",
+   "relation": "daughter",
+   "age": 34,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Kimberly Mack",
+   "relation": "brother",
+   "age": 66,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Tommy Mack",
+   "relation": "aunt",
+   "age": 46,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Michael Mack",
+   "relation": "father",
+   "age": 18,
+   "city": "Portland",
+   "state": "OR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Brown and Sons Inc",
+   "title": "Hair Stylist",
+   "from": "2019-05-26",
+   "to": null
+  },
+  {
+   "name": "Rodriguez Markets Corp",
+   "title": "Customer Service Representative",
+   "from": "2015-08-13",
+   "to": "2016-11-17"
+  },
+  {
+   "name": "Reyes, Lopez and Cruz Advisory Inc",
+   "title": "Hair Stylist",
+   "from": "2016-11-17",
+   "to": "2019-05-26"
+  }
+ ],
+ "emails": [
+  "pamela.mackbt0v1@mail.example"
+ ],
+ "phones": [
+  "+19718883834"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

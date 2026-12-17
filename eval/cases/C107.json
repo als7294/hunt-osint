@@ -1,0 +1,250 @@
+{
+ "id": "C107",
+ "kind": "match",
+ "person": "P107",
+ "typed": {
+  "names": [
+   "Michael Santiago",
+   "Michael Justin Santiago"
+  ],
+  "dob": "2005-05-22",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "michaelsantiagobz4et@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/emily_santiago34",
+   "site": "facebook",
+   "handle": "emily_santiago34",
+   "name": "Emily Santiago",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 624,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-30",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-06-19",
+     "text": "New spot in Los Angeles, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael_santiago86"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael_santiago86",
+   "site": "facebook",
+   "handle": "michael_santiago86",
+   "name": "Michael Santiago",
+   "bio": "New York | Patton, Nelson and Holland LLC",
+   "location": "New York, NY",
+   "birthday": "May 22",
+   "private": false,
+   "followers": 894,
+   "posts": [
+    {
+     "posted_at": "2026-10-03",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-02-15",
+     "text": "Dinner with Barbara Santiago"
+    },
+    {
+     "posted_at": "2026-01-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-24",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-05-22",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-18",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-10-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-05-22",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/santiagob",
+    "https://facebook.example/emily_santiago34",
+    "https://facebook.example/michaelsantiago65"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michaelsantiago65",
+   "site": "facebook",
+   "handle": "michaelsantiago65",
+   "name": "Michael Santiago",
+   "bio": "Jacksonville, FL",
+   "location": "Jacksonville, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 373,
+   "posts": [
+    {
+     "posted_at": "2026-03-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-29",
+     "text": "New spot in Jacksonville, would go again"
+    },
+    {
+     "posted_at": "2025-07-27",
+     "text": "New spot in Jacksonville, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael_santiago86"
+   ]
+  },
+  {
+   "url": "https://instagram.example/michael_santiago1979",
+   "site": "instagram",
+   "handle": "michael_santiago1979",
+   "name": "Michael Santiago",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 538,
+   "posts": [
+    {
+     "posted_at": "2026-10-27",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-04-03",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-03-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-29",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/santiagob",
+   "site": "facebook",
+   "handle": "santiagob",
+   "name": "Barbara Santiago",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 169,
+   "posts": [
+    {
+     "posted_at": "2026-09-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-14",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael_santiago86"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.santiago1963",
+   "site": "facebook",
+   "handle": "michael.santiago1963",
+   "name": "Michael Santiago",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "June 22",
+   "private": false,
+   "followers": 614,
+   "posts": [
+    {
+     "posted_at": "2026-05-10",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-22",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-06-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-06-22",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/michael_santiago86",
+ "expect": {
+  "same": [
+   "https://facebook.example/michael_santiago86"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/michael.santiago1963",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://instagram.example/michael_santiago1979"
+  ],
+  "relatives": [
+   "https://facebook.example/santiagob",
+   "https://facebook.example/emily_santiago34",
+   "https://facebook.example/michaelsantiago65"
+  ]
+ },
+ "why": "one true facebook account; decoys: relative, birthday"
+}

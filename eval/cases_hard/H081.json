@@ -1,0 +1,182 @@
+{
+ "id": "H081",
+ "kind": "match",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH081",
+ "typed": {
+  "names": [
+   "Monica Grant",
+   "Monica Janice Grant",
+   "Monica White"
+  ],
+  "dob": "1982-05-09",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "monica.grantfemtw@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@monica.grant73",
+   "site": "tiktok",
+   "handle": "monica.grant73",
+   "name": "Monica Grant",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "May 9",
+   "private": false,
+   "followers": 420,
+   "posts": [
+    {
+     "posted_at": "2026-04-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/eric_white90",
+    "https://facebook.example/casey_white",
+    "https://facebook.example/wendy_grant"
+   ]
+  },
+  {
+   "url": "https://facebook.example/monicagrant49",
+   "site": "facebook",
+   "handle": "monicagrant49",
+   "name": "Monica Grant",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 40,
+   "posts": [
+    {
+     "posted_at": "2026-10-19",
+     "text": "Quick trip to Los Angeles!"
+    },
+    {
+     "posted_at": "2026-02-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/wendy_grant",
+   "site": "facebook",
+   "handle": "wendy_grant",
+   "name": "Wendy Grant",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 396,
+   "posts": [
+    {
+     "posted_at": "2026-09-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@monica.grant73"
+   ]
+  },
+  {
+   "url": "https://facebook.example/casey_white",
+   "site": "facebook",
+   "handle": "casey_white",
+   "name": "Casey White",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 313,
+   "posts": [
+    {
+     "posted_at": "2026-07-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@monica.grant73"
+   ]
+  },
+  {
+   "url": "https://facebook.example/eric_white90",
+   "site": "facebook",
+   "handle": "eric_white90",
+   "name": "Eric White",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 147,
+   "posts": [
+    {
+     "posted_at": "2026-09-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@monica.grant73"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@monica.grant73",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@monica.grant73"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/monicagrant49"
+  ],
+  "relatives": [
+   "https://facebook.example/eric_white90",
+   "https://facebook.example/casey_white",
+   "https://facebook.example/wendy_grant"
+  ]
+ },
+ "why": "A namesake whose only link to Los Angeles is one caption: not enough. The account with their birthday and relatives: same."
+}

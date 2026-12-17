@@ -1,0 +1,29 @@
+{
+ "id": "C193",
+ "kind": "next",
+ "person": "P193",
+ "typed": {
+  "names": [
+   "Jessica Davis",
+   "Jessica Jill Davis",
+   "Jessica Barnett"
+  ],
+  "dob": "1990-12-26",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "jessica.daviswlyl7@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "jessica.daviswlyl7",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle (name + city is common, so skipped)"
+}

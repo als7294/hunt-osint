@@ -1,0 +1,256 @@
+{
+ "id": "C097",
+ "kind": "match",
+ "person": "P097",
+ "typed": {
+  "names": [
+   "Jeffrey Rogers",
+   "Jeffrey Paul Rogers"
+  ],
+  "dob": "1987-07-05",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "jrogersds7iz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/walter.rogers1982",
+   "site": "facebook",
+   "handle": "walter.rogers1982",
+   "name": "Walter Rogers",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 293,
+   "posts": [
+    {
+     "posted_at": "2026-07-25",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-12-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-12",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeffrey.rogers15"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rogersd1",
+   "site": "facebook",
+   "handle": "rogersd1",
+   "name": "Danielle Rogers",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 416,
+   "posts": [
+    {
+     "posted_at": "2026-05-01",
+     "text": "Sunday in Wichita"
+    },
+    {
+     "posted_at": "2025-10-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-06",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeffrey.rogers15"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jeffreyrogers1968",
+   "site": "facebook",
+   "handle": "jeffreyrogers1968",
+   "name": "Jeffrey Rogers",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "August 5",
+   "private": false,
+   "followers": 869,
+   "posts": [
+    {
+     "posted_at": "2026-08-29",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2026-08-01",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2026-03-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-09-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-05",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@jeffrey.rogers15",
+   "site": "tiktok",
+   "handle": "jeffrey.rogers15",
+   "name": "Jeffrey Rogers",
+   "bio": "Family first · Dallas",
+   "location": "Dallas, TX",
+   "birthday": "July 5",
+   "private": false,
+   "followers": 149,
+   "posts": [
+    {
+     "posted_at": "2026-07-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-15",
+     "text": "Dinner with Danielle Rogers"
+    },
+    {
+     "posted_at": "2025-07-05",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-07-01",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2024-12-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-24",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2024-07-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rogersd1",
+    "https://facebook.example/walter.rogers1982",
+    "https://facebook.example/jenniferrogers"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jenniferrogers",
+   "site": "facebook",
+   "handle": "jenniferrogers",
+   "name": "Jennifer Rogers",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 161,
+   "posts": [
+    {
+     "posted_at": "2025-07-08",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-11-18",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-09-11",
+     "text": "Sunday in Philadelphia"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeffrey.rogers15"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jeffrey.rogers",
+   "site": "facebook",
+   "handle": "jeffrey.rogers",
+   "name": "Jeffrey Albert Rogers",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 208,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2026-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2024-07-19",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2024-06-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@jeffrey.rogers15",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jeffrey.rogers15"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/jeffrey.rogers",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://facebook.example/jeffreyrogers1968",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/rogersd1",
+   "https://facebook.example/walter.rogers1982",
+   "https://facebook.example/jenniferrogers"
+  ]
+ },
+ "why": "one true tiktok account; decoys: middle_name, birthday"
+}

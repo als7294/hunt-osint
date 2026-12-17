@@ -1,0 +1,95 @@
+{
+ "id": "PH109",
+ "name": "Scott Pruitt",
+ "first": "Scott",
+ "middle": "Isaiah",
+ "last": "Pruitt",
+ "maiden_name": null,
+ "aliases": [
+  "Scott I Pruitt"
+ ],
+ "dob": "1972-01-09",
+ "age": 54,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "68966 Rush Summit Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2012-09-25",
+   "to": null
+  },
+  {
+   "address": "92401 Evans Well Road",
+   "city": "Louisville",
+   "state": "KY",
+   "from": "1996-06-15",
+   "to": "2012-09-25"
+  },
+  {
+   "address": "23374 Zimmerman Harbor",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "from": "1992-11-18",
+   "to": "1996-06-15"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Karen Pruitt",
+   "relation": "daughter",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Sergio Pruitt",
+   "relation": "mother",
+   "age": 39,
+   "city": "New Orleans",
+   "state": "LA"
+  },
+  {
+   "name": "Mitchell Pruitt",
+   "relation": "father",
+   "age": 28,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Jordan Pruitt",
+   "relation": "aunt",
+   "age": 75,
+   "city": "Portland",
+   "state": "ME"
+  },
+  {
+   "name": "Francisco Pruitt",
+   "relation": "son",
+   "age": 33,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Clay, West and Jackson LLC",
+   "title": "Home Health Aide",
+   "from": "2022-01-10",
+   "to": null
+  },
+  {
+   "name": "Elliott Group Clinics LLC",
+   "title": "Home Health Aide",
+   "from": "1992-07-26",
+   "to": "2022-01-10"
+  }
+ ],
+ "emails": [
+  "scottpruittn3qnh@mail.example"
+ ],
+ "phones": [
+  "+16129934201"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

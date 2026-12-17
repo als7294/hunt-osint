@@ -1,0 +1,82 @@
+{
+ "id": "P026",
+ "name": "Courtney Arnold",
+ "first": "Courtney",
+ "middle": "Elaine",
+ "last": "Arnold",
+ "maiden_name": "Wright",
+ "aliases": [
+  "Courtney E Arnold"
+ ],
+ "dob": "1995-01-24",
+ "age": 31,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "554 Macdonald Vista",
+   "city": "Portland",
+   "state": "OR",
+   "from": "2015-06-15",
+   "to": null
+  },
+  {
+   "address": "511 Kennedy Causeway",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2013-01-26",
+   "to": "2015-06-15"
+  },
+  {
+   "address": "5874 Joyce Lane",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "2011-01-28",
+   "to": "2013-01-26"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "William Arnold",
+   "relation": "son",
+   "age": 39,
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "name": "Ruth Wright",
+   "relation": "aunt",
+   "age": 53,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Jared Arnold",
+   "relation": "cousin",
+   "age": 57,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Brandon Wright",
+   "relation": "mother",
+   "age": 29,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Rivera Resorts Inc",
+   "title": "Cashier",
+   "from": "2002-10-21",
+   "to": "2008-09-20"
+  }
+ ],
+ "emails": [
+  "courtney.arnoldte8nv@mail.example"
+ ],
+ "phones": [
+  "+17342652942"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

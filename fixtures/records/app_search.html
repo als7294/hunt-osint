@@ -1,0 +1,8 @@
+<!-- A script-driven search, as newer appraiser sites are built: the owner box exists twice (a hidden mobile copy first,
+the desktop one second), it sits in no form, and its Search button runs script that opens the results. Fictional. -->
+<html><body>
+<div style="display:none"><input type="text" id="propertyOwnerInput" placeholder="Enter Owner Name"></div>
+<div><input type="text" id="propertyOwnerInput" placeholder="Enter Owner Name">
+<button type="button" id="propertyOwnerSubmit" onclick="const v=[...document.querySelectorAll('#propertyOwnerInput')].map(e=>e.value).join('');
+location.href='results?owner='+encodeURIComponent(v)">Search</button></div>
+</body></html>

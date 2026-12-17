@@ -1,0 +1,206 @@
+{
+ "id": "C103",
+ "kind": "match",
+ "person": "P103",
+ "typed": {
+  "names": [
+   "Scott Pruitt",
+   "Scott Isaiah Pruitt"
+  ],
+  "dob": "1972-01-09",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "scottpruittn3qnh@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/pruittk",
+   "site": "facebook",
+   "handle": "pruittk",
+   "name": "Karen Pruitt",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 324,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-06",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-12-07",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/pruitts"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sergio_pruitt",
+   "site": "facebook",
+   "handle": "sergio_pruitt",
+   "name": "Sergio Pruitt",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 544,
+   "posts": [
+    {
+     "posted_at": "2025-12-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/pruitts"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@pruitts45",
+   "site": "tiktok",
+   "handle": "pruitts45",
+   "name": "Scott Pruitt",
+   "bio": "27 y/o · Indianapolis",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 771,
+   "posts": [
+    {
+     "posted_at": "2026-10-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-09-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-17",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2024-10-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/pruitts",
+   "site": "facebook",
+   "handle": "pruitts",
+   "name": "Scott Pruitt",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": "January 9",
+   "private": false,
+   "followers": 831,
+   "posts": [
+    {
+     "posted_at": "2026-11-02",
+     "text": "New spot in Indianapolis, would go again"
+    },
+    {
+     "posted_at": "2026-08-15",
+     "text": "Dinner with Karen Pruitt"
+    },
+    {
+     "posted_at": "2026-08-01",
+     "text": "Sunday in Indianapolis"
+    },
+    {
+     "posted_at": "2026-05-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-01-09",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/pruittk",
+    "https://facebook.example/sergio_pruitt",
+    "https://facebook.example/mpruitt17"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mpruitt17",
+   "site": "facebook",
+   "handle": "mpruitt17",
+   "name": "Mitchell Pruitt",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 531,
+   "posts": [
+    {
+     "posted_at": "2026-07-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "New spot in Cleveland, would go again"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/pruitts"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/pruitts",
+ "expect": {
+  "same": [
+   "https://facebook.example/pruitts"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@pruitts45",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/pruittk",
+   "https://facebook.example/sergio_pruitt",
+   "https://facebook.example/mpruitt17"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "C130",
+ "kind": "abstain",
+ "person": "P130",
+ "typed": {
+  "names": [
+   "George Tucker",
+   "George Bradley Tucker"
+  ],
+  "dob": "2008-05-08",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "georgetuckerpyp8s@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@gtucker1986",
+   "site": "tiktok",
+   "handle": "gtucker1986",
+   "name": "George Tucker",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 45,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/tuckerg1983",
+   "site": "x",
+   "handle": "tuckerg1983",
+   "name": "George Tucker",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 59,
+   "posts": [
+    {
+     "posted_at": "2025-02-24",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/george.tucker93",
+   "site": "instagram",
+   "handle": "george.tucker93",
+   "name": "George Tucker",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 14,
+   "posts": [
+    {
+     "posted_at": "2025-06-30",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

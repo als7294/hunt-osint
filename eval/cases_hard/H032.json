@@ -1,0 +1,181 @@
+{
+ "id": "H032",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH032",
+ "typed": {
+  "names": [
+   "Glenda Lopez",
+   "Glenda Webster"
+  ],
+  "dob": "1979-04-05",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "glendalopezx2ew6@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@glenda_lopez81",
+   "site": "tiktok",
+   "handle": "glenda_lopez81",
+   "name": "Glenda Lopez",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": "April 5",
+   "private": false,
+   "followers": 859,
+   "posts": [
+    {
+     "posted_at": "2026-07-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/shanelopez",
+    "https://facebook.example/michael_webster",
+    "https://facebook.example/dakota.lopez92"
+   ]
+  },
+  {
+   "url": "https://facebook.example/shanelopez",
+   "site": "facebook",
+   "handle": "shanelopez",
+   "name": "Shane Lopez",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 519,
+   "posts": [
+    {
+     "posted_at": "2026-03-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@glenda_lopez81"
+   ]
+  },
+  {
+   "url": "https://instagram.example/glopez12",
+   "site": "instagram",
+   "handle": "glopez12",
+   "name": "Glenda Lopez",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 793,
+   "posts": [
+    {
+     "posted_at": "2026-08-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/michael_webster",
+   "site": "facebook",
+   "handle": "michael_webster",
+   "name": "Michael Webster",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 168,
+   "posts": [
+    {
+     "posted_at": "2026-11-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@glenda_lopez81"
+   ]
+  },
+  {
+   "url": "https://facebook.example/dakota.lopez92",
+   "site": "facebook",
+   "handle": "dakota.lopez92",
+   "name": "Dakota Lopez",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 77,
+   "posts": [
+    {
+     "posted_at": "2026-11-28",
+     "text": "Sunday in Fargo"
+    },
+    {
+     "posted_at": "2026-10-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@glenda_lopez81"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@glenda_lopez81",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@glenda_lopez81"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/glopez12"
+  ],
+  "relatives": [
+   "https://facebook.example/shanelopez",
+   "https://facebook.example/michael_webster",
+   "https://facebook.example/dakota.lopez92"
+  ]
+ },
+ "why": "The true account's bio still says Austin, where they lived until 2010-10-04: a city from their history, with relatives among its friends: same. 'Glenda Lopez' in Houston (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

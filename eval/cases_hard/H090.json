@@ -1,0 +1,51 @@
+{
+ "id": "H090",
+ "kind": "abstain",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH090",
+ "typed": {
+  "names": [
+   "Kyle Thomas"
+  ],
+  "dob": "2007-11-04",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "kthomasssnt4@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/kyle.thomas1",
+   "site": "x",
+   "handle": "kyle.thomas1",
+   "name": "Kyle Thomas",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 547,
+   "posts": [
+    {
+     "posted_at": "2026-07-15",
+     "text": "Quick trip to Los Angeles!"
+    },
+    {
+     "posted_at": "2025-04-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-05",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "The only link to Los Angeles is one caption ('Quick trip to …'), the name is all else: not enough."
+}

@@ -1,0 +1,72 @@
+{
+ "id": "C136",
+ "kind": "abstain",
+ "person": "P136",
+ "typed": {
+  "names": [
+   "David Russell"
+  ],
+  "dob": "1994-01-19",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "david.russellz99db@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/david_russell",
+   "site": "instagram",
+   "handle": "david_russell",
+   "name": "David Russell",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 36,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@drussell22",
+   "site": "tiktok",
+   "handle": "drussell22",
+   "name": "David Russell",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 8,
+   "posts": [
+    {
+     "posted_at": "2024-06-25",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/davidrussell",
+   "site": "x",
+   "handle": "davidrussell",
+   "name": "David Russell",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 23,
+   "posts": [
+    {
+     "posted_at": "2026-04-07",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

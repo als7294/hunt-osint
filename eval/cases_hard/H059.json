@@ -1,0 +1,184 @@
+{
+ "id": "H059",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH059",
+ "typed": {
+  "names": [
+   "Jeffrey Fleming"
+  ],
+  "dob": "2007-05-10",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "jeffreyfleminghlhb2@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tony_fleming",
+   "site": "facebook",
+   "handle": "tony_fleming",
+   "name": "Tony Fleming",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 821,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-22",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jeffrey_fleming47"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jeffrey_fleming47",
+   "site": "facebook",
+   "handle": "jeffrey_fleming47",
+   "name": "Jeffrey Fleming",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 180,
+   "posts": [
+    {
+     "posted_at": "2026-04-25",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-05-11",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/brandonfleming",
+    "https://facebook.example/tony_fleming",
+    "https://facebook.example/gabriellefleming83"
+   ]
+  },
+  {
+   "url": "https://instagram.example/jeffreyfleming53",
+   "site": "instagram",
+   "handle": "jeffreyfleming53",
+   "name": "Jeffrey Fleming",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 437,
+   "posts": [
+    {
+     "posted_at": "2026-08-16",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-03-14",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/brandonfleming",
+   "site": "facebook",
+   "handle": "brandonfleming",
+   "name": "Brandon Fleming",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 183,
+   "posts": [
+    {
+     "posted_at": "2026-05-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jeffrey_fleming47"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gabriellefleming83",
+   "site": "facebook",
+   "handle": "gabriellefleming83",
+   "name": "Gabrielle Fleming",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 806,
+   "posts": [
+    {
+     "posted_at": "2025-11-22",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-25",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jeffrey_fleming47"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/jeffrey_fleming47",
+ "expect": {
+  "same": [
+   "https://facebook.example/jeffrey_fleming47"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/jeffreyfleming53"
+  ],
+  "relatives": [
+   "https://facebook.example/brandonfleming",
+   "https://facebook.example/tony_fleming",
+   "https://facebook.example/gabriellefleming83"
+  ]
+ },
+ "why": "Birthday posts the day after May 10 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

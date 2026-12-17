@@ -1,0 +1,71 @@
+{
+ "id": "C215",
+ "kind": "next",
+ "person": "P215",
+ "typed": {
+  "names": [
+   "Gregory Reid",
+   "Gregory Jared Reid"
+  ],
+  "dob": "1968-04-12",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "contact@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/sreid16",
+   "site": "facebook",
+   "handle": "sreid16",
+   "name": "Sasha Reid",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 233,
+   "posts": [
+    {
+     "posted_at": "2025-12-27",
+     "text": "Sunday in Atlanta"
+    },
+    {
+     "posted_at": "2025-12-23",
+     "text": "New spot in Atlanta, would go again"
+    },
+    {
+     "posted_at": "2024-12-16",
+     "text": "New spot in Atlanta, would go again"
+    },
+    {
+     "posted_at": "2024-09-18",
+     "text": "Long week"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/tammie_thomas1989",
+    "https://instagram.example/carl_hogan93",
+    "https://instagram.example/douglas.camacho",
+    "https://instagram.example/harveyb1973",
+    "https://instagram.example/heather.smith",
+    "https://instagram.example/jacobrogers1979"
+   ]
+  }
+ ],
+ "tried": [
+  "Gregory Reid Denver",
+  "contact@mail.example",
+  "Sasha Reid Atlanta"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/sreid16",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

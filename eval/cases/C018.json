@@ -1,0 +1,211 @@
+{
+ "id": "C018",
+ "kind": "match",
+ "person": "P018",
+ "typed": {
+  "names": [
+   "Christine Torres",
+   "Christine Michelle Torres",
+   "Christine Green"
+  ],
+  "dob": "2001-02-11",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "christinetorrespni67@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/christine_torres62",
+   "site": "instagram",
+   "handle": "christine_torres62",
+   "name": "Christine Torres",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 424,
+   "posts": [
+    {
+     "posted_at": "2026-08-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-06-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@ctorres",
+   "site": "tiktok",
+   "handle": "ctorres",
+   "name": "Christine M. Torres",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "February 11",
+   "private": false,
+   "followers": 263,
+   "posts": [
+    {
+     "posted_at": "2026-08-21",
+     "text": "Dinner with Michael Green"
+    },
+    {
+     "posted_at": "2026-05-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-05-20",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-02-11",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael_green",
+    "https://facebook.example/diana_torres1971",
+    "https://facebook.example/kelly_green1993"
+   ]
+  },
+  {
+   "url": "https://facebook.example/diana_torres1971",
+   "site": "facebook",
+   "handle": "diana_torres1971",
+   "name": "Diana Torres",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 465,
+   "posts": [
+    {
+     "posted_at": "2025-09-22",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-06-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-31",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ctorres"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael_green",
+   "site": "facebook",
+   "handle": "michael_green",
+   "name": "Michael Green",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 825,
+   "posts": [
+    {
+     "posted_at": "2026-07-11",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2026-04-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ctorres"
+   ]
+  },
+  {
+   "url": "https://facebook.example/kelly_green1993",
+   "site": "facebook",
+   "handle": "kelly_green1993",
+   "name": "Kelly Green",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 390,
+   "posts": [
+    {
+     "posted_at": "2026-05-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-16",
+     "text": "New spot in Boston, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ctorres"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@ctorres",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@ctorres"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/christine_torres62",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/michael_green",
+   "https://facebook.example/diana_torres1971",
+   "https://facebook.example/kelly_green1993"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "P054",
+ "name": "Cheryl Lambert",
+ "first": "Cheryl",
+ "middle": null,
+ "last": "Lambert",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1968-07-15",
+ "age": 58,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "1165 Torres Place",
+   "city": "New York",
+   "state": "NY",
+   "from": "2025-05-11",
+   "to": null
+  },
+  {
+   "address": "10 Erik Port Road",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "1998-10-23",
+   "to": "2025-05-11"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Linda Lambert",
+   "relation": "mother",
+   "age": 32,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Craig Lambert",
+   "relation": "son",
+   "age": 37,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Steven Lambert",
+   "relation": "spouse",
+   "age": 26,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Louis Lambert",
+   "relation": "brother",
+   "age": 61,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Johnston Studios Inc",
+   "title": "Recruiter",
+   "from": "1982-08-12",
+   "to": "2018-07-13"
+  }
+ ],
+ "emails": [
+  "cheryllamberttgrya@mail.example"
+ ],
+ "phones": [
+  "+14024150162"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

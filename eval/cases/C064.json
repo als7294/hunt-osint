@@ -1,0 +1,223 @@
+{
+ "id": "C064",
+ "kind": "match",
+ "person": "P064",
+ "typed": {
+  "names": [
+   "Rebecca Lopez",
+   "Rebecca Kathleen Lopez",
+   "Rebecca Hall"
+  ],
+  "dob": "1954-10-30",
+  "city": "Fort Worth, TX",
+  "handles": [],
+  "emails": [
+   "rlopezrmot5@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/chall2005",
+   "site": "facebook",
+   "handle": "chall2005",
+   "name": "Chad Hall",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 628,
+   "posts": [
+    {
+     "posted_at": "2026-06-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-28",
+     "text": "New spot in Louisville, would go again"
+    },
+    {
+     "posted_at": "2026-04-07",
+     "text": "New spot in Louisville, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rebeccalopez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/halld",
+   "site": "facebook",
+   "handle": "halld",
+   "name": "Donna Hall",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 285,
+   "posts": [
+    {
+     "posted_at": "2026-04-03",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rebeccalopez"
+   ]
+  },
+  {
+   "url": "https://instagram.example/rebeccalopez",
+   "site": "instagram",
+   "handle": "rebeccalopez",
+   "name": "Rebecca Lopez",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": "October 30",
+   "private": false,
+   "followers": 614,
+   "posts": [
+    {
+     "posted_at": "2026-09-11",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2026-08-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-01",
+     "text": "New spot in Fort Worth, would go again"
+    },
+    {
+     "posted_at": "2026-04-29",
+     "text": "New spot in Fort Worth, would go again"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Dinner with Chad Hall"
+    },
+    {
+     "posted_at": "2025-10-30",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "New spot in Fort Worth, would go again"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/chall2005",
+    "https://facebook.example/halld",
+    "https://facebook.example/lopeze1997"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lopeze1997",
+   "site": "facebook",
+   "handle": "lopeze1997",
+   "name": "Eric Lopez",
+   "bio": "Birmingham, AL",
+   "location": "Birmingham, AL",
+   "birthday": null,
+   "private": false,
+   "followers": 117,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-19",
+     "text": "New spot in Birmingham, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rebeccalopez"
+   ]
+  },
+  {
+   "url": "https://instagram.example/lopezr1984",
+   "site": "instagram",
+   "handle": "lopezr1984",
+   "name": "Rebecca Lopez",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 881,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2026-02-03",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2025-02-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-17",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2024-07-21",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2024-07-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/rebeccalopez",
+ "expect": {
+  "same": [
+   "https://instagram.example/rebeccalopez"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/lopezr1984",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/chall2005",
+   "https://facebook.example/halld",
+   "https://facebook.example/lopeze1997"
+  ]
+ },
+ "why": "one true instagram account; decoys: city"
+}

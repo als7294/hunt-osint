@@ -1,0 +1,55 @@
+{
+ "id": "C155",
+ "kind": "abstain",
+ "person": "P155",
+ "typed": {
+  "names": [
+   "Nicolas Martin",
+   "Nicolas Edward Martin"
+  ],
+  "dob": "1971-07-08",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "nicolasmartinydhfy@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/nicolasmartin",
+   "site": "instagram",
+   "handle": "nicolasmartin",
+   "name": "Nicolas Martin",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 40,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@nicolasmartin1985",
+   "site": "tiktok",
+   "handle": "nicolasmartin1985",
+   "name": "Nicolas Martin",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 0,
+   "posts": [
+    {
+     "posted_at": "2025-05-10",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

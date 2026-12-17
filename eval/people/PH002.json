@@ -1,0 +1,89 @@
+{
+ "id": "PH002",
+ "name": "Michael Brown",
+ "first": "Michael",
+ "middle": "Mark",
+ "last": "Brown",
+ "maiden_name": null,
+ "aliases": [
+  "Michael M Brown"
+ ],
+ "dob": "2007-02-17",
+ "age": 19,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "75457 David Square",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2025-06-04",
+   "to": null
+  },
+  {
+   "address": "78382 Renee Lane",
+   "city": "New York",
+   "state": "NY",
+   "from": "2023-02-24",
+   "to": "2025-06-04"
+  },
+  {
+   "address": "730 Eric Road",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "from": "2020-12-18",
+   "to": "2023-02-24"
+  },
+  {
+   "address": "698 Lori Causeway",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "from": "2018-03-25",
+   "to": "2020-12-18"
+  },
+  {
+   "address": "8084 James Center Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-11-22",
+   "to": "2018-03-25"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Tim Brown",
+   "relation": "daughter",
+   "age": 24,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Joseph Brown",
+   "relation": "cousin",
+   "age": 29,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Keith Brown",
+   "relation": "sister",
+   "age": 66,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Gill, Pennington and Morgan Corp",
+   "title": "Security Guard",
+   "from": "2025-09-18",
+   "to": null
+  }
+ ],
+ "emails": [
+  "mbrownauoo9@mail.example"
+ ],
+ "phones": [
+  "+13239219516"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

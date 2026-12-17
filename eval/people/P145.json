@@ -1,0 +1,94 @@
+{
+ "id": "P145",
+ "name": "Antonio White",
+ "first": "Antonio",
+ "middle": null,
+ "last": "White",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2000-02-15",
+ "age": 26,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "80305 Kristen Summit Road",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2023-04-22",
+   "to": null
+  },
+  {
+   "address": "70638 Werner Corner Road",
+   "city": "Albuquerque",
+   "state": "NM",
+   "from": "2019-08-19",
+   "to": "2023-04-22"
+  },
+  {
+   "address": "126 Daugherty Hill",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2017-11-14",
+   "to": "2019-08-19"
+  },
+  {
+   "address": "82467 Katie Curve",
+   "city": "Little Rock",
+   "state": "AR",
+   "from": "2015-10-20",
+   "to": "2017-11-14"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Danielle White",
+   "relation": "son",
+   "age": 26,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Curtis White",
+   "relation": "father",
+   "age": 48,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Richard White",
+   "relation": "aunt",
+   "age": 36,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Cynthia White",
+   "relation": "sister",
+   "age": 59,
+   "city": "Omaha",
+   "state": "NE"
+  },
+  {
+   "name": "Amber White",
+   "relation": "daughter",
+   "age": 71,
+   "city": "Memphis",
+   "state": "TN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Norton, Barton and Duncan Inc",
+   "title": "Marketing Manager",
+   "from": "2024-03-03",
+   "to": null
+  }
+ ],
+ "emails": [
+  "antoniowhitea7kk3@mail.example"
+ ],
+ "phones": [
+  "+13364953266"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,89 @@
+{
+ "id": "P074",
+ "name": "Tina Smith",
+ "first": "Tina",
+ "middle": "Deborah",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "Tina D Smith"
+ ],
+ "dob": "2005-12-03",
+ "age": 21,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "9319 Glass Isle",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2021-01-24",
+   "to": null
+  },
+  {
+   "address": "55226 Michael Dam",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2018-04-26",
+   "to": "2021-01-24"
+  },
+  {
+   "address": "2297 Jon Street",
+   "city": "Albuquerque",
+   "state": "NM",
+   "from": "2016-02-04",
+   "to": "2018-04-26"
+  },
+  {
+   "address": "27037 Glenn Square",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2012-01-07",
+   "to": "2016-02-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Quinn Smith",
+   "relation": "cousin",
+   "age": 61,
+   "city": "Bridgeport",
+   "state": "CT"
+  },
+  {
+   "name": "Christina Smith",
+   "relation": "daughter",
+   "age": 52,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Neil Smith",
+   "relation": "aunt",
+   "age": 24,
+   "city": "Charlotte",
+   "state": "NC"
+  },
+  {
+   "name": "James Smith",
+   "relation": "son",
+   "age": 28,
+   "city": "Indianapolis",
+   "state": "IN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Wilson and Sons LLC",
+   "title": "Cleaner",
+   "from": "2025-03-19",
+   "to": null
+  }
+ ],
+ "emails": [
+  "tina.smithpslp0@mail.example"
+ ],
+ "phones": [
+  "+14135975321"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

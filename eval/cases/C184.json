@@ -1,0 +1,70 @@
+{
+ "id": "C184",
+ "kind": "next",
+ "person": "P184",
+ "typed": {
+  "names": [
+   "Joseph Valencia"
+  ],
+  "dob": "2006-05-07",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "home@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/valenciat1972",
+   "site": "facebook",
+   "handle": "valenciat1972",
+   "name": "Traci Valencia",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 879,
+   "posts": [
+    {
+     "posted_at": "2026-08-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-24",
+     "text": "Sunday in Milwaukee"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/dorian.morales48",
+    "https://instagram.example/codydavis",
+    "https://instagram.example/jacobhanson17",
+    "https://instagram.example/cherylfrank",
+    "https://instagram.example/kevin_cook",
+    "https://instagram.example/monica.turner73"
+   ]
+  }
+ ],
+ "tried": [
+  "Joseph Valencia Charlotte",
+  "home@mail.example",
+  "Traci Valencia Milwaukee"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/valenciat1972",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

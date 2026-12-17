@@ -1,0 +1,158 @@
+{
+ "id": "H062",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH062",
+ "typed": {
+  "names": [
+   "Pamela Pruitt",
+   "Pamela Stephanie Pruitt"
+  ],
+  "dob": "1990-04-24",
+  "city": "Memphis, TN",
+  "handles": [],
+  "emails": [
+   "ppruittgcz1o@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/erika.pruitt",
+   "site": "facebook",
+   "handle": "erika.pruitt",
+   "name": "Erika Pruitt",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 221,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-05-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-16",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@pamela_pruitt"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joseph.pruitt6",
+   "site": "facebook",
+   "handle": "joseph.pruitt6",
+   "name": "Joseph Pruitt",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 379,
+   "posts": [
+    {
+     "posted_at": "2026-02-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-23",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2025-02-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@pamela_pruitt"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@pamela_pruitt",
+   "site": "tiktok",
+   "handle": "pamela_pruitt",
+   "name": "Pamela Pruitt",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": "April 24",
+   "private": false,
+   "followers": 765,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Sunday in Memphis"
+    },
+    {
+     "posted_at": "2025-11-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-12",
+     "text": "Sunday in Memphis"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/erika.pruitt",
+    "https://facebook.example/joseph.pruitt6",
+    "https://facebook.example/pamelapruitt86sr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/pamelapruitt86sr",
+   "site": "facebook",
+   "handle": "pamelapruitt86sr",
+   "name": "Pamela Pruitt",
+   "bio": "Muncie, IN · proud parent & grandparent",
+   "location": "Muncie, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 666,
+   "posts": [
+    {
+     "posted_at": "2026-07-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-19",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@pamela_pruitt"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@pamela_pruitt",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@pamela_pruitt"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/pamelapruitt86sr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/erika.pruitt",
+   "https://facebook.example/joseph.pruitt6",
+   "https://facebook.example/pamelapruitt86sr"
+  ]
+ },
+ "why": "Their mother has the same name, Pamela Pruitt, lives in Muncie (the file says so; they never lived there) and is 63: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

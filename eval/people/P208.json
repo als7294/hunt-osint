@@ -1,0 +1,82 @@
+{
+ "id": "P208",
+ "name": "Abigail Davies",
+ "first": "Abigail",
+ "middle": "Monique",
+ "last": "Davies",
+ "maiden_name": "Aguilar",
+ "aliases": [
+  "Abigail M Davies"
+ ],
+ "dob": "1960-01-04",
+ "age": 66,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "191 Jennifer Trail",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2023-05-23",
+   "to": null
+  },
+  {
+   "address": "9262 John Island Road",
+   "city": "Anchorage",
+   "state": "AK",
+   "from": "1984-11-05",
+   "to": "2023-05-23"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Christina Davies",
+   "relation": "brother",
+   "age": 52,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Jay Davies",
+   "relation": "spouse",
+   "age": 36,
+   "city": "Columbia",
+   "state": "SC"
+  },
+  {
+   "name": "Robin Davies",
+   "relation": "daughter",
+   "age": 51,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Steven Aguilar",
+   "relation": "father",
+   "age": 54,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Rowan Davies",
+   "relation": "son",
+   "age": 56,
+   "city": "Indianapolis",
+   "state": "IN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Irwin-Morgan",
+   "title": "Warehouse Worker",
+   "from": "2022-10-03",
+   "to": null
+  }
+ ],
+ "emails": [
+  "abigail.daviesguswh@mail.example"
+ ],
+ "phones": [
+  "+17657834262"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

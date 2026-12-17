@@ -1,0 +1,79 @@
+{
+ "id": "P017",
+ "name": "Annette Foster",
+ "first": "Annette",
+ "middle": "Christina",
+ "last": "Foster",
+ "maiden_name": null,
+ "aliases": [
+  "Annette C Foster"
+ ],
+ "dob": "1972-09-18",
+ "age": 54,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "740 Cummings Harbor",
+   "city": "Austin",
+   "state": "TX",
+   "from": "2011-04-08",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Traci Foster",
+   "relation": "brother",
+   "age": 50,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Christopher Foster",
+   "relation": "cousin",
+   "age": 49,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Ruth Foster",
+   "relation": "son",
+   "age": 71,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Gay, Long and Cohen Inc",
+   "title": "Customer Service Representative",
+   "from": "2021-07-07",
+   "to": null
+  },
+  {
+   "name": "Davis-Hancock Trading Inc",
+   "title": "Hotel Desk Clerk",
+   "from": "1990-10-05",
+   "to": "1997-11-23"
+  },
+  {
+   "name": "Jimenez, Mejia and Johnson Markets Corp",
+   "title": "Hotel Desk Clerk",
+   "from": "1997-11-23",
+   "to": "2004-04-11"
+  },
+  {
+   "name": "Olson, Sanders and Sims Trading LLC",
+   "title": "Hotel Desk Clerk",
+   "from": "2004-04-11",
+   "to": "2021-07-07"
+  }
+ ],
+ "emails": [
+  "afostersfwh4@mail.example"
+ ],
+ "phones": [
+  "+15028403337"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

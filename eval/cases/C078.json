@@ -1,0 +1,272 @@
+{
+ "id": "C078",
+ "kind": "match",
+ "person": "P078",
+ "typed": {
+  "names": [
+   "Brittney Lozano",
+   "Brittney Hernandez"
+  ],
+  "dob": "2001-05-30",
+  "city": "Boston, MA",
+  "handles": [],
+  "emails": [
+   "blozanoenzgc@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/brittney_lozano",
+   "site": "facebook",
+   "handle": "brittney_lozano",
+   "name": "Brittney Lozano",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": "June 28",
+   "private": false,
+   "followers": 741,
+   "posts": [
+    {
+     "posted_at": "2026-08-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-11",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2024-06-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/brittney_lozano55",
+   "site": "facebook",
+   "handle": "brittney_lozano55",
+   "name": "Brittney Lozano",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 332,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-24",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/christopher_lozano1967",
+   "site": "facebook",
+   "handle": "christopher_lozano1967",
+   "name": "Christopher Lozano",
+   "bio": "Honolulu, HI",
+   "location": "Honolulu, HI",
+   "birthday": null,
+   "private": false,
+   "followers": 455,
+   "posts": [
+    {
+     "posted_at": "2026-09-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-24",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@brittney_lozano1990"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christopher.lozano53",
+   "site": "facebook",
+   "handle": "christopher.lozano53",
+   "name": "Christopher Lozano",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 751,
+   "posts": [
+    {
+     "posted_at": "2025-11-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-02",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@brittney_lozano1990"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@brittney_lozano1990",
+   "site": "tiktok",
+   "handle": "brittney_lozano1990",
+   "name": "Brittney Lozano",
+   "bio": "Family first · Boston",
+   "location": "Boston, MA",
+   "birthday": "May 30",
+   "private": false,
+   "followers": 173,
+   "posts": [
+    {
+     "posted_at": "2026-09-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-08-07",
+     "text": "Dinner with Daniel Lozano"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-08",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-05-30",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lozanod",
+    "https://facebook.example/christopher_lozano1967",
+    "https://facebook.example/christopher.lozano53"
+   ]
+  },
+  {
+   "url": "https://x.example/brittneylozano1985",
+   "site": "x",
+   "handle": "brittneylozano1985",
+   "name": "Brittney Lozano",
+   "bio": "16 y/o · Boston",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 271,
+   "posts": [
+    {
+     "posted_at": "2026-03-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-11",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2024-08-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-21",
+     "text": "New spot in Boston, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/lozanod",
+   "site": "facebook",
+   "handle": "lozanod",
+   "name": "Daniel Lozano",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 679,
+   "posts": [
+    {
+     "posted_at": "2026-09-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-10-07",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@brittney_lozano1990"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@brittney_lozano1990",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@brittney_lozano1990"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/brittney_lozano",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://x.example/brittneylozano1985",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [
+   "https://facebook.example/brittney_lozano55"
+  ],
+  "relatives": [
+   "https://facebook.example/lozanod",
+   "https://facebook.example/christopher_lozano1967",
+   "https://facebook.example/christopher.lozano53"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, age, relative"
+}

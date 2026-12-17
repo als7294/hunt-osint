@@ -1,0 +1,28 @@
+{
+ "id": "C198",
+ "kind": "next",
+ "person": "P198",
+ "typed": {
+  "names": [
+   "Lori Owens",
+   "Lori Gray"
+  ],
+  "dob": "2002-01-28",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "lori.owensiow1m@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Lori Owens Charlotte",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

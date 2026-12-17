@@ -1,0 +1,28 @@
+{
+ "id": "C182",
+ "kind": "next",
+ "person": "P182",
+ "typed": {
+  "names": [
+   "John Greer",
+   "John Matthew Greer"
+  ],
+  "dob": "1999-07-09",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "johngreerb8g19@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "John Greer New York",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

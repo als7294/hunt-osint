@@ -1,0 +1,240 @@
+{
+ "id": "C081",
+ "kind": "match",
+ "person": "P081",
+ "typed": {
+  "names": [
+   "Steven Mendoza",
+   "Steven Joshua Mendoza"
+  ],
+  "dob": "1958-01-03",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "stevenmendozawbqil@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/meghan_mendoza88",
+   "site": "facebook",
+   "handle": "meghan_mendoza88",
+   "name": "Meghan Mendoza",
+   "bio": "Portland, ME",
+   "location": "Portland, ME",
+   "birthday": null,
+   "private": false,
+   "followers": 388,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-16",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@steven_mendoza"
+   ]
+  },
+  {
+   "url": "https://facebook.example/leemendoza62",
+   "site": "facebook",
+   "handle": "leemendoza62",
+   "name": "Lee Mendoza",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 653,
+   "posts": [
+    {
+     "posted_at": "2026-02-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-11",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2025-04-12",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@steven_mendoza"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@steven_mendoza",
+   "site": "tiktok",
+   "handle": "steven_mendoza",
+   "name": "Steven Mendoza",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "January 3",
+   "private": false,
+   "followers": 162,
+   "posts": [
+    {
+     "posted_at": "2026-10-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-09",
+     "text": "Dinner with Lee Mendoza"
+    },
+    {
+     "posted_at": "2026-01-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-16",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-01-03",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-12-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-01-03",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/leemendoza62",
+    "https://facebook.example/meghan_mendoza88",
+    "https://facebook.example/melissa_mendoza2002"
+   ]
+  },
+  {
+   "url": "https://facebook.example/melissa_mendoza2002",
+   "site": "facebook",
+   "handle": "melissa_mendoza2002",
+   "name": "Melissa Mendoza",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 557,
+   "posts": [
+    {
+     "posted_at": "2026-02-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-31",
+     "text": "New spot in Columbus, would go again"
+    },
+    {
+     "posted_at": "2025-03-08",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@steven_mendoza"
+   ]
+  },
+  {
+   "url": "https://x.example/stevenmendoza1991",
+   "site": "x",
+   "handle": "stevenmendoza1991",
+   "name": "Steven Alice Mendoza",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 633,
+   "posts": [
+    {
+     "posted_at": "2025-04-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-05",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/smendoza1971",
+   "site": "instagram",
+   "handle": "smendoza1971",
+   "name": "Steven Mendoza",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 577,
+   "posts": [
+    {
+     "posted_at": "2026-10-24",
+     "text": "New spot in Minneapolis, would go again"
+    },
+    {
+     "posted_at": "2026-02-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-14",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@steven_mendoza",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@steven_mendoza"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/stevenmendoza1991",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://instagram.example/smendoza1971",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/leemendoza62",
+   "https://facebook.example/meghan_mendoza88",
+   "https://facebook.example/melissa_mendoza2002"
+  ]
+ },
+ "why": "one true tiktok account; decoys: middle_name, city"
+}

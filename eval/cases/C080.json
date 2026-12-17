@@ -1,0 +1,198 @@
+{
+ "id": "C080",
+ "kind": "match",
+ "person": "P080",
+ "typed": {
+  "names": [
+   "Dakota Dixon",
+   "Dakota Riley Dixon"
+  ],
+  "dob": "1999-11-05",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "dakotadixonz45ti@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/dakota.dixon8",
+   "site": "instagram",
+   "handle": "dakota.dixon8",
+   "name": "Dakota Alan Dixon",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 559,
+   "posts": [
+    {
+     "posted_at": "2025-01-23",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2024-11-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-24",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/kdixon1985",
+   "site": "facebook",
+   "handle": "kdixon1985",
+   "name": "Kristen Dixon",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 41,
+   "posts": [
+    {
+     "posted_at": "2026-09-26",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-08-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/dakota.dixon"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mdixon",
+   "site": "facebook",
+   "handle": "mdixon",
+   "name": "Matthew Dixon",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 803,
+   "posts": [
+    {
+     "posted_at": "2026-02-20",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-09-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-13",
+     "text": "New spot in Chicago, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/dakota.dixon"
+   ]
+  },
+  {
+   "url": "https://instagram.example/dakota.dixon",
+   "site": "instagram",
+   "handle": "dakota.dixon",
+   "name": "Dakota R. Dixon",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "November 5",
+   "private": false,
+   "followers": 499,
+   "posts": [
+    {
+     "posted_at": "2026-10-24",
+     "text": "Dinner with Matthew Dixon"
+    },
+    {
+     "posted_at": "2026-03-25",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-01-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-11-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-05",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mdixon",
+    "https://facebook.example/kdixon1985",
+    "https://facebook.example/rdixon1968"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rdixon1968",
+   "site": "facebook",
+   "handle": "rdixon1968",
+   "name": "Richard Dixon",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 408,
+   "posts": [
+    {
+     "posted_at": "2026-01-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-06",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/dakota.dixon"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/dakota.dixon",
+ "expect": {
+  "same": [
+   "https://instagram.example/dakota.dixon"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/dakota.dixon8",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mdixon",
+   "https://facebook.example/kdixon1985",
+   "https://facebook.example/rdixon1968"
+  ]
+ },
+ "why": "one true instagram account; decoys: middle_name"
+}

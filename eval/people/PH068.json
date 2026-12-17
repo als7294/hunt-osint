@@ -1,0 +1,68 @@
+{
+ "id": "PH068",
+ "name": "Craig Perkins",
+ "first": "Craig",
+ "middle": "Garrett",
+ "last": "Perkins",
+ "maiden_name": null,
+ "aliases": [
+  "Craig G Perkins"
+ ],
+ "dob": "1995-03-23",
+ "age": 31,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "902 Shirley Way",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2009-09-18",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Craig Perkins",
+   "relation": "father",
+   "age": 56,
+   "city": "Reno",
+   "state": "NV"
+  },
+  {
+   "name": "Lori Perkins",
+   "relation": "mother",
+   "age": 57,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Beth Perkins",
+   "relation": "spouse",
+   "age": 65,
+   "city": "Cheyenne",
+   "state": "WY"
+  },
+  {
+   "name": "Lisa Perkins",
+   "relation": "cousin",
+   "age": 42,
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Espinoza, Wilson and Johnson Retail Inc",
+   "title": "Customer Service Representative",
+   "from": "1996-11-14",
+   "to": "2019-10-24"
+  }
+ ],
+ "emails": [
+  "craigperkinsko3ok@mail.example"
+ ],
+ "phones": [
+  "+12108445454"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

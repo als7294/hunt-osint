@@ -1,0 +1,171 @@
+{
+ "id": "C232",
+ "kind": "note",
+ "person": "P232",
+ "typed": {
+  "names": [
+   "Timothy Meyer",
+   "Timothy Nathan Meyer"
+  ],
+  "dob": "1953-06-23",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "timothymeyers30fj@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/timothy.meyer",
+   "site": "instagram",
+   "handle": "timothy.meyer",
+   "name": "Timothy Meyer",
+   "bio": "Family first · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": "June 23",
+   "private": false,
+   "followers": 492,
+   "posts": [
+    {
+     "posted_at": "2026-10-18",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2026-01-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "Dinner with Jennifer Meyer"
+    },
+    {
+     "posted_at": "2025-06-23",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-04-24",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-06-23",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jennifer.meyer2000",
+    "https://facebook.example/smeyer1991",
+    "https://facebook.example/rebecca.meyer48"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jennifer.meyer2000",
+   "site": "facebook",
+   "handle": "jennifer.meyer2000",
+   "name": "Jennifer Meyer",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 532,
+   "posts": [
+    {
+     "posted_at": "2026-02-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2025-01-01",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/timothy.meyer"
+   ]
+  },
+  {
+   "url": "https://facebook.example/smeyer1991",
+   "site": "facebook",
+   "handle": "smeyer1991",
+   "name": "Sarah Meyer",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 448,
+   "posts": [
+    {
+     "posted_at": "2026-06-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/timothy.meyer"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rebecca.meyer48",
+   "site": "facebook",
+   "handle": "rebecca.meyer48",
+   "name": "Rebecca Meyer",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 783,
+   "posts": [
+    {
+     "posted_at": "2026-03-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/timothy.meyer"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/timothy.meyer"
+ ],
+ "target": "https://instagram.example/timothy.meyer",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

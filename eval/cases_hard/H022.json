@@ -1,0 +1,155 @@
+{
+ "id": "H022",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH022",
+ "typed": {
+  "names": [
+   "Rachel Christian",
+   "Rachel Monica Christian",
+   "Rachel Okafor"
+  ],
+  "dob": "1991-01-17",
+  "city": "Denver, CO",
+  "handles": [],
+  "emails": [
+   "rachelchristianf4a2q@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/walterokafor28",
+   "site": "facebook",
+   "handle": "walterokafor28",
+   "name": "Walter Okafor",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 262,
+   "posts": [
+    {
+     "posted_at": "2025-05-23",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-14",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchristian"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jaredokafor54",
+   "site": "facebook",
+   "handle": "jaredokafor54",
+   "name": "Jared Okafor",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 248,
+   "posts": [
+    {
+     "posted_at": "2026-09-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-14",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2025-10-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/rchristian"
+   ]
+  },
+  {
+   "url": "https://instagram.example/rchristian",
+   "site": "instagram",
+   "handle": "rchristian",
+   "name": "Rachel Okafor",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": "January 17",
+   "private": false,
+   "followers": 246,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-06-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/walterokafor28",
+    "https://facebook.example/jaredokafor54"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rachel_christian44",
+   "site": "facebook",
+   "handle": "rachel_christian44",
+   "name": "Rachel Christian",
+   "bio": "Muncie, IN",
+   "location": "Muncie, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 106,
+   "posts": [
+    {
+     "posted_at": "2026-05-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/rchristian",
+ "expect": {
+  "same": [
+   "https://instagram.example/rchristian"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/rachel_christian44",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/walterokafor28",
+   "https://facebook.example/jaredokafor54"
+  ]
+ },
+ "why": "Her account under her maiden name Okafor, her mother's side among its friends and her birthday on it: same. 'Rachel Christian' in Muncie, never lived there: not same (city)."
+}

@@ -1,0 +1,93 @@
+{
+ "id": "P163",
+ "name": "Steven Wright",
+ "first": "Steven",
+ "middle": "Jerry",
+ "last": "Wright",
+ "maiden_name": null,
+ "aliases": [
+  "Steven J Wright"
+ ],
+ "dob": "1984-05-08",
+ "age": 42,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "1815 Michael Causeway",
+   "city": "Philadelphia",
+   "state": "PA",
+   "from": "2012-06-18",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Diane Wright",
+   "relation": "son",
+   "age": 44,
+   "city": "Albuquerque",
+   "state": "NM"
+  },
+  {
+   "name": "Nicholas Wright",
+   "relation": "cousin",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Tina Wright",
+   "relation": "aunt",
+   "age": 71,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Ruth Wright",
+   "relation": "daughter",
+   "age": 71,
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "name": "Jessica Wright",
+   "relation": "spouse",
+   "age": 60,
+   "city": "Chicago",
+   "state": "IL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Case-Clements",
+   "title": "Executive Assistant",
+   "from": "2015-11-06",
+   "to": null
+  },
+  {
+   "name": "Mack, Swanson and Roberts Civic Services Inc",
+   "title": "Accountant",
+   "from": "2009-07-11",
+   "to": "2010-10-28"
+  },
+  {
+   "name": "Alvarado-Dawson Banking LLC",
+   "title": "HR Specialist",
+   "from": "2010-10-28",
+   "to": "2011-04-02"
+  },
+  {
+   "name": "Cline-Flores Capital LLC",
+   "title": "Bookkeeper",
+   "from": "2011-04-02",
+   "to": "2015-11-06"
+  }
+ ],
+ "emails": [
+  "stevenwrightc47ym@mail.example"
+ ],
+ "phones": [
+  "+19066227369"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

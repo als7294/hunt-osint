@@ -1,0 +1,182 @@
+{
+ "id": "H031",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH031",
+ "typed": {
+  "names": [
+   "Ashley Walton",
+   "Ashley Lisa Walton",
+   "Ashley Porter"
+  ],
+  "dob": "1979-01-26",
+  "city": "Little Rock, AR",
+  "handles": [],
+  "emails": [
+   "awaltonkgfvd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/ashley_walton",
+   "site": "instagram",
+   "handle": "ashley_walton",
+   "name": "Ashley Walton",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": "January 26",
+   "private": false,
+   "followers": 489,
+   "posts": [
+    {
+     "posted_at": "2026-07-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ericporter",
+    "https://facebook.example/christopher.porter39",
+    "https://facebook.example/raymond.walton96"
+   ]
+  },
+  {
+   "url": "https://x.example/awalton",
+   "site": "x",
+   "handle": "awalton",
+   "name": "Ashley Walton",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 714,
+   "posts": [
+    {
+     "posted_at": "2025-08-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ericporter",
+   "site": "facebook",
+   "handle": "ericporter",
+   "name": "Eric Porter",
+   "bio": "Burlington, VT",
+   "location": "Burlington, VT",
+   "birthday": null,
+   "private": false,
+   "followers": 838,
+   "posts": [
+    {
+     "posted_at": "2026-03-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/ashley_walton"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christopher.porter39",
+   "site": "facebook",
+   "handle": "christopher.porter39",
+   "name": "Christopher Porter",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 756,
+   "posts": [
+    {
+     "posted_at": "2026-01-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-24",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-11-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/ashley_walton"
+   ]
+  },
+  {
+   "url": "https://facebook.example/raymond.walton96",
+   "site": "facebook",
+   "handle": "raymond.walton96",
+   "name": "Raymond Walton",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 329,
+   "posts": [
+    {
+     "posted_at": "2026-07-31",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-29",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/ashley_walton"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/ashley_walton",
+ "expect": {
+  "same": [
+   "https://instagram.example/ashley_walton"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/awalton"
+  ],
+  "relatives": [
+   "https://facebook.example/ericporter",
+   "https://facebook.example/christopher.porter39",
+   "https://facebook.example/raymond.walton96"
+  ]
+ },
+ "why": "The true account's bio still says Columbus, where they lived until 2021-05-08: a city from their history, with relatives among its friends: same. 'Ashley Walton' in Phoenix (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

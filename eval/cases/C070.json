@@ -1,0 +1,295 @@
+{
+ "id": "C070",
+ "kind": "match",
+ "person": "P070",
+ "typed": {
+  "names": [
+   "Natalie Blair",
+   "Natalie Lena Blair",
+   "Natalie Small"
+  ],
+  "dob": "1952-12-01",
+  "city": "Tampa, FL",
+  "handles": [],
+  "emails": [
+   "natalie.blairay8yn@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/carol_blair",
+   "site": "facebook",
+   "handle": "carol_blair",
+   "name": "Carol Blair",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 665,
+   "posts": [
+    {
+     "posted_at": "2026-08-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-30",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@blairn"
+   ]
+  },
+  {
+   "url": "https://facebook.example/smallm",
+   "site": "facebook",
+   "handle": "smallm",
+   "name": "Meghan Small",
+   "bio": "Portland, ME",
+   "location": "Portland, ME",
+   "birthday": null,
+   "private": false,
+   "followers": 688,
+   "posts": [
+    {
+     "posted_at": "2025-06-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-02",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2024-09-07",
+     "text": "Sunday in Portland"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@blairn"
+   ]
+  },
+  {
+   "url": "https://facebook.example/natalieblair",
+   "site": "facebook",
+   "handle": "natalieblair",
+   "name": "Natalie Blair",
+   "bio": "50 y/o · Tampa",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 704,
+   "posts": [
+    {
+     "posted_at": "2026-04-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-11-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-07",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2024-07-05",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@blairn",
+   "site": "tiktok",
+   "handle": "blairn",
+   "name": "Natalie Blair",
+   "bio": "Family first · Tampa",
+   "location": "Tampa, FL",
+   "birthday": "December 1",
+   "private": false,
+   "followers": 554,
+   "posts": [
+    {
+     "posted_at": "2026-10-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-09-26",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2026-05-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2025-11-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "Dinner with Meghan Small"
+    },
+    {
+     "posted_at": "2024-12-01",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-10-04",
+     "text": "New spot in Tampa, would go again"
+    },
+    {
+     "posted_at": "2024-07-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/smallm",
+    "https://facebook.example/mary_blair96",
+    "https://facebook.example/carol_blair"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mary_blair96",
+   "site": "facebook",
+   "handle": "mary_blair96",
+   "name": "Mary Blair",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 401,
+   "posts": [
+    {
+     "posted_at": "2026-03-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@blairn"
+   ]
+  },
+  {
+   "url": "https://facebook.example/blairn2004",
+   "site": "facebook",
+   "handle": "blairn2004",
+   "name": "Natalie Blair",
+   "bio": "Wichita, KS",
+   "location": "Wichita, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 637,
+   "posts": [
+    {
+     "posted_at": "2026-06-15",
+     "text": "Sunday in Wichita"
+    },
+    {
+     "posted_at": "2025-12-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-04",
+     "text": "Sunday in Wichita"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@natalie.blair2002",
+   "site": "tiktok",
+   "handle": "natalie.blair2002",
+   "name": "Natalie Alan Blair",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 763,
+   "posts": [
+    {
+     "posted_at": "2026-08-20",
+     "text": "New spot in Tampa, would go again"
+    },
+    {
+     "posted_at": "2025-12-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-22",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@blairn",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@blairn"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/natalieblair",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://facebook.example/blairn2004",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://tiktok.example/@natalie.blair2002",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/smallm",
+   "https://facebook.example/mary_blair96",
+   "https://facebook.example/carol_blair"
+  ]
+ },
+ "why": "one true tiktok account; decoys: age, city, middle_name"
+}

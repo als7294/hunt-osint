@@ -1,0 +1,89 @@
+{
+ "id": "PH099",
+ "name": "Kristen Mcdonald",
+ "first": "Kristen",
+ "middle": "Michelle",
+ "last": "Mcdonald",
+ "maiden_name": null,
+ "aliases": [
+  "Kristen M Mcdonald"
+ ],
+ "dob": "2004-11-30",
+ "age": 22,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "10394 Davies Village Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2024-06-12",
+   "to": null
+  },
+  {
+   "address": "7753 Ashley Lock Road",
+   "city": "New Orleans",
+   "state": "LA",
+   "from": "2021-05-11",
+   "to": "2024-06-12"
+  },
+  {
+   "address": "4771 Griffin Pike",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "2018-04-13",
+   "to": "2021-05-11"
+  },
+  {
+   "address": "1664 Trevor Spur Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-05-07",
+   "to": "2018-04-13"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Stephen Mcdonald",
+   "relation": "spouse",
+   "age": 73,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Justin Mcdonald",
+   "relation": "daughter",
+   "age": 58,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Dawn Mcdonald",
+   "relation": "father",
+   "age": 21,
+   "city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "name": "Julie Mcdonald",
+   "relation": "sister",
+   "age": 38,
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Murphy, Barrera and Clark Corp",
+   "title": "Bus Driver",
+   "from": "2022-12-11",
+   "to": null
+  }
+ ],
+ "emails": [
+  "kmcdonaldevm9j@mail.example"
+ ],
+ "phones": [
+  "+17162499693"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

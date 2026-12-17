@@ -1,0 +1,180 @@
+{
+ "id": "H039",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH039",
+ "typed": {
+  "names": [
+   "David Russell"
+  ],
+  "dob": "1994-01-19",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "david.russellz99db@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/amy.russell33",
+   "site": "facebook",
+   "handle": "amy.russell33",
+   "name": "Amy Russell",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 394,
+   "posts": [
+    {
+     "posted_at": "2026-10-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-09-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidrussell"
+   ]
+  },
+  {
+   "url": "https://facebook.example/krussell38",
+   "site": "facebook",
+   "handle": "krussell38",
+   "name": "Kelly Russell",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 652,
+   "posts": [
+    {
+     "posted_at": "2026-11-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-06",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidrussell"
+   ]
+  },
+  {
+   "url": "https://facebook.example/davidrussell7",
+   "site": "facebook",
+   "handle": "davidrussell7",
+   "name": "David Russell",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 51,
+   "posts": [
+    {
+     "posted_at": "2026-04-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-06",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/davidrussell",
+   "site": "facebook",
+   "handle": "davidrussell",
+   "name": "David Russell",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": "January 19",
+   "private": false,
+   "followers": 850,
+   "posts": [
+    {
+     "posted_at": "2026-11-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nicole.russell89",
+    "https://facebook.example/krussell38",
+    "https://facebook.example/amy.russell33"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicole.russell89",
+   "site": "facebook",
+   "handle": "nicole.russell89",
+   "name": "Nicole Russell",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 535,
+   "posts": [
+    {
+     "posted_at": "2026-02-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-24",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/davidrussell"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/davidrussell",
+ "expect": {
+  "same": [
+   "https://facebook.example/davidrussell"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/davidrussell7"
+  ],
+  "relatives": [
+   "https://facebook.example/nicole.russell89",
+   "https://facebook.example/krussell38",
+   "https://facebook.example/amy.russell33"
+  ]
+ },
+ "why": "The true account's bio still says Charlotte, where they lived until 2015-04-10: a city from their history, with relatives among its friends: same. 'David Russell' in New York (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

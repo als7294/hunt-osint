@@ -1,0 +1,210 @@
+{
+ "id": "C108",
+ "kind": "match",
+ "person": "P108",
+ "typed": {
+  "names": [
+   "Keith Arnold",
+   "Keith Mitchell Arnold"
+  ],
+  "dob": "1986-04-16",
+  "city": "Bridgeport, CT",
+  "handles": [],
+  "emails": [
+   "keitharnoldz6p3w@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/arnoldk2002",
+   "site": "instagram",
+   "handle": "arnoldk2002",
+   "name": "Keith Arnold",
+   "bio": "Detroit, MI",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 326,
+   "posts": [
+    {
+     "posted_at": "2026-06-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-11-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/erika.arnold73",
+   "site": "facebook",
+   "handle": "erika.arnold73",
+   "name": "Erika Arnold",
+   "bio": "Bridgeport, CT",
+   "location": "Bridgeport, CT",
+   "birthday": null,
+   "private": false,
+   "followers": 795,
+   "posts": [
+    {
+     "posted_at": "2026-09-19",
+     "text": "Sunday in Bridgeport"
+    },
+    {
+     "posted_at": "2025-09-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-03",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/keith.arnold75"
+   ]
+  },
+  {
+   "url": "https://facebook.example/robin.arnold1985",
+   "site": "facebook",
+   "handle": "robin.arnold1985",
+   "name": "Robin Arnold",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 247,
+   "posts": [
+    {
+     "posted_at": "2026-10-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/keith.arnold75"
+   ]
+  },
+  {
+   "url": "https://facebook.example/keith.arnold75",
+   "site": "facebook",
+   "handle": "keith.arnold75",
+   "name": "Keith Arnold",
+   "bio": "Bridgeport | Cunningham, Anderson and Stewart",
+   "location": "Bridgeport, CT",
+   "birthday": "April 16",
+   "private": false,
+   "followers": 60,
+   "posts": [
+    {
+     "posted_at": "2025-09-29",
+     "text": "Sunday in Bridgeport"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "Dinner with Robin Arnold"
+    },
+    {
+     "posted_at": "2025-04-16",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-16",
+     "text": "New spot in Bridgeport, would go again"
+    },
+    {
+     "posted_at": "2024-08-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-04-16",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/robin.arnold1985",
+    "https://facebook.example/arnoldj2000",
+    "https://facebook.example/erika.arnold73"
+   ]
+  },
+  {
+   "url": "https://facebook.example/arnoldj2000",
+   "site": "facebook",
+   "handle": "arnoldj2000",
+   "name": "Julie Arnold",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 313,
+   "posts": [
+    {
+     "posted_at": "2025-11-06",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-04-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/keith.arnold75"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/keith.arnold75",
+ "expect": {
+  "same": [
+   "https://facebook.example/keith.arnold75"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/arnoldk2002",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/robin.arnold1985",
+   "https://facebook.example/arnoldj2000",
+   "https://facebook.example/erika.arnold73"
+  ]
+ },
+ "why": "one true facebook account; decoys: city"
+}

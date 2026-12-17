@@ -1,0 +1,214 @@
+{
+ "id": "C079",
+ "kind": "match",
+ "person": "P079",
+ "typed": {
+  "names": [
+   "Leonard Morris",
+   "Leonard Steven Morris"
+  ],
+  "dob": "1949-01-22",
+  "city": "New Orleans, LA",
+  "handles": [],
+  "emails": [
+   "leonardmorrisbvk5f@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/hmorris69",
+   "site": "facebook",
+   "handle": "hmorris69",
+   "name": "Hannah Morris",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 410,
+   "posts": [
+    {
+     "posted_at": "2026-07-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-14",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@morrisl1969"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@morrisl1969",
+   "site": "tiktok",
+   "handle": "morrisl1969",
+   "name": "Leonard Morris",
+   "bio": "New Orleans | Bryant, Hines and Mcclain Public Works Inc",
+   "location": "New Orleans, LA",
+   "birthday": "January 22",
+   "private": false,
+   "followers": 499,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2026-07-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Dinner with Hannah Morris"
+    },
+    {
+     "posted_at": "2026-01-27",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-22",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-10-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-06-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-01-22",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/hmorris69",
+    "https://facebook.example/amandamorris",
+    "https://facebook.example/morrisj93"
+   ]
+  },
+  {
+   "url": "https://x.example/leonard_morris90",
+   "site": "x",
+   "handle": "leonard_morris90",
+   "name": "Leonard Morris",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": "February 22",
+   "private": false,
+   "followers": 403,
+   "posts": [
+    {
+     "posted_at": "2026-07-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-26",
+     "text": "Sunday in New Orleans"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-02-22",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/amandamorris",
+   "site": "facebook",
+   "handle": "amandamorris",
+   "name": "Amanda Morris",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 676,
+   "posts": [
+    {
+     "posted_at": "2026-05-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-13",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2025-07-31",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@morrisl1969"
+   ]
+  },
+  {
+   "url": "https://facebook.example/morrisj93",
+   "site": "facebook",
+   "handle": "morrisj93",
+   "name": "Jamie Morris",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 501,
+   "posts": [
+    {
+     "posted_at": "2025-07-20",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@morrisl1969"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@morrisl1969",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@morrisl1969"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/leonard_morris90",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/hmorris69",
+   "https://facebook.example/amandamorris",
+   "https://facebook.example/morrisj93"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday"
+}

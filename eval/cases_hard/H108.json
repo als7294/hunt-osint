@@ -1,0 +1,184 @@
+{
+ "id": "H108",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH108",
+ "typed": {
+  "names": [
+   "John Tucker",
+   "John Kyle Tucker"
+  ],
+  "dob": "1951-10-13",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "john.tuckern17e3@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/john.tucker25",
+   "site": "instagram",
+   "handle": "john.tucker25",
+   "name": "John K. Tucker",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "October 13",
+   "private": false,
+   "followers": 723,
+   "posts": [
+    {
+     "posted_at": "2026-06-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-09",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-04-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mtucker24",
+    "https://facebook.example/rtucker",
+    "https://facebook.example/christophertucker"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christophertucker",
+   "site": "facebook",
+   "handle": "christophertucker",
+   "name": "Christopher Tucker",
+   "bio": "Honolulu, HI",
+   "location": "Honolulu, HI",
+   "birthday": null,
+   "private": false,
+   "followers": 876,
+   "posts": [
+    {
+     "posted_at": "2026-06-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-18",
+     "text": "Sunday in Honolulu"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/john.tucker25"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rtucker",
+   "site": "facebook",
+   "handle": "rtucker",
+   "name": "Renee Tucker",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 646,
+   "posts": [
+    {
+     "posted_at": "2026-10-08",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/john.tucker25"
+   ]
+  },
+  {
+   "url": "https://facebook.example/johntucker",
+   "site": "facebook",
+   "handle": "johntucker",
+   "name": "John Kurt Tucker",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 791,
+   "posts": [
+    {
+     "posted_at": "2026-08-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-12",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/mtucker24",
+   "site": "facebook",
+   "handle": "mtucker24",
+   "name": "Maxwell Tucker",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 307,
+   "posts": [
+    {
+     "posted_at": "2026-08-01",
+     "text": "Sunday in Oklahoma City"
+    },
+    {
+     "posted_at": "2026-03-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/john.tucker25"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/john.tucker25",
+ "expect": {
+  "same": [
+   "https://instagram.example/john.tucker25"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/johntucker",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mtucker24",
+   "https://facebook.example/rtucker",
+   "https://facebook.example/christophertucker"
+  ]
+ },
+ "why": "'John K. Tucker' fits Kyle by its initial, with relatives among its friends: same. 'John Kurt Tucker' in the same city starts with the same letter but Kurt is not Kyle: not same (middle_name)."
+}

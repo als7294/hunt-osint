@@ -1,0 +1,186 @@
+{
+ "id": "H053",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH053",
+ "typed": {
+  "names": [
+   "Debra Taylor",
+   "Debra Melissa Taylor",
+   "Debra Powers"
+  ],
+  "dob": "1979-09-08",
+  "city": "Las Vegas, NV",
+  "handles": [],
+  "emails": [
+   "debra.taylorzwdhh@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@debra_taylor50",
+   "site": "tiktok",
+   "handle": "debra_taylor50",
+   "name": "Debra Taylor",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 333,
+   "posts": [
+    {
+     "posted_at": "2026-04-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-09",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2025-08-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-19",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2024-09-09",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/gpowers",
+    "https://facebook.example/autumn_taylor",
+    "https://facebook.example/jtaylor89"
+   ]
+  },
+  {
+   "url": "https://facebook.example/autumn_taylor",
+   "site": "facebook",
+   "handle": "autumn_taylor",
+   "name": "Autumn Taylor",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 626,
+   "posts": [
+    {
+     "posted_at": "2026-09-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@debra_taylor50"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gpowers",
+   "site": "facebook",
+   "handle": "gpowers",
+   "name": "Grace Powers",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 66,
+   "posts": [
+    {
+     "posted_at": "2026-05-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-18",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@debra_taylor50"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jtaylor89",
+   "site": "facebook",
+   "handle": "jtaylor89",
+   "name": "Jesus Taylor",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 758,
+   "posts": [
+    {
+     "posted_at": "2026-01-31",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@debra_taylor50"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@dtaylor",
+   "site": "tiktok",
+   "handle": "dtaylor",
+   "name": "Debra Taylor",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 412,
+   "posts": [
+    {
+     "posted_at": "2025-12-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-10-08",
+     "text": "Happy birthday Mom! ❤️ love you"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@debra_taylor50",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@debra_taylor50"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@dtaylor"
+  ],
+  "relatives": [
+   "https://facebook.example/gpowers",
+   "https://facebook.example/autumn_taylor",
+   "https://facebook.example/jtaylor89"
+  ]
+ },
+ "why": "Birthday posts the day after September 8 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

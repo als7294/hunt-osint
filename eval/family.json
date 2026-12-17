@@ -1,0 +1,408 @@
+{
+ "about": "Facebook to family: a Facebook she marked theirs, what a logged-out visitor sees on it (posts with tags, comments, its About tab), and a scripted web for searches (lowercase term -> accounts). family: each relative and the account of theirs to reach; not_family: names that must never be listed as relatives. All people fictional.",
+ "seeds": [
+  [
+   "name",
+   "Dorian Quill"
+  ],
+  [
+   "location",
+   "Ocala, FL"
+  ]
+ ],
+ "confirmed": {
+  "site": "Facebook",
+  "url": "https://www.facebook.com/dorian.quill.co",
+  "attrs": {
+   "fullname": "Dorian Quill",
+   "location": "Ocala, Florida"
+  }
+ },
+ "cases": [
+  {
+   "id": "F1",
+   "what": "A brother tagged in his post with a family word",
+   "posts": [
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid01",
+     "posted_at": "2026-03-03T18:00:00+00:00",
+     "text": "Lake day with my brother",
+     "media": [],
+     "id": "1",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": [
+      {
+       "name": "Kai Quill",
+       "url": "https://www.facebook.com/kai.quill"
+      }
+     ]
+    }
+   ],
+   "web": {
+    "kai quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/kai_q_fish/",
+      "attrs": {
+       "fullname": "Kai Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ]
+   },
+   "family": [
+    {
+     "name": "Kai Quill",
+     "account": "https://www.instagram.com/kai_q_fish/"
+    }
+   ],
+   "not_family": []
+  },
+  {
+   "id": "F2",
+   "what": "His mother's kin-word comment; a stranger's 'love you bro' is not family",
+   "posts": [
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid02",
+     "posted_at": "2025-11-02T18:00:00+00:00",
+     "text": "New truck",
+     "media": [],
+     "id": "2",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": null
+    }
+   ],
+   "comments": {
+    "2": [
+     {
+      "author": "Rhea Quill",
+      "handle": "rhea.quill",
+      "text": "So proud of you son",
+      "posted_at": "2025-11-02T14:00:00"
+     },
+     {
+      "author": "Tia Brooks",
+      "handle": "tia.b",
+      "text": "love you bro",
+      "posted_at": "2025-11-02T15:00:00"
+     }
+    ]
+   },
+   "web": {
+    "rhea quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/rheaquill_/",
+      "attrs": {
+       "fullname": "Rhea Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ],
+    "tia brooks ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/tia.b/",
+      "attrs": {
+       "fullname": "Tia Brooks",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ]
+   },
+   "family": [
+    {
+     "name": "Rhea Quill",
+     "account": "https://www.instagram.com/rheaquill_/"
+    }
+   ],
+   "not_family": [
+    "Tia Brooks"
+   ]
+  },
+  {
+   "id": "F3",
+   "what": "His parents share one account, 'Jim & Rebecca Quill'",
+   "findings": [
+    {
+     "site": "Facebook",
+     "url": "https://www.facebook.com/jimandrebecca.q",
+     "attrs": {
+      "fullname": "Jim & Rebecca Quill",
+      "location": "Ocala, FL",
+      "bio": "Proud parents of three. Married 31 years."
+     }
+    }
+   ],
+   "posts": [
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid03",
+     "posted_at": "2026-01-10T18:00:00+00:00",
+     "text": "Sunday dinner",
+     "media": [],
+     "id": "3",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": null
+    }
+   ],
+   "web": {
+    "jim quill ocala": [
+     {
+      "site": "Facebook",
+      "url": "https://www.facebook.com/jim.quill.5",
+      "attrs": {
+       "fullname": "Jim Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ],
+    "rebecca quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/becky_quill/",
+      "attrs": {
+       "fullname": "Rebecca Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ]
+   },
+   "family": [
+    {
+     "name": "Jim Quill",
+     "account": "https://www.facebook.com/jim.quill.5"
+    },
+    {
+     "name": "Rebecca Quill",
+     "account": "https://www.instagram.com/becky_quill/"
+    }
+   ],
+   "not_family": []
+  },
+  {
+   "id": "F4",
+   "what": "A sister under her married name, listed on his About tab",
+   "about": {
+    "about_family_and_relationships": "<html><body><div>Mara Kowalczyk</div><div>Sister</div></body></html>"
+   },
+   "posts": [
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid04",
+     "posted_at": "2026-02-14T18:00:00+00:00",
+     "text": "Snow day",
+     "media": [],
+     "id": "4",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": null
+    }
+   ],
+   "web": {
+    "mara kowalczyk ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/mara.kowalczyk/",
+      "attrs": {
+       "fullname": "Mara Kowalczyk",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ]
+   },
+   "family": [
+    {
+     "name": "Mara Kowalczyk",
+     "account": "https://www.instagram.com/mara.kowalczyk/"
+    }
+   ],
+   "not_family": []
+  },
+  {
+   "id": "F5",
+   "what": "A sister under her married name, known only from his own 'love you sis' reply",
+   "posts": [
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid05",
+     "posted_at": "2025-08-09T18:00:00+00:00",
+     "text": "Back from the coast",
+     "media": [],
+     "id": "5",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": null
+    }
+   ],
+   "comments": {
+    "5": [
+     {
+      "author": "Mara Kowalczyk",
+      "handle": "mara.k",
+      "text": "miss you already",
+      "posted_at": "2025-08-09T19:00:00"
+     },
+     {
+      "author": "Dorian Quill",
+      "handle": "dorian.quill.co",
+      "text": "love you sis",
+      "reply_to": "mara.k",
+      "posted_at": "2025-08-09T20:00:00"
+     },
+     {
+      "author": "Sam Ortiz",
+      "handle": "sam.o",
+      "text": "nice one sis",
+      "posted_at": "2025-08-09T21:00:00"
+     }
+    ]
+   },
+   "web": {
+    "mara kowalczyk ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/mara.kowalczyk/",
+      "attrs": {
+       "fullname": "Mara Kowalczyk",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ]
+   },
+   "family": [
+    {
+     "name": "Mara Kowalczyk",
+     "account": "https://www.instagram.com/mara.kowalczyk/"
+    }
+   ],
+   "not_family": [
+    "Sam Ortiz"
+   ]
+  },
+  {
+   "id": "F6",
+   "what": "Four relatives at once: a tagged brother, his mother's comment, his parents' shared account",
+   "findings": [
+    {
+     "site": "Facebook",
+     "url": "https://www.facebook.com/jimandrebecca.q",
+     "attrs": {
+      "fullname": "Jim & Rebecca Quill",
+      "location": "Ocala, FL",
+      "bio": "Proud parents"
+     }
+    }
+   ],
+   "posts": [
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid061",
+     "posted_at": "2026-03-03T18:00:00+00:00",
+     "text": "Lake day with my brother",
+     "media": [],
+     "id": "61",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": [
+      {
+       "name": "Kai Quill",
+       "url": "https://www.facebook.com/kai.quill"
+      }
+     ]
+    },
+    {
+     "url": "https://www.facebook.com/dorian.quill.co/posts/pfbid062",
+     "posted_at": "2025-11-02T18:00:00+00:00",
+     "text": "New truck",
+     "media": [],
+     "id": "62",
+     "handle": "dorian.quill.co",
+     "likes": 3,
+     "tagged": null
+    }
+   ],
+   "comments": {
+    "62": [
+     {
+      "author": "Nell Quill",
+      "handle": "nell.quill",
+      "text": "So proud of you son",
+      "posted_at": "2025-11-02T14:00:00"
+     }
+    ]
+   },
+   "web": {
+    "kai quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/kai_q_fish/",
+      "attrs": {
+       "fullname": "Kai Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ],
+    "nell quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/nellq/",
+      "attrs": {
+       "fullname": "Nell Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ],
+    "jim quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/jimq55/",
+      "attrs": {
+       "fullname": "Jim Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ],
+    "rebecca quill ocala": [
+     {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/becky_quill/",
+      "attrs": {
+       "fullname": "Rebecca Quill",
+       "location": "Ocala, FL",
+       "bio": ""
+      }
+     }
+    ]
+   },
+   "family": [
+    {
+     "name": "Kai Quill",
+     "account": "https://www.instagram.com/kai_q_fish/"
+    },
+    {
+     "name": "Nell Quill",
+     "account": "https://www.instagram.com/nellq/"
+    },
+    {
+     "name": "Jim Quill",
+     "account": "https://www.instagram.com/jimq55/"
+    },
+    {
+     "name": "Rebecca Quill",
+     "account": "https://www.instagram.com/becky_quill/"
+    }
+   ],
+   "not_family": []
+  }
+ ]
+}

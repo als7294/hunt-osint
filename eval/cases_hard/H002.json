@@ -1,0 +1,184 @@
+{
+ "id": "H002",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH002",
+ "typed": {
+  "names": [
+   "Michael Brown",
+   "Michael Mark Brown"
+  ],
+  "dob": "2007-02-17",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "mbrownauoo9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/joseph.brown",
+   "site": "facebook",
+   "handle": "joseph.brown",
+   "name": "Joseph Brown",
+   "bio": "Providence, RI",
+   "location": "Providence, RI",
+   "birthday": null,
+   "private": false,
+   "followers": 479,
+   "posts": [
+    {
+     "posted_at": "2026-06-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-03-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-16",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mbrown32"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mbrown32",
+   "site": "facebook",
+   "handle": "mbrown32",
+   "name": "Mike Brown",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "February 17",
+   "private": false,
+   "followers": 478,
+   "posts": [
+    {
+     "posted_at": "2026-01-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/timbrown1",
+    "https://facebook.example/joseph.brown",
+    "https://facebook.example/keith_brown"
+   ]
+  },
+  {
+   "url": "https://facebook.example/timbrown1",
+   "site": "facebook",
+   "handle": "timbrown1",
+   "name": "Tim Brown",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 131,
+   "posts": [
+    {
+     "posted_at": "2026-10-26",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2026-02-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mbrown32"
+   ]
+  },
+  {
+   "url": "https://facebook.example/keith_brown",
+   "site": "facebook",
+   "handle": "keith_brown",
+   "name": "Keith Brown",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 711,
+   "posts": [
+    {
+     "posted_at": "2026-06-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mbrown32"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mbrown44",
+   "site": "facebook",
+   "handle": "mbrown44",
+   "name": "Michael Brown",
+   "bio": "Provo, UT",
+   "location": "Provo, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 72,
+   "posts": [
+    {
+     "posted_at": "2026-10-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-17",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/mbrown32",
+ "expect": {
+  "same": [
+   "https://facebook.example/mbrown32"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/mbrown44",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/timbrown1",
+   "https://facebook.example/joseph.brown",
+   "https://facebook.example/keith_brown"
+  ]
+ },
+ "why": "'Mike Brown' is Michael by a common nickname, with their birthday and relatives among its friends: same. The 'Michael Brown' in Provo, a city they never lived in: not same (city)."
+}

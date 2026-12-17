@@ -1,0 +1,180 @@
+{
+ "id": "H040",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH040",
+ "typed": {
+  "names": [
+   "Jeffrey Fleming"
+  ],
+  "dob": "2007-05-10",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "jeffreyfleminghlhb2@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/gabrielle.fleming17",
+   "site": "facebook",
+   "handle": "gabrielle.fleming17",
+   "name": "Gabrielle Fleming",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 411,
+   "posts": [
+    {
+     "posted_at": "2026-07-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeffrey_fleming"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tfleming8",
+   "site": "facebook",
+   "handle": "tfleming8",
+   "name": "Tony Fleming",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 566,
+   "posts": [
+    {
+     "posted_at": "2026-04-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeffrey_fleming"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bfleming80",
+   "site": "facebook",
+   "handle": "bfleming80",
+   "name": "Brandon Fleming",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 64,
+   "posts": [
+    {
+     "posted_at": "2025-10-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-24",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2025-06-15",
+     "text": "Sunday in Portland"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jeffrey_fleming"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jeffrey_fleming",
+   "site": "tiktok",
+   "handle": "jeffrey_fleming",
+   "name": "Jeffrey Fleming",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": "May 10",
+   "private": false,
+   "followers": 92,
+   "posts": [
+    {
+     "posted_at": "2026-10-28",
+     "text": "Sunday in San Jose"
+    },
+    {
+     "posted_at": "2026-10-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bfleming80",
+    "https://facebook.example/tfleming8",
+    "https://facebook.example/gabrielle.fleming17"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jfleming14",
+   "site": "tiktok",
+   "handle": "jfleming14",
+   "name": "Jeffrey Fleming",
+   "bio": "Indianapolis, IN",
+   "location": "Indianapolis, IN",
+   "birthday": null,
+   "private": false,
+   "followers": 279,
+   "posts": [
+    {
+     "posted_at": "2026-07-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@jeffrey_fleming",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jeffrey_fleming"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@jfleming14"
+  ],
+  "relatives": [
+   "https://facebook.example/bfleming80",
+   "https://facebook.example/tfleming8",
+   "https://facebook.example/gabrielle.fleming17"
+  ]
+ },
+ "why": "The true account's bio still says Austin, where they lived until 2020-07-01: a city from their history, with relatives among its friends: same. 'Jeffrey Fleming' in Indianapolis (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

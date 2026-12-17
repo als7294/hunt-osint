@@ -1,0 +1,61 @@
+{
+ "id": "PH025",
+ "name": "Kayla Mathews",
+ "first": "Kayla",
+ "middle": "Sandra",
+ "last": "Mathews",
+ "maiden_name": "Ferguson",
+ "aliases": [
+  "Kayla S Mathews"
+ ],
+ "dob": "2001-10-04",
+ "age": 25,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "70584 Garcia Trail",
+   "city": "New York",
+   "state": "NY",
+   "from": "2010-07-05",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Robert Ferguson",
+   "relation": "father",
+   "age": 18,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Bailey Mathews",
+   "relation": "son",
+   "age": 33,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Sasha Ferguson",
+   "relation": "mother",
+   "age": 25,
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bates-Ramirez Learning Corp",
+   "title": "Home Health Aide",
+   "from": "2008-07-26",
+   "to": "2011-09-26"
+  }
+ ],
+ "emails": [
+  "kmathewsyg1pc@mail.example"
+ ],
+ "phones": [
+  "+15129574691"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

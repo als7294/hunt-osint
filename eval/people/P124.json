@@ -1,0 +1,61 @@
+{
+ "id": "P124",
+ "name": "Kevin Snyder",
+ "first": "Kevin",
+ "middle": "Shawn",
+ "last": "Snyder",
+ "maiden_name": null,
+ "aliases": [
+  "Kevin S Snyder"
+ ],
+ "dob": "1951-06-12",
+ "age": 75,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "99803 James Dale",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "2014-09-03",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Amanda Snyder",
+   "relation": "cousin",
+   "age": 18,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Lisa Snyder",
+   "relation": "mother",
+   "age": 22,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Andrew Snyder",
+   "relation": "daughter",
+   "age": 18,
+   "city": "Seattle",
+   "state": "WA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Martin, Hart and Mcbride Consulting Inc",
+   "title": "Security Guard",
+   "from": "2005-09-12",
+   "to": "2021-11-25"
+  }
+ ],
+ "emails": [
+  "kevinsnydergn64a@mail.example"
+ ],
+ "phones": [
+  "+13059373844"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

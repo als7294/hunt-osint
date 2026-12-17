@@ -1,0 +1,255 @@
+{
+ "id": "C116",
+ "kind": "match",
+ "person": "P116",
+ "typed": {
+  "names": [
+   "Raymond Deleon"
+  ],
+  "dob": "1988-04-07",
+  "city": "Detroit, MI",
+  "handles": [],
+  "emails": [
+   "raymonddeleoncwfll@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tanya.deleon90",
+   "site": "facebook",
+   "handle": "tanya.deleon90",
+   "name": "Tanya Deleon",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": null,
+   "private": false,
+   "followers": 383,
+   "posts": [
+    {
+     "posted_at": "2025-08-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/raymond.deleon52"
+   ]
+  },
+  {
+   "url": "https://x.example/raymonddeleon70",
+   "site": "x",
+   "handle": "raymonddeleon70",
+   "name": "Raymond Deleon",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 783,
+   "posts": [
+    {
+     "posted_at": "2026-05-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-28",
+     "text": "New spot in San Antonio, would go again"
+    },
+    {
+     "posted_at": "2025-11-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/elizabeth.deleon",
+   "site": "facebook",
+   "handle": "elizabeth.deleon",
+   "name": "Elizabeth Deleon",
+   "bio": "Burlington, VT",
+   "location": "Burlington, VT",
+   "birthday": null,
+   "private": false,
+   "followers": 756,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-10-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-13",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/raymond.deleon52"
+   ]
+  },
+  {
+   "url": "https://facebook.example/raymond.deleon52",
+   "site": "facebook",
+   "handle": "raymond.deleon52",
+   "name": "Raymond Deleon",
+   "bio": "Detroit, MI",
+   "location": "Detroit, MI",
+   "birthday": "April 7",
+   "private": false,
+   "followers": 272,
+   "posts": [
+    {
+     "posted_at": "2026-10-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-02",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2026-07-20",
+     "text": "Sunday in Detroit"
+    },
+    {
+     "posted_at": "2026-06-25",
+     "text": "Dinner with Tanya Deleon"
+    },
+    {
+     "posted_at": "2026-05-28",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-10-22",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-06-02",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-04-07",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-11",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2024-04-07",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tanya.deleon90",
+    "https://facebook.example/elizabeth.deleon",
+    "https://facebook.example/rdeleon1991"
+   ]
+  },
+  {
+   "url": "https://x.example/rdeleon1996",
+   "site": "x",
+   "handle": "rdeleon1996",
+   "name": "Raymond Deleon",
+   "bio": "17 y/o · Detroit",
+   "location": "Detroit, MI",
+   "birthday": null,
+   "private": false,
+   "followers": 699,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-26",
+     "text": "New spot in Detroit, would go again"
+    },
+    {
+     "posted_at": "2025-04-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-27",
+     "text": "Sunday in Detroit"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/rdeleon1991",
+   "site": "facebook",
+   "handle": "rdeleon1991",
+   "name": "Robert Deleon",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 268,
+   "posts": [
+    {
+     "posted_at": "2026-03-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-11",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2024-08-15",
+     "text": "Sunday in San Antonio"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/raymond.deleon52"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/raymond.deleon52",
+ "expect": {
+  "same": [
+   "https://facebook.example/raymond.deleon52"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/rdeleon1996",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://x.example/raymonddeleon70",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/tanya.deleon90",
+   "https://facebook.example/elizabeth.deleon",
+   "https://facebook.example/rdeleon1991"
+  ]
+ },
+ "why": "one true facebook account; decoys: age, city"
+}

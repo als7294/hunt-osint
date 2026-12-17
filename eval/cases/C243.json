@@ -1,0 +1,174 @@
+{
+ "id": "C243",
+ "kind": "note",
+ "person": "P243",
+ "typed": {
+  "names": [
+   "Jocelyn Murray"
+  ],
+  "dob": "1976-03-26",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "jmurrayngi0h@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@jocelynmurray2",
+   "site": "tiktok",
+   "handle": "jocelynmurray2",
+   "name": "Jocelyn Murray",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "March 26",
+   "private": false,
+   "followers": 803,
+   "posts": [
+    {
+     "posted_at": "2026-10-19",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2026-09-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-08",
+     "text": "Dinner with Kathleen Murray"
+    },
+    {
+     "posted_at": "2026-02-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-22",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-03-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/murrayk",
+    "https://facebook.example/murrayp",
+    "https://facebook.example/nicole_murray1991"
+   ]
+  },
+  {
+   "url": "https://facebook.example/murrayk",
+   "site": "facebook",
+   "handle": "murrayk",
+   "name": "Kathleen Murray",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 801,
+   "posts": [
+    {
+     "posted_at": "2026-08-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-06-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jocelynmurray2"
+   ]
+  },
+  {
+   "url": "https://facebook.example/murrayp",
+   "site": "facebook",
+   "handle": "murrayp",
+   "name": "Patricia Murray",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 796,
+   "posts": [
+    {
+     "posted_at": "2025-06-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jocelynmurray2"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicole_murray1991",
+   "site": "facebook",
+   "handle": "nicole_murray1991",
+   "name": "Nicole Murray",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 689,
+   "posts": [
+    {
+     "posted_at": "2026-03-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-06-26",
+     "text": "New spot in Los Angeles, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jocelynmurray2"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://tiktok.example/@jocelynmurray2"
+ ],
+ "target": "https://tiktok.example/@jocelynmurray2",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

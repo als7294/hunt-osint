@@ -1,0 +1,59 @@
+{
+ "id": "P078",
+ "name": "Brittney Lozano",
+ "first": "Brittney",
+ "middle": null,
+ "last": "Lozano",
+ "maiden_name": "Hernandez",
+ "aliases": [],
+ "dob": "2001-05-30",
+ "age": 25,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "613 Goodman Brook Road",
+   "city": "Boston",
+   "state": "MA",
+   "from": "2011-12-27",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Daniel Lozano",
+   "relation": "sister",
+   "age": 69,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Christopher Lozano",
+   "relation": "daughter",
+   "age": 66,
+   "city": "Honolulu",
+   "state": "HI"
+  },
+  {
+   "name": "Christopher Lozano",
+   "relation": "spouse",
+   "age": 74,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Romero, Lee and Thomas Stores Inc",
+   "title": "Hair Stylist",
+   "from": "1998-04-05",
+   "to": "2023-07-20"
+  }
+ ],
+ "emails": [
+  "blozanoenzgc@mail.example"
+ ],
+ "phones": [
+  "+13163500084"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "P236",
+ "name": "Jasmine Case",
+ "first": "Jasmine",
+ "middle": "Angela",
+ "last": "Case",
+ "maiden_name": "Robles",
+ "aliases": [
+  "Jasmine A Case"
+ ],
+ "dob": "1961-09-25",
+ "age": 65,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "55906 Kyle Shoal Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2015-10-07",
+   "to": null
+  },
+  {
+   "address": "75795 Cortez Corner Road",
+   "city": "Omaha",
+   "state": "NE",
+   "from": "1980-03-15",
+   "to": "2015-10-07"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Nicholas Case",
+   "relation": "son",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Kari Case",
+   "relation": "spouse",
+   "age": 23,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Steven Case",
+   "relation": "sister",
+   "age": 58,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Daniel Case",
+   "relation": "daughter",
+   "age": 48,
+   "city": "Detroit",
+   "state": "MI"
+  },
+  {
+   "name": "Christine Case",
+   "relation": "brother",
+   "age": 29,
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Zhang-Wong Inc",
+   "title": "Security Guard",
+   "from": "2022-01-03",
+   "to": null
+  },
+  {
+   "name": "Walton Advisory Inc",
+   "title": "Security Guard",
+   "from": "1979-10-07",
+   "to": "2022-01-03"
+  }
+ ],
+ "emails": [
+  "jcasegyd6v@mail.example"
+ ],
+ "phones": [
+  "+17242852664"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

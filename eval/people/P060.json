@@ -1,0 +1,68 @@
+{
+ "id": "P060",
+ "name": "Rebecca Pierce",
+ "first": "Rebecca",
+ "middle": "Leah",
+ "last": "Pierce",
+ "maiden_name": null,
+ "aliases": [
+  "Rebecca L Pierce"
+ ],
+ "dob": "1994-08-29",
+ "age": 32,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "3293 Winters Circle",
+   "city": "Cleveland",
+   "state": "OH",
+   "from": "2013-05-14",
+   "to": null
+  },
+  {
+   "address": "395 Amy Road",
+   "city": "Minneapolis",
+   "state": "MN",
+   "from": "2010-09-08",
+   "to": "2013-05-14"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Patricia Pierce",
+   "relation": "daughter",
+   "age": 48,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Quinn Pierce",
+   "relation": "sister",
+   "age": 31,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Robert Pierce",
+   "relation": "spouse",
+   "age": 79,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Meadows Corp",
+   "title": "Construction Worker",
+   "from": "2019-02-17",
+   "to": null
+  }
+ ],
+ "emails": [
+  "rebeccapiercecrc2s@mail.example"
+ ],
+ "phones": [
+  "+14137515731"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

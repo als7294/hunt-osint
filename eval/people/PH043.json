@@ -1,0 +1,88 @@
+{
+ "id": "PH043",
+ "name": "Kenneth Hancock",
+ "first": "Kenneth",
+ "middle": "Brian",
+ "last": "Hancock",
+ "maiden_name": null,
+ "aliases": [
+  "Kenneth B Hancock"
+ ],
+ "dob": "2006-06-02",
+ "age": 20,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "947 Brown Row",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2013-04-16",
+   "to": null
+  },
+  {
+   "address": "246 Smith Vista",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "1999-12-04",
+   "to": "2013-04-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Amanda Hancock",
+   "relation": "cousin",
+   "age": 24,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Brad Hancock",
+   "relation": "spouse",
+   "age": 41,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Anthony Hancock",
+   "relation": "sister",
+   "age": 54,
+   "city": "Honolulu",
+   "state": "HI"
+  },
+  {
+   "name": "Ricky Hancock",
+   "relation": "daughter",
+   "age": 60,
+   "city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "name": "Alicia Hancock",
+   "relation": "father",
+   "age": 36,
+   "city": "Fargo",
+   "state": "ND"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Donaldson-Sparks Corp",
+   "title": "Cashier",
+   "from": "2014-09-28",
+   "to": null
+  },
+  {
+   "name": "Estes-Sharp Care Inc",
+   "title": "Customer Service Representative",
+   "from": "1997-02-22",
+   "to": "2014-09-28"
+  }
+ ],
+ "emails": [
+  "khancockx4z6k@mail.example"
+ ],
+ "phones": [
+  "+13212378143"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

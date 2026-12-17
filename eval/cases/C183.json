@@ -1,0 +1,29 @@
+{
+ "id": "C183",
+ "kind": "next",
+ "person": "P183",
+ "typed": {
+  "names": [
+   "Kayla Mathews",
+   "Kayla Sandra Mathews",
+   "Kayla Ferguson"
+  ],
+  "dob": "2001-10-04",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "kmathewsyg1pc@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Kayla Mathews New York",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

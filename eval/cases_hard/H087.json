@@ -1,0 +1,181 @@
+{
+ "id": "H087",
+ "kind": "match",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH087",
+ "typed": {
+  "names": [
+   "Morgan Wilson",
+   "Morgan Small"
+  ],
+  "dob": "1992-10-25",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "morganwilsona2h1a@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/joshua.wilson",
+   "site": "facebook",
+   "handle": "joshua.wilson",
+   "name": "Joshua Wilson",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 877,
+   "posts": [
+    {
+     "posted_at": "2026-05-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-22",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@morganwilson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/eric.wilson",
+   "site": "facebook",
+   "handle": "eric.wilson",
+   "name": "Eric Wilson",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 492,
+   "posts": [
+    {
+     "posted_at": "2026-04-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-10",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@morganwilson"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@morganwilson",
+   "site": "tiktok",
+   "handle": "morganwilson",
+   "name": "Morgan Wilson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "October 25",
+   "private": false,
+   "followers": 133,
+   "posts": [
+    {
+     "posted_at": "2026-11-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-09-08",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-11-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/eric.wilson",
+    "https://facebook.example/joshua.wilson",
+    "https://facebook.example/gail.wilson86"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gail.wilson86",
+   "site": "facebook",
+   "handle": "gail.wilson86",
+   "name": "Gail Wilson",
+   "bio": "Birmingham, AL",
+   "location": "Birmingham, AL",
+   "birthday": null,
+   "private": false,
+   "followers": 375,
+   "posts": [
+    {
+     "posted_at": "2026-01-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@morganwilson"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@mwilson93",
+   "site": "tiktok",
+   "handle": "mwilson93",
+   "name": "Morgan Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 635,
+   "posts": [
+    {
+     "posted_at": "2026-10-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-09-10",
+     "text": "Quick trip to New York!"
+    },
+    {
+     "posted_at": "2026-04-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@morganwilson",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@morganwilson"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@mwilson93"
+  ],
+  "relatives": [
+   "https://facebook.example/eric.wilson",
+   "https://facebook.example/joshua.wilson",
+   "https://facebook.example/gail.wilson86"
+  ]
+ },
+ "why": "A namesake whose only link to New York is one caption: not enough. The account with their birthday and relatives: same."
+}

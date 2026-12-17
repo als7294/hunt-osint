@@ -1,0 +1,197 @@
+{
+ "id": "C096",
+ "kind": "match",
+ "person": "P096",
+ "typed": {
+  "names": [
+   "Natalie Thompson"
+  ],
+  "dob": "2001-01-23",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "nataliethompsongkltv@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/christina.thompson1996",
+   "site": "facebook",
+   "handle": "christina.thompson1996",
+   "name": "Christina Thompson",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 293,
+   "posts": [
+    {
+     "posted_at": "2026-05-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-01",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nthompson1987"
+   ]
+  },
+  {
+   "url": "https://facebook.example/courtneythompson78",
+   "site": "facebook",
+   "handle": "courtneythompson78",
+   "name": "Courtney Thompson",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 791,
+   "posts": [
+    {
+     "posted_at": "2026-03-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-10",
+     "text": "Sunday in San Francisco"
+    },
+    {
+     "posted_at": "2024-09-05",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nthompson1987"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nthompson1987",
+   "site": "facebook",
+   "handle": "nthompson1987",
+   "name": "Natalie Thompson",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "January 23",
+   "private": false,
+   "followers": 556,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-10",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2026-03-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Dinner with Christina Thompson"
+    },
+    {
+     "posted_at": "2025-04-06",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-01-23",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christina.thompson1996",
+    "https://facebook.example/thompsont86",
+    "https://facebook.example/courtneythompson78"
+   ]
+  },
+  {
+   "url": "https://facebook.example/thompsont86",
+   "site": "facebook",
+   "handle": "thompsont86",
+   "name": "Tommy Thompson",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 463,
+   "posts": [
+    {
+     "posted_at": "2025-01-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-06",
+     "text": "New spot in Chicago, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nthompson1987"
+   ]
+  },
+  {
+   "url": "https://x.example/thompsonn",
+   "site": "x",
+   "handle": "thompsonn",
+   "name": "Natalie Thompson",
+   "bio": "16 y/o · Philadelphia",
+   "location": "Philadelphia, PA",
+   "birthday": null,
+   "private": false,
+   "followers": 571,
+   "posts": [
+    {
+     "posted_at": "2025-01-30",
+     "text": "New spot in Philadelphia, would go again"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/nthompson1987",
+ "expect": {
+  "same": [
+   "https://facebook.example/nthompson1987"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/thompsonn",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/christina.thompson1996",
+   "https://facebook.example/thompsont86",
+   "https://facebook.example/courtneythompson78"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

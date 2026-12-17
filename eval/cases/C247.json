@@ -1,0 +1,178 @@
+{
+ "id": "C247",
+ "kind": "note",
+ "person": "P247",
+ "typed": {
+  "names": [
+   "Christopher Higgins"
+  ],
+  "dob": "1960-09-28",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "chigginscbuqt@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/christopher.higgins31",
+   "site": "instagram",
+   "handle": "christopher.higgins31",
+   "name": "Christopher Higgins",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": "September 28",
+   "private": false,
+   "followers": 798,
+   "posts": [
+    {
+     "posted_at": "2026-11-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-15",
+     "text": "Dinner with Cole Higgins"
+    },
+    {
+     "posted_at": "2026-06-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-11-06",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-10-31",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-10-14",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-28",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/colehiggins1985",
+    "https://facebook.example/shelley_higgins83",
+    "https://facebook.example/shelly_higgins2000"
+   ]
+  },
+  {
+   "url": "https://facebook.example/colehiggins1985",
+   "site": "facebook",
+   "handle": "colehiggins1985",
+   "name": "Cole Higgins",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 73,
+   "posts": [
+    {
+     "posted_at": "2026-01-15",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-05-04",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-06-24",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/christopher.higgins31"
+   ]
+  },
+  {
+   "url": "https://facebook.example/shelley_higgins83",
+   "site": "facebook",
+   "handle": "shelley_higgins83",
+   "name": "Shelley Higgins",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 152,
+   "posts": [
+    {
+     "posted_at": "2026-06-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/christopher.higgins31"
+   ]
+  },
+  {
+   "url": "https://facebook.example/shelly_higgins2000",
+   "site": "facebook",
+   "handle": "shelly_higgins2000",
+   "name": "Shelly Higgins",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 472,
+   "posts": [
+    {
+     "posted_at": "2026-10-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-07",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/christopher.higgins31"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://instagram.example/christopher.higgins31"
+ ],
+ "target": "https://instagram.example/christopher.higgins31",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

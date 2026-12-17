@@ -1,0 +1,202 @@
+{
+ "id": "C056",
+ "kind": "match",
+ "person": "P056",
+ "typed": {
+  "names": [
+   "Emily Castaneda",
+   "Emily Sheila Castaneda"
+  ],
+  "dob": "1994-05-29",
+  "city": "Boston, MA",
+  "handles": [],
+  "emails": [
+   "ecastanedanvzbg@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/michelle.castaneda",
+   "site": "facebook",
+   "handle": "michelle.castaneda",
+   "name": "Michelle Castaneda",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 781,
+   "posts": [
+    {
+     "posted_at": "2026-03-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-28",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ecastaneda1980"
+   ]
+  },
+  {
+   "url": "https://instagram.example/castanedae",
+   "site": "instagram",
+   "handle": "castanedae",
+   "name": "Emily Castaneda",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": null,
+   "private": false,
+   "followers": 572,
+   "posts": [
+    {
+     "posted_at": "2025-06-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-12",
+     "text": "Sunday in Des Moines"
+    },
+    {
+     "posted_at": "2024-10-05",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ecastaneda1980",
+   "site": "facebook",
+   "handle": "ecastaneda1980",
+   "name": "Emily S. Castaneda",
+   "bio": "Boston | Wood and Sons LLC",
+   "location": "Boston, MA",
+   "birthday": "May 29",
+   "private": false,
+   "followers": 737,
+   "posts": [
+    {
+     "posted_at": "2026-05-20",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Sunday in Boston"
+    },
+    {
+     "posted_at": "2025-07-18",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2025-06-25",
+     "text": "Dinner with Michelle Castaneda"
+    },
+    {
+     "posted_at": "2025-05-29",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-03-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-18",
+     "text": "New spot in Boston, would go again"
+    },
+    {
+     "posted_at": "2024-09-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-05-29",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michelle.castaneda",
+    "https://facebook.example/castanedak16",
+    "https://facebook.example/mark.castaneda"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mark.castaneda",
+   "site": "facebook",
+   "handle": "mark.castaneda",
+   "name": "Mark Castaneda",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 356,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-12",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2026-02-02",
+     "text": "Sunday in Phoenix"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ecastaneda1980"
+   ]
+  },
+  {
+   "url": "https://facebook.example/castanedak16",
+   "site": "facebook",
+   "handle": "castanedak16",
+   "name": "Kristen Castaneda",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 76,
+   "posts": [
+    {
+     "posted_at": "2025-09-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "New spot in Dallas, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ecastaneda1980"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/ecastaneda1980",
+ "expect": {
+  "same": [
+   "https://facebook.example/ecastaneda1980"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/castanedae",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/michelle.castaneda",
+   "https://facebook.example/castanedak16",
+   "https://facebook.example/mark.castaneda"
+  ]
+ },
+ "why": "one true facebook account; decoys: city"
+}

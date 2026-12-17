@@ -1,0 +1,114 @@
+{
+ "id": "P242",
+ "name": "James Roberts",
+ "first": "James",
+ "middle": "Jason",
+ "last": "Roberts",
+ "maiden_name": null,
+ "aliases": [
+  "James J Roberts"
+ ],
+ "dob": "1996-05-28",
+ "age": 30,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5761 Matthew Road",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2022-07-10",
+   "to": null
+  },
+  {
+   "address": "15059 Kathy Street",
+   "city": "Atlanta",
+   "state": "GA",
+   "from": "2020-04-03",
+   "to": "2022-07-10"
+  },
+  {
+   "address": "1188 Ewing Village Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-01-08",
+   "to": "2020-04-03"
+  },
+  {
+   "address": "71368 Taylor Valley",
+   "city": "San Antonio",
+   "state": "TX",
+   "from": "2012-12-10",
+   "to": "2017-01-08"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Melissa Roberts",
+   "relation": "cousin",
+   "age": 37,
+   "city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "name": "Jennifer Roberts",
+   "relation": "aunt",
+   "age": 56,
+   "city": "Jackson",
+   "state": "MS"
+  },
+  {
+   "name": "Christine Roberts",
+   "relation": "sister",
+   "age": 28,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Joshua Roberts",
+   "relation": "father",
+   "age": 23,
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "name": "Billy Roberts",
+   "relation": "mother",
+   "age": 76,
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Pham, Carroll and Frederick Corp",
+   "title": "Nursing Assistant",
+   "from": "2022-08-15",
+   "to": null
+  },
+  {
+   "name": "Cruz-Robinson Clinics Inc",
+   "title": "Home Health Aide",
+   "from": "2017-12-10",
+   "to": "2018-11-03"
+  },
+  {
+   "name": "Hernandez-Harper Partners",
+   "title": "Security Guard",
+   "from": "2018-11-03",
+   "to": "2019-12-15"
+  },
+  {
+   "name": "Franklin, Gutierrez and Smith Advisory Corp",
+   "title": "Home Health Aide",
+   "from": "2019-12-15",
+   "to": "2022-08-15"
+  }
+ ],
+ "emails": [
+  "jrobertsq8wbe@mail.example"
+ ],
+ "phones": [
+  "+15345325452"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

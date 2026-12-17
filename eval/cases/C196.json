@@ -1,0 +1,71 @@
+{
+ "id": "C196",
+ "kind": "next",
+ "person": "P196",
+ "typed": {
+  "names": [
+   "John Smith",
+   "John Jerry Smith"
+  ],
+  "dob": "1968-09-12",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "info@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/smithf8",
+   "site": "facebook",
+   "handle": "smithf8",
+   "name": "Francisco Smith",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 70,
+   "posts": [
+    {
+     "posted_at": "2025-11-04",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-11-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-02",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/justinjohnson1968",
+    "https://instagram.example/whitet70",
+    "https://instagram.example/troyanderson71",
+    "https://instagram.example/amaldonado23",
+    "https://instagram.example/jason.miller1982",
+    "https://instagram.example/maria.mclaughlin"
+   ]
+  }
+ ],
+ "tried": [
+  "John Smith San Diego",
+  "info@mail.example",
+  "Francisco Smith New York"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/smithf8",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

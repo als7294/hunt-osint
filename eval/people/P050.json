@@ -1,0 +1,86 @@
+{
+ "id": "P050",
+ "name": "Joshua Stark",
+ "first": "Joshua",
+ "middle": "Christopher",
+ "last": "Stark",
+ "maiden_name": null,
+ "aliases": [
+  "Joshua C Stark"
+ ],
+ "dob": "1956-08-17",
+ "age": 70,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "22780 Bowen Pike",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2010-06-28",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jamie Stark",
+   "relation": "sister",
+   "age": 47,
+   "city": "Miami",
+   "state": "FL"
+  },
+  {
+   "name": "Raymond Stark",
+   "relation": "mother",
+   "age": 43,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Albert Stark",
+   "relation": "daughter",
+   "age": 58,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Angela Stark",
+   "relation": "cousin",
+   "age": 58,
+   "city": "Baltimore",
+   "state": "MD"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Flores and Sons LLC",
+   "title": "Truck Driver",
+   "from": "2021-05-06",
+   "to": null
+  },
+  {
+   "name": "Peterson-Harrell Products Inc",
+   "title": "Warehouse Worker",
+   "from": "1974-08-18",
+   "to": "1985-09-05"
+  },
+  {
+   "name": "Ferguson, Harris and Mcneil Shipping Inc",
+   "title": "Warehouse Worker",
+   "from": "1985-09-05",
+   "to": "1996-12-10"
+  },
+  {
+   "name": "Smith-Morales Farms",
+   "title": "Warehouse Worker",
+   "from": "1996-12-10",
+   "to": "2021-05-06"
+  }
+ ],
+ "emails": [
+  "joshuastarkelf6y@mail.example"
+ ],
+ "phones": [
+  "+15093182294"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

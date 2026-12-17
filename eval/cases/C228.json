@@ -1,0 +1,162 @@
+{
+ "id": "C228",
+ "kind": "note",
+ "person": "P228",
+ "typed": {
+  "names": [
+   "Belinda Taylor"
+  ],
+  "dob": "1971-10-26",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "belinda.taylord7mo7@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/belindataylor1960",
+   "site": "facebook",
+   "handle": "belindataylor1960",
+   "name": "Belinda Taylor",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "October 26",
+   "private": false,
+   "followers": 297,
+   "posts": [
+    {
+     "posted_at": "2026-10-16",
+     "text": "Dinner with Rita Taylor"
+    },
+    {
+     "posted_at": "2026-05-19",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2026-03-11",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rita.taylor51",
+    "https://facebook.example/maria.taylor1965",
+    "https://facebook.example/matthew.taylor48"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rita.taylor51",
+   "site": "facebook",
+   "handle": "rita.taylor51",
+   "name": "Rita Taylor",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 660,
+   "posts": [
+    {
+     "posted_at": "2026-06-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-10",
+     "text": "New spot in Chicago, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/belindataylor1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/maria.taylor1965",
+   "site": "facebook",
+   "handle": "maria.taylor1965",
+   "name": "Maria Taylor",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 388,
+   "posts": [
+    {
+     "posted_at": "2025-09-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Sunday in Milwaukee"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "New spot in Milwaukee, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/belindataylor1960"
+   ]
+  },
+  {
+   "url": "https://facebook.example/matthew.taylor48",
+   "site": "facebook",
+   "handle": "matthew.taylor48",
+   "name": "Matthew Taylor",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 872,
+   "posts": [
+    {
+     "posted_at": "2026-03-09",
+     "text": "Sunday in San Francisco"
+    },
+    {
+     "posted_at": "2025-12-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/belindataylor1960"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/belindataylor1960"
+ ],
+ "target": "https://facebook.example/belindataylor1960",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

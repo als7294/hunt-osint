@@ -1,0 +1,75 @@
+{
+ "id": "PH062",
+ "name": "Pamela Pruitt",
+ "first": "Pamela",
+ "middle": "Stephanie",
+ "last": "Pruitt",
+ "maiden_name": null,
+ "aliases": [
+  "Pamela S Pruitt"
+ ],
+ "dob": "1990-04-24",
+ "age": 36,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "836 Jason Port Road",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2023-09-08",
+   "to": null
+  },
+  {
+   "address": "137 White Union Road",
+   "city": "San Antonio",
+   "state": "TX",
+   "from": "2013-07-15",
+   "to": "2023-09-08"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Pamela Pruitt",
+   "relation": "mother",
+   "age": 63,
+   "city": "Muncie",
+   "state": "IN"
+  },
+  {
+   "name": "Erika Pruitt",
+   "relation": "father",
+   "age": 51,
+   "city": "Memphis",
+   "state": "TN"
+  },
+  {
+   "name": "Joseph Pruitt",
+   "relation": "spouse",
+   "age": 68,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Jessica Pruitt",
+   "relation": "daughter",
+   "age": 21,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Grant-Jenkins",
+   "title": "HVAC Technician",
+   "from": "2015-02-18",
+   "to": null
+  }
+ ],
+ "emails": [
+  "ppruittgcz1o@mail.example"
+ ],
+ "phones": [
+  "+14097273293"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

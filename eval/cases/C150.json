@@ -1,0 +1,77 @@
+{
+ "id": "C150",
+ "kind": "abstain",
+ "person": "P150",
+ "typed": {
+  "names": [
+   "Chris Cox"
+  ],
+  "dob": "2007-03-21",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "chriscoxmaj0i@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@chris_cox",
+   "site": "tiktok",
+   "handle": "chris_cox",
+   "name": "Chris Cox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 3,
+   "posts": [
+    {
+     "posted_at": "2024-08-19",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ccox1962",
+   "site": "facebook",
+   "handle": "ccox1962",
+   "name": "Chris Cox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 27,
+   "posts": [
+    {
+     "posted_at": "2024-11-08",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/chriscox62",
+   "site": "instagram",
+   "handle": "chriscox62",
+   "name": "Chris Cox",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 25,
+   "posts": [
+    {
+     "posted_at": "2025-10-17",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "C219",
+ "kind": "next",
+ "person": "P219",
+ "typed": {
+  "names": [
+   "Stephanie Bradley",
+   "Stephanie Katherine Bradley"
+  ],
+  "dob": "1986-11-02",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "mail@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Stephanie Bradley Philadelphia",
+  "mail@mail.example"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Keith Bradley Bridgeport",
+   "site": "facebook"
+  }
+ },
+ "why": "name, city and the email gave nothing: a relative with an uncommon first name, with the city they live in"
+}

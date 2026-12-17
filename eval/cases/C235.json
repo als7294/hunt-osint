@@ -1,0 +1,163 @@
+{
+ "id": "C235",
+ "kind": "note",
+ "person": "P235",
+ "typed": {
+  "names": [
+   "Christine Martin",
+   "Christine Angela Martin"
+  ],
+  "dob": "1978-04-25",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "christinemartinjprhs@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/christine.martin1998",
+   "site": "facebook",
+   "handle": "christine.martin1998",
+   "name": "Christine A. Martin",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "April 25",
+   "private": false,
+   "followers": 426,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-02-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-05",
+     "text": "Dinner with Mark Martin"
+    },
+    {
+     "posted_at": "2025-04-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-04-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mark_martin1999",
+    "https://facebook.example/martinc",
+    "https://facebook.example/mmartin"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mark_martin1999",
+   "site": "facebook",
+   "handle": "mark_martin1999",
+   "name": "Mark Martin",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 273,
+   "posts": [
+    {
+     "posted_at": "2026-05-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-16",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christine.martin1998"
+   ]
+  },
+  {
+   "url": "https://facebook.example/martinc",
+   "site": "facebook",
+   "handle": "martinc",
+   "name": "Christopher Martin",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 330,
+   "posts": [
+    {
+     "posted_at": "2026-10-09",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2025-12-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christine.martin1998"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mmartin",
+   "site": "facebook",
+   "handle": "mmartin",
+   "name": "Michael Martin",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 120,
+   "posts": [
+    {
+     "posted_at": "2026-11-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-25",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2024-10-14",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christine.martin1998"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/christine.martin1998"
+ ],
+ "target": "https://facebook.example/christine.martin1998",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

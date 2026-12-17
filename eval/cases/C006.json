@@ -1,0 +1,252 @@
+{
+ "id": "C006",
+ "kind": "match",
+ "person": "P006",
+ "typed": {
+  "names": [
+   "Glenda Lopez",
+   "Glenda Webster"
+  ],
+  "dob": "1979-04-05",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "glendalopezx2ew6@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/websterm65",
+   "site": "facebook",
+   "handle": "websterm65",
+   "name": "Michael Webster",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 636,
+   "posts": [
+    {
+     "posted_at": "2026-10-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-04",
+     "text": "New spot in Atlanta, would go again"
+    },
+    {
+     "posted_at": "2025-03-08",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/glenda.lopez19"
+   ]
+  },
+  {
+   "url": "https://facebook.example/glenda.lopez1992",
+   "site": "facebook",
+   "handle": "glenda.lopez1992",
+   "name": "Glenda Lopez",
+   "bio": "29 y/o · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 507,
+   "posts": [
+    {
+     "posted_at": "2026-08-25",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-06-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-01-07",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-12-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-27",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/dlopez1993",
+   "site": "facebook",
+   "handle": "dlopez1993",
+   "name": "Dakota Lopez",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 783,
+   "posts": [
+    {
+     "posted_at": "2026-11-27",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-03",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/glenda.lopez19"
+   ]
+  },
+  {
+   "url": "https://instagram.example/glendalopez1962",
+   "site": "instagram",
+   "handle": "glendalopez1962",
+   "name": "Glenda Lopez",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "May 5",
+   "private": false,
+   "followers": 575,
+   "posts": [
+    {
+     "posted_at": "2026-11-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-05",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-01-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-05-05",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/glenda.lopez19",
+   "site": "instagram",
+   "handle": "glenda.lopez19",
+   "name": "Glenda Lopez",
+   "bio": "Los Angeles | Lee-Hamilton Inc",
+   "location": "Los Angeles, CA",
+   "birthday": "April 5",
+   "private": false,
+   "followers": 107,
+   "posts": [
+    {
+     "posted_at": "2026-11-23",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-10-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-10",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-22",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-05-09",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "Dinner with Shane Lopez"
+    },
+    {
+     "posted_at": "2025-04-05",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2024-09-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-04-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/slopez1971",
+    "https://facebook.example/websterm65",
+    "https://facebook.example/dlopez1993"
+   ]
+  },
+  {
+   "url": "https://facebook.example/slopez1971",
+   "site": "facebook",
+   "handle": "slopez1971",
+   "name": "Shane Lopez",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 562,
+   "posts": [
+    {
+     "posted_at": "2026-04-30",
+     "text": "New spot in Anchorage, would go again"
+    },
+    {
+     "posted_at": "2026-04-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-21",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/glenda.lopez19"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/glenda.lopez19",
+ "expect": {
+  "same": [
+   "https://instagram.example/glenda.lopez19"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/glenda.lopez1992",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://instagram.example/glendalopez1962",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/slopez1971",
+   "https://facebook.example/websterm65",
+   "https://facebook.example/dlopez1993"
+  ]
+ },
+ "why": "one true instagram account; decoys: age, birthday"
+}

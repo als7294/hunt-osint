@@ -1,0 +1,73 @@
+{
+ "id": "P044",
+ "name": "Seth Hill",
+ "first": "Seth",
+ "middle": null,
+ "last": "Hill",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2004-03-30",
+ "age": 22,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "258 Bradley Hill",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-01-23",
+   "to": null
+  },
+  {
+   "address": "684 Tamara Forest",
+   "city": "Detroit",
+   "state": "MI",
+   "from": "2013-07-27",
+   "to": "2017-01-23"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Victoria Hill",
+   "relation": "brother",
+   "age": 25,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Karl Hill",
+   "relation": "aunt",
+   "age": 58,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Cameron Hill",
+   "relation": "father",
+   "age": 65,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Victoria Hill",
+   "relation": "sister",
+   "age": 32,
+   "city": "New Orleans",
+   "state": "LA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Ramirez, Trujillo and Rose Inc",
+   "title": "Occupational Therapist",
+   "from": "2025-03-16",
+   "to": null
+  }
+ ],
+ "emails": [
+  "shillvav2f@mail.example"
+ ],
+ "phones": [
+  "+19842930651"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

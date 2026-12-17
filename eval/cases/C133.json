@@ -1,0 +1,59 @@
+{
+ "id": "C133",
+ "kind": "abstain",
+ "person": "P133",
+ "typed": {
+  "names": [
+   "Jeffrey Fleming"
+  ],
+  "dob": "2007-05-10",
+  "city": "San Jose, CA",
+  "handles": [],
+  "emails": [
+   "jeffreyfleminghlhb2@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jfleming31",
+   "site": "facebook",
+   "handle": "jfleming31",
+   "name": "Jeffrey Fleming",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 21,
+   "posts": [
+    {
+     "posted_at": "2024-08-19",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@jeffrey_fleming1969",
+   "site": "tiktok",
+   "handle": "jeffrey_fleming1969",
+   "name": "Jeffrey Fleming",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 25,
+   "posts": [
+    {
+     "posted_at": "2026-06-17",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

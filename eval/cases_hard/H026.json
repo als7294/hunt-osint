@@ -1,0 +1,125 @@
+{
+ "id": "H026",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH026",
+ "typed": {
+  "names": [
+   "Lisa Lopez",
+   "Lisa Tonya Lopez",
+   "Lisa Brannigan"
+  ],
+  "dob": "1966-03-13",
+  "city": "Oklahoma City, OK",
+  "handles": [],
+  "emails": [
+   "lisalopezgppdo@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@llopez",
+   "site": "tiktok",
+   "handle": "llopez",
+   "name": "Lisa Brannigan",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": "March 13",
+   "private": false,
+   "followers": 644,
+   "posts": [
+    {
+     "posted_at": "2025-10-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bailey.brannigan7"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lisa.lopez",
+   "site": "facebook",
+   "handle": "lisa.lopez",
+   "name": "Lisa Lopez",
+   "bio": "Roanoke, VA",
+   "location": "Roanoke, VA",
+   "birthday": null,
+   "private": false,
+   "followers": 624,
+   "posts": [
+    {
+     "posted_at": "2026-05-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Sunday in Roanoke"
+    },
+    {
+     "posted_at": "2025-02-15",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/bailey.brannigan7",
+   "site": "facebook",
+   "handle": "bailey.brannigan7",
+   "name": "Bailey Brannigan",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 527,
+   "posts": [
+    {
+     "posted_at": "2026-07-29",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-03",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@llopez"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@llopez",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@llopez"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/lisa.lopez",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/bailey.brannigan7"
+  ]
+ },
+ "why": "Her account under her maiden name Brannigan, her mother's side among its friends and her birthday on it: same. 'Lisa Lopez' in Roanoke, never lived there: not same (city)."
+}

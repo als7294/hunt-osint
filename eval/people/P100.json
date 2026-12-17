@@ -1,0 +1,73 @@
+{
+ "id": "P100",
+ "name": "Cheryl Mathis",
+ "first": "Cheryl",
+ "middle": null,
+ "last": "Mathis",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1963-07-16",
+ "age": 63,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "2306 Walsh Route",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2012-08-07",
+   "to": null
+  },
+  {
+   "address": "957 Phillips Square",
+   "city": "Wilmington",
+   "state": "DE",
+   "from": "1997-05-28",
+   "to": "2012-08-07"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jason Mathis",
+   "relation": "father",
+   "age": 67,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Matthew Mathis",
+   "relation": "son",
+   "age": 52,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Gabriel Mathis",
+   "relation": "cousin",
+   "age": 58,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Edward Mathis",
+   "relation": "sister",
+   "age": 52,
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Chandler-Wheeler",
+   "title": "Librarian",
+   "from": "2021-12-27",
+   "to": null
+  }
+ ],
+ "emails": [
+  "cmathisvfzl8@mail.example"
+ ],
+ "phones": [
+  "+15673902540"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

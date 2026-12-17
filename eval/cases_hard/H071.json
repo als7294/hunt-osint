@@ -1,0 +1,153 @@
+{
+ "id": "H071",
+ "kind": "match",
+ "split": "hard",
+ "trap": "typo",
+ "person": "PH071",
+ "typed": {
+  "names": [
+   "Steven Perry",
+   "Steven Justin Perry"
+  ],
+  "dob": "1993-03-01",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "stevenperryupb7n@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rowanperry16",
+   "site": "facebook",
+   "handle": "rowanperry16",
+   "name": "Rowan Perry",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 744,
+   "posts": [
+    {
+     "posted_at": "2026-06-04",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-21",
+     "text": "Sunday in Columbia"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@steven.perry"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@steven.perry",
+   "site": "tiktok",
+   "handle": "steven.perry",
+   "name": "🌴 Steven Perry",
+   "bio": "Chicaog 💯",
+   "location": "Chicago, IL",
+   "birthday": "March 1",
+   "private": false,
+   "followers": 551,
+   "posts": [
+    {
+     "posted_at": "2026-11-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nicole.perry15",
+    "https://facebook.example/brian.perry57",
+    "https://facebook.example/rowanperry16"
+   ]
+  },
+  {
+   "url": "https://facebook.example/brian.perry57",
+   "site": "facebook",
+   "handle": "brian.perry57",
+   "name": "Brian Perry",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 857,
+   "posts": [
+    {
+     "posted_at": "2026-11-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-10-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-04",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@steven.perry"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicole.perry15",
+   "site": "facebook",
+   "handle": "nicole.perry15",
+   "name": "Nicole Perry",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 286,
+   "posts": [
+    {
+     "posted_at": "2026-11-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-11-06",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2026-01-04",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@steven.perry"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@steven.perry",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@steven.perry"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/nicole.perry15",
+   "https://facebook.example/brian.perry57",
+   "https://facebook.example/rowanperry16"
+  ]
+ },
+ "why": "'🌴 Steven Perry' and 'Chicaog' are their name and city with a typo or emoji; their birthday and relatives among its friends: same."
+}

@@ -1,0 +1,71 @@
+{
+ "id": "C211",
+ "kind": "next",
+ "person": "P211",
+ "typed": {
+  "names": [
+   "Nicholas Flores",
+   "Nicholas Isaac Flores"
+  ],
+  "dob": "1981-12-15",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "info@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/floresj41",
+   "site": "facebook",
+   "handle": "floresj41",
+   "name": "Joanne Flores",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 759,
+   "posts": [
+    {
+     "posted_at": "2026-10-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-13",
+     "text": "Sunday in Albuquerque"
+    }
+   ],
+   "friends": [],
+   "likers": [
+    "https://instagram.example/lena.watson21",
+    "https://instagram.example/zacharywilliams15",
+    "https://instagram.example/david_harper",
+    "https://instagram.example/chelsea.jones69",
+    "https://instagram.example/cassie.mcdowell2000",
+    "https://instagram.example/angel.whitehead1983"
+   ]
+  }
+ ],
+ "tried": [
+  "Nicholas Flores New York",
+  "info@mail.example",
+  "Joanne Flores Albuquerque"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "likers",
+   "value": "https://facebook.example/floresj41",
+   "site": null
+  }
+ },
+ "why": "the relative's account is found but the person isn't among its friends: open the likes on the relative's posts"
+}

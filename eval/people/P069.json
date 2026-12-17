@@ -1,0 +1,80 @@
+{
+ "id": "P069",
+ "name": "Taylor Sparks",
+ "first": "Taylor",
+ "middle": null,
+ "last": "Sparks",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2005-12-19",
+ "age": 20,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "57443 Michael Street",
+   "city": "Charleston",
+   "state": "WV",
+   "from": "2023-04-21",
+   "to": null
+  },
+  {
+   "address": "73 Manning Route",
+   "city": "Miami",
+   "state": "FL",
+   "from": "2021-02-12",
+   "to": "2023-04-21"
+  },
+  {
+   "address": "176 Hill Causeway",
+   "city": "Burlington",
+   "state": "VT",
+   "from": "2017-10-16",
+   "to": "2021-02-12"
+  },
+  {
+   "address": "8511 Henry Pass",
+   "city": "Nashville",
+   "state": "TN",
+   "from": "2015-07-29",
+   "to": "2017-10-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Michael Sparks",
+   "relation": "brother",
+   "age": 64,
+   "city": "Des Moines",
+   "state": "IA"
+  },
+  {
+   "name": "Stephen Sparks",
+   "relation": "mother",
+   "age": 62,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Susan Sparks",
+   "relation": "aunt",
+   "age": 64,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Hammond-Welch LLC",
+   "title": "Medical Assistant",
+   "from": "2025-07-24",
+   "to": null
+  }
+ ],
+ "emails": [
+  "tsparksdpn9k@mail.example"
+ ],
+ "phones": [
+  "+15139333882"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

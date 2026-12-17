@@ -1,0 +1,55 @@
+{
+ "id": "C126",
+ "kind": "abstain",
+ "person": "P126",
+ "typed": {
+  "names": [
+   "Steven Jones",
+   "Steven Anthony Jones"
+  ],
+  "dob": "1984-02-03",
+  "city": "Nashville, TN",
+  "handles": [],
+  "emails": [
+   "steven.jonesb3chg@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/steven.jones17",
+   "site": "instagram",
+   "handle": "steven.jones17",
+   "name": "Steven Jones",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 40,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/steven.jones",
+   "site": "x",
+   "handle": "steven.jones",
+   "name": "Steven Jones",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 29,
+   "posts": [
+    {
+     "posted_at": "2025-05-25",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

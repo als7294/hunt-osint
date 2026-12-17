@@ -1,0 +1,38 @@
+{
+ "id": "C169",
+ "kind": "abstain",
+ "person": "P169",
+ "typed": {
+  "names": [
+   "Jean Baker",
+   "Jean Mary Baker",
+   "Jean Leach"
+  ],
+  "dob": "1980-04-18",
+  "city": "Indianapolis, IN",
+  "handles": [],
+  "emails": [
+   "jeanbakerler35@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/jbaker",
+   "site": "instagram",
+   "handle": "jbaker",
+   "name": "Jean Baker",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 30,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

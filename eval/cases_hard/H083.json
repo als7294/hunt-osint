@@ -1,0 +1,180 @@
+{
+ "id": "H083",
+ "kind": "match",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH083",
+ "typed": {
+  "names": [
+   "Annette Robinson"
+  ],
+  "dob": "2001-10-21",
+  "city": "Albuquerque, NM",
+  "handles": [],
+  "emails": [
+   "annetterobinsonw9797@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/annette_robinson",
+   "site": "facebook",
+   "handle": "annette_robinson",
+   "name": "Annette Robinson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 194,
+   "posts": [
+    {
+     "posted_at": "2026-10-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-17",
+     "text": "Quick trip to Albuquerque!"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/stephanie_robinson34",
+   "site": "facebook",
+   "handle": "stephanie_robinson34",
+   "name": "Stephanie Robinson",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 858,
+   "posts": [
+    {
+     "posted_at": "2026-07-04",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-11-25",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@arobinson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ricky_robinson",
+   "site": "facebook",
+   "handle": "ricky_robinson",
+   "name": "Ricky Robinson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 228,
+   "posts": [
+    {
+     "posted_at": "2025-12-29",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-03",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@arobinson"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@arobinson",
+   "site": "tiktok",
+   "handle": "arobinson",
+   "name": "Annette Robinson",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": "October 21",
+   "private": false,
+   "followers": 133,
+   "posts": [
+    {
+     "posted_at": "2026-08-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ricky_robinson",
+    "https://facebook.example/stephanie_robinson34",
+    "https://facebook.example/justin.robinson86"
+   ]
+  },
+  {
+   "url": "https://facebook.example/justin.robinson86",
+   "site": "facebook",
+   "handle": "justin.robinson86",
+   "name": "Justin Robinson",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 434,
+   "posts": [
+    {
+     "posted_at": "2026-09-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-17",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@arobinson"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@arobinson",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@arobinson"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/annette_robinson"
+  ],
+  "relatives": [
+   "https://facebook.example/ricky_robinson",
+   "https://facebook.example/stephanie_robinson34",
+   "https://facebook.example/justin.robinson86"
+  ]
+ },
+ "why": "A namesake whose only link to Albuquerque is one caption: not enough. The account with their birthday and relatives: same."
+}

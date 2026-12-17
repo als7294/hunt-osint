@@ -1,0 +1,27 @@
+{
+ "id": "C205",
+ "kind": "next",
+ "person": "P205",
+ "typed": {
+  "names": [
+   "Judith Park"
+  ],
+  "dob": "2006-04-17",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "judithparkp81u8@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Judith Park Los Angeles",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "H036",
+ "kind": "match",
+ "split": "hard",
+ "trap": "moved",
+ "person": "PH036",
+ "typed": {
+  "names": [
+   "Gerald Vega",
+   "Gerald Lance Vega"
+  ],
+  "dob": "1958-03-04",
+  "city": "Milwaukee, WI",
+  "handles": [],
+  "emails": [
+   "gvegamv3ua@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/geraldvega",
+   "site": "facebook",
+   "handle": "geraldvega",
+   "name": "Gerald Vega",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 621,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/michaelvega",
+   "site": "facebook",
+   "handle": "michaelvega",
+   "name": "Michael Vega",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 318,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-22",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/gerald_vega90"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gerald_vega90",
+   "site": "facebook",
+   "handle": "gerald_vega90",
+   "name": "Gerald Vega",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": "March 4",
+   "private": false,
+   "followers": 547,
+   "posts": [
+    {
+     "posted_at": "2026-10-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-26",
+     "text": "Sunday in Milwaukee"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/maria.vega",
+    "https://facebook.example/michaelvega",
+    "https://facebook.example/avega48"
+   ]
+  },
+  {
+   "url": "https://facebook.example/avega48",
+   "site": "facebook",
+   "handle": "avega48",
+   "name": "Dorian Vega",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 102,
+   "posts": [
+    {
+     "posted_at": "2026-07-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-14",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-02-20",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/gerald_vega90"
+   ]
+  },
+  {
+   "url": "https://facebook.example/maria.vega",
+   "site": "facebook",
+   "handle": "maria.vega",
+   "name": "Maria Vega",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 728,
+   "posts": [
+    {
+     "posted_at": "2026-06-04",
+     "text": "Sunday in San Francisco"
+    },
+    {
+     "posted_at": "2025-03-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/gerald_vega90"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/gerald_vega90",
+ "expect": {
+  "same": [
+   "https://facebook.example/gerald_vega90"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/geraldvega"
+  ],
+  "relatives": [
+   "https://facebook.example/maria.vega",
+   "https://facebook.example/michaelvega",
+   "https://facebook.example/avega48"
+  ]
+ },
+ "why": "The true account's bio still says Little Rock, where they lived until 2015-02-20: a city from their history, with relatives among its friends: same. 'Gerald Vega' in Los Angeles (they lived there too) with nothing else: not enough, not a rule-out (only a city never lived in rules out)."
+}

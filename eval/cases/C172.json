@@ -1,0 +1,78 @@
+{
+ "id": "C172",
+ "kind": "abstain",
+ "person": "P172",
+ "typed": {
+  "names": [
+   "Benjamin Wilson",
+   "Benjamin Terry Wilson"
+  ],
+  "dob": "1977-08-17",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "benjamin.wilsond2j5e@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/bwilson69",
+   "site": "facebook",
+   "handle": "bwilson69",
+   "name": "Benjamin Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 30,
+   "posts": [
+    {
+     "posted_at": "2025-07-03",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/benjamin_wilson",
+   "site": "instagram",
+   "handle": "benjamin_wilson",
+   "name": "Benjamin Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 33,
+   "posts": [
+    {
+     "posted_at": "2026-02-25",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@benjamin_wilson1974",
+   "site": "tiktok",
+   "handle": "benjamin_wilson1974",
+   "name": "Benjamin Wilson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 30,
+   "posts": [
+    {
+     "posted_at": "2026-07-24",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

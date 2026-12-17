@@ -1,0 +1,218 @@
+{
+ "id": "C013",
+ "kind": "match",
+ "person": "P013",
+ "typed": {
+  "names": [
+   "Amanda Richards",
+   "Amanda Jeanette Richards"
+  ],
+  "dob": "1995-06-30",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "amanda.richardsdkjpr@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/richardsa",
+   "site": "facebook",
+   "handle": "richardsa",
+   "name": "Amanda Richards",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 76,
+   "posts": [
+    {
+     "posted_at": "2026-09-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-13",
+     "text": "New spot in Seattle, would go again"
+    },
+    {
+     "posted_at": "2025-01-08",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@amanda.richards2"
+   ]
+  },
+  {
+   "url": "https://facebook.example/richardsk1988",
+   "site": "facebook",
+   "handle": "richardsk1988",
+   "name": "Katrina Richards",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 44,
+   "posts": [
+    {
+     "posted_at": "2026-09-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-10",
+     "text": "New spot in Salt Lake City, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@amanda.richards2"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@amanda.richards2",
+   "site": "tiktok",
+   "handle": "amanda.richards2",
+   "name": "Amanda Richards",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "June 30",
+   "private": false,
+   "followers": 373,
+   "posts": [
+    {
+     "posted_at": "2026-09-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-20",
+     "text": "Dinner with Amanda Richards"
+    },
+    {
+     "posted_at": "2025-08-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-30",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-20",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2024-06-30",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/richardsa",
+    "https://facebook.example/ryanrichards80",
+    "https://facebook.example/richardsk1988"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ryanrichards80",
+   "site": "facebook",
+   "handle": "ryanrichards80",
+   "name": "Ryan Richards",
+   "bio": "Boise, ID",
+   "location": "Boise, ID",
+   "birthday": null,
+   "private": false,
+   "followers": 479,
+   "posts": [
+    {
+     "posted_at": "2026-02-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-01",
+     "text": "Sunday in Boise"
+    },
+    {
+     "posted_at": "2024-08-28",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@amanda.richards2"
+   ]
+  },
+  {
+   "url": "https://instagram.example/amanda_richards10",
+   "site": "instagram",
+   "handle": "amanda_richards10",
+   "name": "Amanda Richards",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "July 28",
+   "private": false,
+   "followers": 279,
+   "posts": [
+    {
+     "posted_at": "2026-11-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-12-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-28",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-07-22",
+     "text": "New spot in Dallas, would go again"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-28",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@amanda.richards2",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@amanda.richards2"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/amanda_richards10",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/richardsa",
+   "https://facebook.example/ryanrichards80",
+   "https://facebook.example/richardsk1988"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday"
+}

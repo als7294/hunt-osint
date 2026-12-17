@@ -1,0 +1,251 @@
+{
+ "id": "C120",
+ "kind": "match",
+ "person": "P120",
+ "typed": {
+  "names": [
+   "Michael Garrison"
+  ],
+  "dob": "1953-03-01",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "michael.garrisonrrscy@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/michael.garrison1988",
+   "site": "facebook",
+   "handle": "michael.garrison1988",
+   "name": "Michael Garrison",
+   "bio": "Family first · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": "March 1",
+   "private": false,
+   "followers": 546,
+   "posts": [
+    {
+     "posted_at": "2026-10-26",
+     "text": "Dinner with Barbara Garrison"
+    },
+    {
+     "posted_at": "2026-08-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-31",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-03-01",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/barbara_garrison1994",
+    "https://facebook.example/patricia_garrison1996",
+    "https://facebook.example/jgarrison41"
+   ]
+  },
+  {
+   "url": "https://facebook.example/barbara_garrison1994",
+   "site": "facebook",
+   "handle": "barbara_garrison1994",
+   "name": "Barbara Garrison",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 849,
+   "posts": [
+    {
+     "posted_at": "2026-07-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-06-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael.garrison1988"
+   ]
+  },
+  {
+   "url": "https://instagram.example/michael.garrison",
+   "site": "instagram",
+   "handle": "michael.garrison",
+   "name": "Michael Garrison",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "April 1",
+   "private": false,
+   "followers": 515,
+   "posts": [
+    {
+     "posted_at": "2026-11-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-11-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2025-04-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-04-01",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jgarrison41",
+   "site": "facebook",
+   "handle": "jgarrison41",
+   "name": "Jonathan Garrison",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 358,
+   "posts": [
+    {
+     "posted_at": "2025-10-17",
+     "text": "Sunday in Columbia"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-31",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael.garrison1988"
+   ]
+  },
+  {
+   "url": "https://facebook.example/patricia_garrison1996",
+   "site": "facebook",
+   "handle": "patricia_garrison1996",
+   "name": "Patricia Garrison",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 597,
+   "posts": [
+    {
+     "posted_at": "2026-04-29",
+     "text": "Sunday in Austin"
+    },
+    {
+     "posted_at": "2025-12-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-02",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/michael.garrison1988"
+   ]
+  },
+  {
+   "url": "https://instagram.example/michael_garrison1999",
+   "site": "instagram",
+   "handle": "michael_garrison1999",
+   "name": "Michael Garrison",
+   "bio": "52 y/o · Los Angeles",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 181,
+   "posts": [
+    {
+     "posted_at": "2026-08-30",
+     "text": "New spot in Los Angeles, would go again"
+    },
+    {
+     "posted_at": "2026-07-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-29",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://facebook.example/michael.garrison1988",
+ "expect": {
+  "same": [
+   "https://facebook.example/michael.garrison1988"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/michael.garrison",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://instagram.example/michael_garrison1999",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/barbara_garrison1994",
+   "https://facebook.example/patricia_garrison1996",
+   "https://facebook.example/jgarrison41"
+  ]
+ },
+ "why": "one true facebook account; decoys: birthday, age"
+}

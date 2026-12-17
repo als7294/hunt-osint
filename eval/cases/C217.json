@@ -1,0 +1,30 @@
+{
+ "id": "C217",
+ "kind": "next",
+ "person": "P217",
+ "typed": {
+  "names": [
+   "Kevin Stokes",
+   "Kevin Ryan Stokes"
+  ],
+  "dob": "1988-09-15",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "kevinstokesht549@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Kevin Stokes Dallas"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "kevinstokesht549",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

@@ -1,0 +1,184 @@
+{
+ "id": "H044",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH044",
+ "typed": {
+  "names": [
+   "Dylan Lopez",
+   "Dylan Scott Lopez"
+  ],
+  "dob": "1977-03-12",
+  "city": "Memphis, TN",
+  "handles": [],
+  "emails": [
+   "dylanlopezk8s36@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@dlopez84",
+   "site": "tiktok",
+   "handle": "dlopez84",
+   "name": "Dylan Lopez",
+   "bio": "16 y/o · Memphis 🏀",
+   "location": "Memphis, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 129,
+   "posts": [
+    {
+     "posted_at": "2026-11-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/jesus.lopez94",
+   "site": "facebook",
+   "handle": "jesus.lopez94",
+   "name": "Jesus Lopez",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 369,
+   "posts": [
+    {
+     "posted_at": "2026-11-01",
+     "text": "Sunday in El Paso"
+    },
+    {
+     "posted_at": "2026-07-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-19",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/dylan_lopez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jlopez28",
+   "site": "facebook",
+   "handle": "jlopez28",
+   "name": "Jacob Lopez",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": null,
+   "private": false,
+   "followers": 671,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-10",
+     "text": "Sunday in Seattle"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/dylan_lopez"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christopher_lopez",
+   "site": "facebook",
+   "handle": "christopher_lopez",
+   "name": "Christopher Lopez",
+   "bio": "Tucson, AZ",
+   "location": "Tucson, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 876,
+   "posts": [
+    {
+     "posted_at": "2026-06-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-21",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-12",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/dylan_lopez"
+   ]
+  },
+  {
+   "url": "https://instagram.example/dylan_lopez",
+   "site": "instagram",
+   "handle": "dylan_lopez",
+   "name": "Dylan Lopez",
+   "bio": "Memphis, TN",
+   "location": "Memphis, TN",
+   "birthday": "March 12",
+   "private": false,
+   "followers": 135,
+   "posts": [
+    {
+     "posted_at": "2026-11-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Sunday in Memphis"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jesus.lopez94",
+    "https://facebook.example/jlopez28",
+    "https://facebook.example/christopher_lopez"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/dylan_lopez",
+ "expect": {
+  "same": [
+   "https://instagram.example/dylan_lopez"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@dlopez84",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jesus.lopez94",
+   "https://facebook.example/jlopez28",
+   "https://facebook.example/christopher_lopez"
+  ]
+ },
+ "why": "'Dylan Lopez' is 49; a namesake in Memphis whose recent bio says 16 y/o and whose posts are all from the last months: not same (age). The account with their birthday and relatives: same."
+}

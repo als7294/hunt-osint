@@ -1,0 +1,29 @@
+{
+ "id": "C200",
+ "kind": "next",
+ "person": "P200",
+ "typed": {
+  "names": [
+   "Sarah Ross",
+   "Sarah Tracey Ross",
+   "Sarah Johnson"
+  ],
+  "dob": "1960-03-18",
+  "city": "Billings, MT",
+  "handles": [],
+  "emails": [
+   "srossd53es@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Sarah Ross Billings",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "C202",
+ "kind": "next",
+ "person": "P202",
+ "typed": {
+  "names": [
+   "Sharon Stevenson",
+   "Sharon Mary Stevenson",
+   "Sharon Chandler"
+  ],
+  "dob": "1984-06-20",
+  "city": "Miami, FL",
+  "handles": [],
+  "emails": [
+   "sstevensonxk9rz@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Sharon Stevenson Miami"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "sstevensonxk9rz",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

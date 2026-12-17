@@ -1,0 +1,153 @@
+{
+ "id": "H047",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH047",
+ "typed": {
+  "names": [
+   "Tracey Gardner",
+   "Tracey Angel Gardner"
+  ],
+  "dob": "2006-09-20",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "traceygardnerumqy9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/justin.gardner49",
+   "site": "facebook",
+   "handle": "justin.gardner49",
+   "name": "Justin Gardner",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 82,
+   "posts": [
+    {
+     "posted_at": "2026-05-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tracey.gardner"
+   ]
+  },
+  {
+   "url": "https://facebook.example/douglasgardner",
+   "site": "facebook",
+   "handle": "douglasgardner",
+   "name": "Douglas Gardner",
+   "bio": "Omaha, NE",
+   "location": "Omaha, NE",
+   "birthday": null,
+   "private": false,
+   "followers": 828,
+   "posts": [
+    {
+     "posted_at": "2026-11-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-10-20",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tracey.gardner"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@tracey.gardner",
+   "site": "tiktok",
+   "handle": "tracey.gardner",
+   "name": "Tracey Gardner",
+   "bio": "16 y/o · New York",
+   "location": "New York, NY",
+   "birthday": "September 20",
+   "private": false,
+   "followers": 537,
+   "posts": [
+    {
+     "posted_at": "2026-06-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2022-10-08",
+     "text": "first post!!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/douglasgardner",
+    "https://facebook.example/justin.gardner49",
+    "https://facebook.example/mitchell.gardner45"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mitchell.gardner45",
+   "site": "facebook",
+   "handle": "mitchell.gardner45",
+   "name": "Mitchell Gardner",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 781,
+   "posts": [
+    {
+     "posted_at": "2026-08-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-25",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@tracey.gardner"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@tracey.gardner",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@tracey.gardner"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/douglasgardner",
+   "https://facebook.example/justin.gardner49",
+   "https://facebook.example/mitchell.gardner45"
+  ]
+ },
+ "why": "'16 y/o' on an account whose first post is over four years old; they are 20 now: the bio was written at 16. Relatives among its friends and their birthday: same, not an age rule-out."
+}

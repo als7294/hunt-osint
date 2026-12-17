@@ -1,0 +1,55 @@
+{
+ "id": "C168",
+ "kind": "abstain",
+ "person": "P168",
+ "typed": {
+  "names": [
+   "Tara Odom",
+   "Tara Jessica Odom"
+  ],
+  "dob": "1955-12-01",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "tara.odomo76e2@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/taraodom",
+   "site": "facebook",
+   "handle": "taraodom",
+   "name": "Tara Odom",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 38,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/tara_odom",
+   "site": "instagram",
+   "handle": "tara_odom",
+   "name": "Tara Odom",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 40,
+   "posts": [
+    {
+     "posted_at": "2025-06-29",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

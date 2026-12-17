@@ -1,0 +1,179 @@
+{
+ "id": "C231",
+ "kind": "note",
+ "person": "P231",
+ "typed": {
+  "names": [
+   "Ryan Stevenson",
+   "Ryan Steve Stevenson"
+  ],
+  "dob": "1950-12-18",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "ryan.stevensonuueqg@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/rstevenson",
+   "site": "facebook",
+   "handle": "rstevenson",
+   "name": "Ryan Stevenson",
+   "bio": "Chicago | Kidd, Dixon and Martinez Resorts Corp",
+   "location": "Chicago, IL",
+   "birthday": "December 18",
+   "private": false,
+   "followers": 589,
+   "posts": [
+    {
+     "posted_at": "2026-11-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-18",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-08-07",
+     "text": "Dinner with James Stevenson"
+    },
+    {
+     "posted_at": "2025-07-13",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-04-29",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2025-03-04",
+     "text": "New spot in Chicago, would go again"
+    },
+    {
+     "posted_at": "2024-12-18",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jamesstevenson",
+    "https://facebook.example/lstevenson",
+    "https://facebook.example/michelle.stevenson1977"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jamesstevenson",
+   "site": "facebook",
+   "handle": "jamesstevenson",
+   "name": "James Stevenson",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 445,
+   "posts": [
+    {
+     "posted_at": "2026-09-19",
+     "text": "New spot in Albuquerque, would go again"
+    },
+    {
+     "posted_at": "2026-06-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rstevenson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lstevenson",
+   "site": "facebook",
+   "handle": "lstevenson",
+   "name": "Lena Stevenson",
+   "bio": "Boston, MA",
+   "location": "Boston, MA",
+   "birthday": null,
+   "private": false,
+   "followers": 258,
+   "posts": [
+    {
+     "posted_at": "2025-11-14",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rstevenson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michelle.stevenson1977",
+   "site": "facebook",
+   "handle": "michelle.stevenson1977",
+   "name": "Michelle Stevenson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 80,
+   "posts": [
+    {
+     "posted_at": "2026-06-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-24",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rstevenson"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/rstevenson"
+ ],
+ "target": "https://facebook.example/rstevenson",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

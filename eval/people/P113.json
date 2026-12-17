@@ -1,0 +1,74 @@
+{
+ "id": "P113",
+ "name": "Nathaniel Nolan",
+ "first": "Nathaniel",
+ "middle": "Gerald",
+ "last": "Nolan",
+ "maiden_name": null,
+ "aliases": [
+  "Nathaniel G Nolan"
+ ],
+ "dob": "1975-02-07",
+ "age": 51,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "167 Robinson Square",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2014-08-28",
+   "to": null
+  },
+  {
+   "address": "676 Burns Road",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2004-05-18",
+   "to": "2014-08-28"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "April Nolan",
+   "relation": "aunt",
+   "age": 70,
+   "city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "name": "Lisa Nolan",
+   "relation": "sister",
+   "age": 65,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michael Nolan",
+   "relation": "father",
+   "age": 19,
+   "city": "Jacksonville",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Perkins-Riley Inc",
+   "title": "Waiter/Waitress",
+   "from": "2021-08-01",
+   "to": null
+  },
+  {
+   "name": "Butler, Chavez and Mendez Catering Inc",
+   "title": "Hotel Desk Clerk",
+   "from": "1993-12-13",
+   "to": "2021-08-01"
+  }
+ ],
+ "emails": [
+  "nathaniel.nolanl9njc@mail.example"
+ ],
+ "phones": [
+  "+17133051476"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "P114",
+ "name": "Julian Cortez",
+ "first": "Julian",
+ "middle": "Ronnie",
+ "last": "Cortez",
+ "maiden_name": null,
+ "aliases": [
+  "Julian R Cortez"
+ ],
+ "dob": "1993-01-31",
+ "age": 33,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "56 Sherry Key",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2014-06-05",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Rita Cortez",
+   "relation": "cousin",
+   "age": 40,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Anthony Cortez",
+   "relation": "son",
+   "age": 18,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Craig Cortez",
+   "relation": "sister",
+   "age": 53,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Jacob Cortez",
+   "relation": "father",
+   "age": 42,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Wendy Cortez",
+   "relation": "daughter",
+   "age": 50,
+   "city": "Portland",
+   "state": "OR"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Ramos, Thompson and Evans Corp",
+   "title": "Paralegal",
+   "from": "2022-01-19",
+   "to": null
+  },
+  {
+   "name": "Dickson-Foley Public Works LLC",
+   "title": "Paralegal",
+   "from": "2016-07-28",
+   "to": "2018-12-16"
+  },
+  {
+   "name": "Mcgrath Partners Corp",
+   "title": "Paralegal",
+   "from": "2018-12-16",
+   "to": "2022-01-19"
+  }
+ ],
+ "emails": [
+  "jcortezih98f@mail.example"
+ ],
+ "phones": [
+  "+17636781084"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

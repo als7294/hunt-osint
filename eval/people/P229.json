@@ -1,0 +1,80 @@
+{
+ "id": "P229",
+ "name": "Charlie Harris",
+ "first": "Charlie",
+ "middle": null,
+ "last": "Harris",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1958-10-03",
+ "age": 68,
+ "gender": "Non-Binary",
+ "addresses": [
+  {
+   "address": "1798 Durham Plain Road",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2023-03-12",
+   "to": null
+  },
+  {
+   "address": "98269 Chelsey Plaza",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2002-03-25",
+   "to": "2023-03-12"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Carol Harris",
+   "relation": "mother",
+   "age": 63,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Michael Harris",
+   "relation": "son",
+   "age": 29,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Anthony Harris",
+   "relation": "father",
+   "age": 76,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Joanna Harris",
+   "relation": "sister",
+   "age": 18,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Jay Harris",
+   "relation": "cousin",
+   "age": 29,
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Fernandez, Cruz and Williamson Inc",
+   "title": "Waiter/Waitress",
+   "from": "2020-12-08",
+   "to": null
+  }
+ ],
+ "emails": [
+  "charlieharrisaf8da@mail.example"
+ ],
+ "phones": [
+  "+19154192971"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "P076",
+ "name": "Dylan Lopez",
+ "first": "Dylan",
+ "middle": "Scott",
+ "last": "Lopez",
+ "maiden_name": null,
+ "aliases": [
+  "Dylan S Lopez"
+ ],
+ "dob": "1977-03-12",
+ "age": 49,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "651 Erika Heights",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2010-05-16",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Jesus Lopez",
+   "relation": "son",
+   "age": 38,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Jacob Lopez",
+   "relation": "aunt",
+   "age": 28,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Christopher Lopez",
+   "relation": "spouse",
+   "age": 18,
+   "city": "Tucson",
+   "state": "AZ"
+  },
+  {
+   "name": "Holly Lopez",
+   "relation": "daughter",
+   "age": 25,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Melissa Lopez",
+   "relation": "mother",
+   "age": 31,
+   "city": "Salt Lake City",
+   "state": "UT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Matthews-Murray Inc",
+   "title": "Administrative Assistant",
+   "from": "2020-09-15",
+   "to": null
+  },
+  {
+   "name": "Sims, Smith and Martinez Works Corp",
+   "title": "Warehouse Worker",
+   "from": "1995-09-08",
+   "to": "2020-09-15"
+  }
+ ],
+ "emails": [
+  "dylanlopezk8s36@mail.example"
+ ],
+ "phones": [
+  "+15512253313"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

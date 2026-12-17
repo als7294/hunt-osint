@@ -1,0 +1,87 @@
+{
+ "id": "P062",
+ "name": "Matthew Williams",
+ "first": "Matthew",
+ "middle": null,
+ "last": "Williams",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1972-05-26",
+ "age": 54,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "6385 Hall Drive",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "2011-09-28",
+   "to": null
+  },
+  {
+   "address": "5301 Sierra Radial",
+   "city": "Honolulu",
+   "state": "HI",
+   "from": "2004-09-04",
+   "to": "2011-09-28"
+  },
+  {
+   "address": "51725 Prince Lake Road",
+   "city": "Bridgeport",
+   "state": "CT",
+   "from": "2001-02-16",
+   "to": "2004-09-04"
+  },
+  {
+   "address": "1856 Leach Shore Road",
+   "city": "Phoenix",
+   "state": "AZ",
+   "from": "2000-11-06",
+   "to": "2001-02-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Brett Williams",
+   "relation": "spouse",
+   "age": 24,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Michelle Williams",
+   "relation": "son",
+   "age": 39,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Donald Williams",
+   "relation": "aunt",
+   "age": 24,
+   "city": "Billings",
+   "state": "MT"
+  },
+  {
+   "name": "John Williams",
+   "relation": "sister",
+   "age": 78,
+   "city": "Houston",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Ramos Advisory Inc",
+   "title": "Security Guard",
+   "from": "1988-06-23",
+   "to": "2024-12-07"
+  }
+ ],
+ "emails": [
+  "matthewwilliamsx7ifz@mail.example"
+ ],
+ "phones": [
+  "+16066504893"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

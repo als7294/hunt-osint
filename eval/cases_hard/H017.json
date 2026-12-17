@@ -1,0 +1,180 @@
+{
+ "id": "H017",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH017",
+ "typed": {
+  "names": [
+   "Martin Welch"
+  ],
+  "dob": "1956-10-11",
+  "city": "Charlotte, NC",
+  "handles": [],
+  "emails": [
+   "martin.welchuruh2@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/samantha.welch76",
+   "site": "facebook",
+   "handle": "samantha.welch76",
+   "name": "Samantha Welch",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 110,
+   "posts": [
+    {
+     "posted_at": "2026-11-12",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2026-03-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-11",
+     "text": "Sunday in Denver"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/martin_welch26"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rebecca.welch11",
+   "site": "facebook",
+   "handle": "rebecca.welch11",
+   "name": "Rebecca Welch",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 79,
+   "posts": [
+    {
+     "posted_at": "2026-10-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-09-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/martin_welch26"
+   ]
+  },
+  {
+   "url": "https://x.example/martin.welch",
+   "site": "x",
+   "handle": "martin.welch",
+   "name": "M. Welch",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": null,
+   "private": false,
+   "followers": 309,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Sunday in Charlotte"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/martin_welch26",
+   "site": "instagram",
+   "handle": "martin_welch26",
+   "name": "M. Welch",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": "October 11",
+   "private": false,
+   "followers": 526,
+   "posts": [
+    {
+     "posted_at": "2026-09-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-24",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2025-05-16",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/christina_welch",
+    "https://facebook.example/rebecca.welch11",
+    "https://facebook.example/samantha.welch76"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christina_welch",
+   "site": "facebook",
+   "handle": "christina_welch",
+   "name": "Christina Welch",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 122,
+   "posts": [
+    {
+     "posted_at": "2026-11-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-11-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-09-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/martin_welch26"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/martin_welch26",
+ "expect": {
+  "same": [
+   "https://instagram.example/martin_welch26"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/martin.welch"
+  ],
+  "relatives": [
+   "https://facebook.example/christina_welch",
+   "https://facebook.example/rebecca.welch11",
+   "https://facebook.example/samantha.welch76"
+  ]
+ },
+ "why": "'M. Welch' has their birthday (October 11) and relatives among its friends: same. The other 'M. Welch' in Charlotte has only the initial and the city: not enough."
+}

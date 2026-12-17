@@ -1,0 +1,81 @@
+{
+ "id": "P108",
+ "name": "Keith Arnold",
+ "first": "Keith",
+ "middle": "Mitchell",
+ "last": "Arnold",
+ "maiden_name": null,
+ "aliases": [
+  "Keith M Arnold"
+ ],
+ "dob": "1986-04-16",
+ "age": 40,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "7031 Sara Fork Road",
+   "city": "Bridgeport",
+   "state": "CT",
+   "from": "2020-05-18",
+   "to": null
+  },
+  {
+   "address": "35788 Nelson Manor",
+   "city": "Tucson",
+   "state": "AZ",
+   "from": "2018-10-08",
+   "to": "2020-05-18"
+  },
+  {
+   "address": "8283 Antonio Track",
+   "city": "San Antonio",
+   "state": "TX",
+   "from": "2005-05-25",
+   "to": "2018-10-08"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Robin Arnold",
+   "relation": "father",
+   "age": 40,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Julie Arnold",
+   "relation": "mother",
+   "age": 32,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Erika Arnold",
+   "relation": "daughter",
+   "age": 49,
+   "city": "Bridgeport",
+   "state": "CT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Cunningham, Anderson and Stewart",
+   "title": "Office Manager",
+   "from": "2016-02-07",
+   "to": null
+  },
+  {
+   "name": "Mack-Johnson Services LLC",
+   "title": "Financial Advisor",
+   "from": "2010-10-06",
+   "to": "2016-02-07"
+  }
+ ],
+ "emails": [
+  "keitharnoldz6p3w@mail.example"
+ ],
+ "phones": [
+  "+16573545297"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

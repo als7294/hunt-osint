@@ -1,0 +1,184 @@
+{
+ "id": "H003",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH003",
+ "typed": {
+  "names": [
+   "Stephanie Wood",
+   "Stephanie Evans"
+  ],
+  "dob": "1969-07-17",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "stephaniewoodtlvh3@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/monica_evans",
+   "site": "facebook",
+   "handle": "monica_evans",
+   "name": "Monica Evans",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 857,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-23",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/swood72"
+   ]
+  },
+  {
+   "url": "https://x.example/stephanie.wood",
+   "site": "x",
+   "handle": "stephanie.wood",
+   "name": "Stephanie Wood",
+   "bio": "Topeka, KS",
+   "location": "Topeka, KS",
+   "birthday": null,
+   "private": false,
+   "followers": 651,
+   "posts": [
+    {
+     "posted_at": "2026-08-10",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-15",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/bruce.evans37",
+   "site": "facebook",
+   "handle": "bruce.evans37",
+   "name": "Bruce Evans",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 71,
+   "posts": [
+    {
+     "posted_at": "2026-10-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-01",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/swood72"
+   ]
+  },
+  {
+   "url": "https://facebook.example/douglaswood",
+   "site": "facebook",
+   "handle": "douglaswood",
+   "name": "Douglas Wood",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 482,
+   "posts": [
+    {
+     "posted_at": "2026-08-06",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-09-18",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2025-07-19",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/swood72"
+   ]
+  },
+  {
+   "url": "https://instagram.example/swood72",
+   "site": "instagram",
+   "handle": "swood72",
+   "name": "Steph Wood",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "July 17",
+   "private": false,
+   "followers": 313,
+   "posts": [
+    {
+     "posted_at": "2026-07-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-22",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/monica_evans",
+    "https://facebook.example/douglaswood",
+    "https://facebook.example/bruce.evans37"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/swood72",
+ "expect": {
+  "same": [
+   "https://instagram.example/swood72"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/stephanie.wood",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/monica_evans",
+   "https://facebook.example/douglaswood",
+   "https://facebook.example/bruce.evans37"
+  ]
+ },
+ "why": "'Steph Wood' is Stephanie by a common nickname, with their birthday and relatives among its friends: same. The 'Stephanie Wood' in Topeka, a city they never lived in: not same (city)."
+}

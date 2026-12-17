@@ -1,0 +1,162 @@
+{
+ "id": "C229",
+ "kind": "note",
+ "person": "P229",
+ "typed": {
+  "names": [
+   "Charlie Harris"
+  ],
+  "dob": "1958-10-03",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "charlieharrisaf8da@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/charlie_harris2002",
+   "site": "facebook",
+   "handle": "charlie_harris2002",
+   "name": "Charlie Harris",
+   "bio": "Phoenix | Fernandez, Cruz and Williamson Inc",
+   "location": "Phoenix, AZ",
+   "birthday": "October 3",
+   "private": false,
+   "followers": 858,
+   "posts": [
+    {
+     "posted_at": "2025-12-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-03",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-05-23",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Dinner with Carol Harris"
+    },
+    {
+     "posted_at": "2025-02-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-03",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-09-05",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/charris1991",
+    "https://facebook.example/michael.harris10",
+    "https://facebook.example/harrisa28"
+   ]
+  },
+  {
+   "url": "https://facebook.example/charris1991",
+   "site": "facebook",
+   "handle": "charris1991",
+   "name": "Carol Harris",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 234,
+   "posts": [
+    {
+     "posted_at": "2026-07-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-30",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-10-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/charlie_harris2002"
+   ]
+  },
+  {
+   "url": "https://facebook.example/michael.harris10",
+   "site": "facebook",
+   "handle": "michael.harris10",
+   "name": "Michael Harris",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 345,
+   "posts": [
+    {
+     "posted_at": "2025-07-23",
+     "text": "Sunday in El Paso"
+    },
+    {
+     "posted_at": "2025-03-28",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-27",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/charlie_harris2002"
+   ]
+  },
+  {
+   "url": "https://facebook.example/harrisa28",
+   "site": "facebook",
+   "handle": "harrisa28",
+   "name": "Anthony Harris",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 855,
+   "posts": [
+    {
+     "posted_at": "2026-06-11",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-11",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/charlie_harris2002"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/charlie_harris2002"
+ ],
+ "target": "https://facebook.example/charlie_harris2002",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

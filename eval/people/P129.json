@@ -1,0 +1,82 @@
+{
+ "id": "P129",
+ "name": "Mary Kelly",
+ "first": "Mary",
+ "middle": "Lena",
+ "last": "Kelly",
+ "maiden_name": null,
+ "aliases": [
+  "Mary L Kelly"
+ ],
+ "dob": "1960-02-17",
+ "age": 66,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "9255 Robert Square",
+   "city": "Detroit",
+   "state": "MI",
+   "from": "2016-02-16",
+   "to": null
+  },
+  {
+   "address": "607 Gutierrez Estate Road",
+   "city": "Dallas",
+   "state": "TX",
+   "from": "1999-09-22",
+   "to": "2016-02-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Mary Kelly",
+   "relation": "aunt",
+   "age": 52,
+   "city": "Jackson",
+   "state": "MS"
+  },
+  {
+   "name": "Keith Kelly",
+   "relation": "sister",
+   "age": 74,
+   "city": "Minneapolis",
+   "state": "MN"
+  },
+  {
+   "name": "Diane Kelly",
+   "relation": "son",
+   "age": 51,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "Carrie Kelly",
+   "relation": "father",
+   "age": 57,
+   "city": "Portland",
+   "state": "OR"
+  },
+  {
+   "name": "Sergio Kelly",
+   "relation": "cousin",
+   "age": 39,
+   "city": "Providence",
+   "state": "RI"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Wilcox-Williams Health LLC",
+   "title": "Nursing Assistant",
+   "from": "2023-04-02",
+   "to": "2024-01-27"
+  }
+ ],
+ "emails": [
+  "mkellysq4jp@mail.example"
+ ],
+ "phones": [
+  "+18024870330"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

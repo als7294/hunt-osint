@@ -1,0 +1,29 @@
+{
+ "id": "C216",
+ "kind": "next",
+ "person": "P216",
+ "typed": {
+  "names": [
+   "Kevin Brown"
+  ],
+  "dob": "1998-01-07",
+  "city": "Manchester, NH",
+  "handles": [],
+  "emails": [
+   "kevinbrownkljf6@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [
+  "Kevin Brown Manchester"
+ ],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "kevinbrownkljf6",
+   "site": null
+  }
+ },
+ "why": "the email's front is a distinctive username: search it as a handle"
+}

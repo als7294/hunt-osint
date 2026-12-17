@@ -1,0 +1,218 @@
+{
+ "id": "C083",
+ "kind": "match",
+ "person": "P083",
+ "typed": {
+  "names": [
+   "Parker Jacobs",
+   "Parker Jonathan Jacobs"
+  ],
+  "dob": "1992-07-17",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "parkerjacobsqqwvr@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jacobsc57",
+   "site": "facebook",
+   "handle": "jacobsc57",
+   "name": "Cindy Jacobs",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 177,
+   "posts": [
+    {
+     "posted_at": "2026-08-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/parker_jacobs1994"
+   ]
+  },
+  {
+   "url": "https://facebook.example/parker_jacobs1994",
+   "site": "facebook",
+   "handle": "parker_jacobs1994",
+   "name": "Parker Jacobs",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "July 17",
+   "private": false,
+   "followers": 144,
+   "posts": [
+    {
+     "posted_at": "2026-09-19",
+     "text": "Dinner with Cindy Jacobs"
+    },
+    {
+     "posted_at": "2026-08-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-07-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-05",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-04-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-17",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jacobsc57",
+    "https://facebook.example/christopher.jacobs1968",
+    "https://facebook.example/ajacobs"
+   ]
+  },
+  {
+   "url": "https://instagram.example/parker_jacobs25",
+   "site": "instagram",
+   "handle": "parker_jacobs25",
+   "name": "Parker Jacobs",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "August 17",
+   "private": false,
+   "followers": 110,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-17",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/ajacobs",
+   "site": "facebook",
+   "handle": "ajacobs",
+   "name": "Alan Jacobs",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 81,
+   "posts": [
+    {
+     "posted_at": "2026-06-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-30",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/parker_jacobs1994"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christopher.jacobs1968",
+   "site": "facebook",
+   "handle": "christopher.jacobs1968",
+   "name": "Christopher Jacobs",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": null,
+   "private": false,
+   "followers": 790,
+   "posts": [
+    {
+     "posted_at": "2026-04-02",
+     "text": "Sunday in Charlotte"
+    },
+    {
+     "posted_at": "2024-12-20",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/parker_jacobs1994"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/parker_jacobs1994",
+ "expect": {
+  "same": [
+   "https://facebook.example/parker_jacobs1994"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/parker_jacobs25",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jacobsc57",
+   "https://facebook.example/christopher.jacobs1968",
+   "https://facebook.example/ajacobs"
+  ]
+ },
+ "why": "one true facebook account; decoys: birthday"
+}

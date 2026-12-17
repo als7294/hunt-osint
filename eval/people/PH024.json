@@ -1,0 +1,68 @@
+{
+ "id": "PH024",
+ "name": "Rebecca Lopez",
+ "first": "Rebecca",
+ "middle": "Kathleen",
+ "last": "Lopez",
+ "maiden_name": "Hall",
+ "aliases": [
+  "Rebecca K Lopez"
+ ],
+ "dob": "1954-10-30",
+ "age": 72,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "453 Harrison Green",
+   "city": "Fort Worth",
+   "state": "TX",
+   "from": "2025-06-16",
+   "to": null
+  },
+  {
+   "address": "681 Cindy Track",
+   "city": "Milwaukee",
+   "state": "WI",
+   "from": "1996-03-03",
+   "to": "2025-06-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Chad Hall",
+   "relation": "aunt",
+   "age": 18,
+   "city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "name": "Donna Hall",
+   "relation": "father",
+   "age": 74,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Eric Lopez",
+   "relation": "cousin",
+   "age": 61,
+   "city": "Birmingham",
+   "state": "AL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Harris Corp",
+   "title": "Hair Stylist",
+   "from": "2015-12-14",
+   "to": null
+  }
+ ],
+ "emails": [
+  "rlopezrmot5@mail.example"
+ ],
+ "phones": [
+  "+17348726286"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

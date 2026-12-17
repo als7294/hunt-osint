@@ -1,0 +1,185 @@
+{
+ "id": "H055",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH055",
+ "typed": {
+  "names": [
+   "Scott Sexton",
+   "Scott Sean Sexton"
+  ],
+  "dob": "1992-01-22",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "scott.sextonvspy8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/ericasexton95",
+   "site": "facebook",
+   "handle": "ericasexton95",
+   "name": "Erica Sexton",
+   "bio": "San Jose, CA",
+   "location": "San Jose, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 512,
+   "posts": [
+    {
+     "posted_at": "2026-03-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-25",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@scott_sexton58"
+   ]
+  },
+  {
+   "url": "https://x.example/scott.sexton79",
+   "site": "x",
+   "handle": "scott.sexton79",
+   "name": "Scott Sexton",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 471,
+   "posts": [
+    {
+     "posted_at": "2025-08-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-22",
+     "text": "Happy birthday Mom! ❤️ love you"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/richard_sexton8",
+   "site": "facebook",
+   "handle": "richard_sexton8",
+   "name": "Richard Sexton",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 603,
+   "posts": [
+    {
+     "posted_at": "2026-07-15",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-11-18",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@scott_sexton58"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@scott_sexton58",
+   "site": "tiktok",
+   "handle": "scott_sexton58",
+   "name": "Scott Sexton",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 685,
+   "posts": [
+    {
+     "posted_at": "2026-11-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-02",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-01-23",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rsexton",
+    "https://facebook.example/ericasexton95",
+    "https://facebook.example/richard_sexton8"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rsexton",
+   "site": "facebook",
+   "handle": "rsexton",
+   "name": "Rebecca Sexton",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 678,
+   "posts": [
+    {
+     "posted_at": "2026-11-16",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2026-03-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-14",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@scott_sexton58"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@scott_sexton58",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@scott_sexton58"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/scott.sexton79"
+  ],
+  "relatives": [
+   "https://facebook.example/rsexton",
+   "https://facebook.example/ericasexton95",
+   "https://facebook.example/richard_sexton8"
+  ]
+ },
+ "why": "Birthday posts the day after January 22 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

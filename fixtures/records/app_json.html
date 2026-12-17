@@ -1,0 +1,7 @@
+<!-- A script app whose results come from its own JSON feed and are drawn where the DOM can't read them (a canvas),
+as many newer appraiser and court apps do. Fictional. -->
+<html><body><form id="f"><input id="ownerName" placeholder="Owner name"><button>Search</button></form><canvas id="c"></canvas>
+<script>document.getElementById('f').addEventListener('submit', async e => { e.preventDefault();
+  const r = await fetch('api_owners?name=' + encodeURIComponent(document.getElementById('ownerName').value));
+  const d = await r.json(); const g = document.getElementById('c').getContext('2d'); g.fillText(d.Total + ' found', 5, 10); });
+</script></body></html>

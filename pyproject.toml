@@ -1,0 +1,86 @@
+[project]
+name = "hunt-osint"
+version = "0.1.0"
+description = "Local-first OSINT investigation tool: one search, every source, the right person, with proof."
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.12"
+dependencies = [
+    "holehe>=1.61",  # hunt/sources/holehe.py read every module at this release: AUDITED there
+    "huggingface-hub>=1.33.0",  # the picture and face models' local cache (reel.py, face.py, similar.py)
+    "imageio-ffmpeg>=0.7.0",
+    "maigret==0.6.7",  # hunt/sources/maigret.py reads its site database: AUDITED there
+    "nicknames>=1.0.1",
+    "numpy>=2.5.4",
+    "opencv-python-headless>=5.0.0.93",  # face.py: children's face boxes on every scan's hits, and the face match
+    "phonenumbers>=9.0.42",
+    "psutil>=7.2.2",  # scripts/eval_scan.py: memory while a scan runs
+    "pillow-heif>=1.0",  # HEIC photos where macOS's sips isn't there (Windows)
+    "playwright>=1.64.1",
+    "pypdfium2>=5.15.2",  # hunt/intake.py: assignment-sheet PDFs (text layer, and pages as pictures for scans)
+    "pyobjc-framework-vision>=12.2.2 ; sys_platform == 'darwin'",
+    "python-multipart>=0.0.32",
+    "rapidfuzz>=3.14.6",
+    "scipy>=1.18.1",  # similar.py (same-picture check), reel.py (the head's arithmetic)
+    "socid-extractor==0.1.2",  # hunt/sources/_page.known(): Maigret's profile-page parser (MIT); extract() only, never parse()
+    "reverse-geocoder>=1.5.1",
+    "starlette>=1.10.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.22.0",
+    "tzdata>=2025.2",  # zone names on Windows, which has no system zoneinfo
+    "user-scanner==1.5.2.7",  # hunt/sources/user_scanner.py read every module at this release: AUDITED there
+    "uvicorn>=0.54.0",
+    "websockets>=17.4",  # the live panel's WebSocket (uvicorn needs a WebSocket library to serve one)
+    "yt-dlp>=2026.12.12",
+    "facebook-gql-scraper==0.12.0",  # hunt/fbfree.py: Facebook logged out (timeline, comments, search); read before pinning: MIT, its JS runs in mini-racer with no file or network access, it calls only facebook.com
+    "gallery-dl>=1.32.21",  # collect.py: Instagram, X, Threads and Facebook listings with the vault's cookies
+    "instaloader==4.16.1",  # Instagram, logged out (hunt/igfree.py)
+    "ddgs==9.16.1",  # websearch.py: free web search (several engines, MIT), in place of Apify's Google actor
+    "picimagesearch==3.12.11",
+    "tiktokapi==7.3.6",
+    "twscrape==0.21.0",
+    "onnxruntime>=1.20",
+    "trafilatura==2.4.0",  # hunt/extract/web.py: a page's main text (nav, ads, footers left out), Apache-2.0
+    "rapidocr==3.10.0",  # hunt/extract/docs.py: OCR of scanned documents on CPU (ONNX), same on Windows and macOS, Apache-2.0
+]
+
+[project.scripts]
+hunt = "hunt.cli:main"
+
+[project.optional-dependencies]
+face = [
+    "opencv-python-headless>=5.0.0.93",
+]
+
+# torch with CUDA on Windows (the host's RTX 5080 needs the cu134 build: sm_120); the default wheels elsewhere
+[tool.hunt.tools]  # programs in a venv of their own (pc-deps.py builds <HUNT_HOME>/../tools/<name>): their pins clash with Hunt's
+# GHunt main 5ee89392 (2026-04-10; PyPI's 2.3.4 crashes on every Workspace account, issue #605), plus Hunt's own patch
+# for the fields main still doesn't guard (scripts/ghunt_patch.py, applied by pc-deps.py). It pins httpx<0.28, Hunt
+# needs 0.28 (picimagesearch), so it is its own program, run by hunt/lookups.py.
+ghunt = "ghunt @ https://github.com/mxrch/GHunt/archive/5ee893929c51c7a8a665b199bbae04ce85a662b4.zip"
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu134", marker = "sys_platform == 'win32'" }]
+torchvision = [{ index = "pytorch-cu134", marker = "sys_platform == 'win32'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu134"
+url = "https://download.pytorch.org/whl/cu134"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["hunt"]
+
+# Hunt Capture is loaded from <site-packages>/extension (browser.SOURCE); without this an installed Hunt has no
+# extension. Safe at the top level: `uv tool install` gives Hunt an environment of its own. 
+[tool.hatch.build.targets.wheel.force-include]
+"extension" = "extension"
+"fixtures/demo" = "hunt/demo_media"  # hunt demo's pictures and video (hunt/demo.py reads either place)
+
+[tool.uv]
+# PicImageSearch caps lxml below 6 while maigret asks for 6+; maigret runs fine on 5.4 (the host PC has run it that way since 2026-12-04)
+override-dependencies = ["lxml>=5.4.0,<6"]

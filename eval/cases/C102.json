@@ -1,0 +1,290 @@
+{
+ "id": "C102",
+ "kind": "match",
+ "person": "P102",
+ "typed": {
+  "names": [
+   "Gregory Gardner",
+   "Gregory Benjamin Gardner"
+  ],
+  "dob": "2007-09-01",
+  "city": "Columbia, SC",
+  "handles": [],
+  "emails": [
+   "gregorygardnerpv5ze@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/ggardner",
+   "site": "facebook",
+   "handle": "ggardner",
+   "name": "Gail Gardner",
+   "bio": "Birmingham, AL",
+   "location": "Birmingham, AL",
+   "birthday": null,
+   "private": false,
+   "followers": 270,
+   "posts": [
+    {
+     "posted_at": "2026-02-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "Sunday in Birmingham"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/gregorygardner1985"
+   ]
+  },
+  {
+   "url": "https://x.example/gregorygardner57",
+   "site": "x",
+   "handle": "gregorygardner57",
+   "name": "Gregory Albert Gardner",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 137,
+   "posts": [
+    {
+     "posted_at": "2026-10-25",
+     "text": "Sunday in Columbia"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "New spot in Columbia, would go again"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Sunday in Columbia"
+    },
+    {
+     "posted_at": "2024-12-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-12",
+     "text": "Sunday in Columbia"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/sgardner1996",
+   "site": "facebook",
+   "handle": "sgardner1996",
+   "name": "Skyler Gardner",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 237,
+   "posts": [
+    {
+     "posted_at": "2025-11-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-11-14",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/gregorygardner1985"
+   ]
+  },
+  {
+   "url": "https://instagram.example/gregorygardner1985",
+   "site": "instagram",
+   "handle": "gregorygardner1985",
+   "name": "Gregory Gardner",
+   "bio": "Columbia | Bowman-Espinoza",
+   "location": "Columbia, SC",
+   "birthday": "September 1",
+   "private": false,
+   "followers": 258,
+   "posts": [
+    {
+     "posted_at": "2026-07-17",
+     "text": "New spot in Columbia, would go again"
+    },
+    {
+     "posted_at": "2026-04-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Dinner with Skyler Gardner"
+    },
+    {
+     "posted_at": "2025-12-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-01",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-08-10",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sgardner1996",
+    "https://facebook.example/jacobgardner1973",
+    "https://facebook.example/ggardner"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jacobgardner1973",
+   "site": "facebook",
+   "handle": "jacobgardner1973",
+   "name": "Jacob Gardner",
+   "bio": "Milwaukee, WI",
+   "location": "Milwaukee, WI",
+   "birthday": null,
+   "private": false,
+   "followers": 852,
+   "posts": [
+    {
+     "posted_at": "2026-10-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-17",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-14",
+     "text": "New spot in Milwaukee, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/gregorygardner1985"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@gardnerg1990",
+   "site": "tiktok",
+   "handle": "gardnerg1990",
+   "name": "Gregory Gardner",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 726,
+   "posts": [
+    {
+     "posted_at": "2026-08-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-07-21",
+     "text": "New spot in Fort Worth, would go again"
+    },
+    {
+     "posted_at": "2026-06-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-08-04",
+     "text": "Sunday in Fort Worth"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/gregorygardner1993",
+   "site": "x",
+   "handle": "gregorygardner1993",
+   "name": "Gregory Gardner",
+   "bio": "16 y/o · Columbia",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 272,
+   "posts": [
+    {
+     "posted_at": "2026-09-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-09",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/gregorygardner1985",
+ "expect": {
+  "same": [
+   "https://instagram.example/gregorygardner1985"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@gardnerg1990",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://x.example/gregorygardner57",
+    "rule_out": "middle_name"
+   },
+   {
+    "url": "https://x.example/gregorygardner1993",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/sgardner1996",
+   "https://facebook.example/jacobgardner1973",
+   "https://facebook.example/ggardner"
+  ]
+ },
+ "why": "one true instagram account; decoys: city, middle_name, age"
+}

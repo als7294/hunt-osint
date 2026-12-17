@@ -1,0 +1,80 @@
+{
+ "id": "P104",
+ "name": "Robert Franklin",
+ "first": "Robert",
+ "middle": null,
+ "last": "Franklin",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1950-07-17",
+ "age": 76,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "4393 William Lake Road",
+   "city": "Fort Worth",
+   "state": "TX",
+   "from": "2013-03-04",
+   "to": null
+  },
+  {
+   "address": "6670 Brittany Rapid Road",
+   "city": "Fort Worth",
+   "state": "TX",
+   "from": "2008-04-01",
+   "to": "2013-03-04"
+  },
+  {
+   "address": "8496 White Road",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "1971-10-19",
+   "to": "2008-04-01"
+  },
+  {
+   "address": "795 Brandon Plain Road",
+   "city": "Denver",
+   "state": "CO",
+   "from": "1971-03-25",
+   "to": "1971-10-19"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Patricia Franklin",
+   "relation": "brother",
+   "age": 61,
+   "city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "name": "Michael Franklin",
+   "relation": "mother",
+   "age": 19,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Jessica Franklin",
+   "relation": "son",
+   "age": 69,
+   "city": "Burlington",
+   "state": "VT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Lawrence Inc",
+   "title": "Administrative Assistant",
+   "from": "2026-08-01",
+   "to": null
+  }
+ ],
+ "emails": [
+  "robertfranklinkbcck@mail.example"
+ ],
+ "phones": [
+  "+17548482041"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

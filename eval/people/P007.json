@@ -1,0 +1,93 @@
+{
+ "id": "P007",
+ "name": "Eric Beard",
+ "first": "Eric",
+ "middle": null,
+ "last": "Beard",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1994-02-01",
+ "age": 32,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "6454 Campbell Road",
+   "city": "Louisville",
+   "state": "KY",
+   "from": "2023-10-12",
+   "to": null
+  },
+  {
+   "address": "2118 Angela Manor",
+   "city": "Albuquerque",
+   "state": "NM",
+   "from": "2020-04-10",
+   "to": "2023-10-12"
+  },
+  {
+   "address": "785 Lee Course",
+   "city": "New York",
+   "state": "NY",
+   "from": "2017-06-22",
+   "to": "2020-04-10"
+  },
+  {
+   "address": "8789 Charles Circle",
+   "city": "Las Vegas",
+   "state": "NV",
+   "from": "2015-03-27",
+   "to": "2017-06-22"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Sara Beard",
+   "relation": "aunt",
+   "age": 41,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "David Beard",
+   "relation": "father",
+   "age": 18,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Alexis Beard",
+   "relation": "daughter",
+   "age": 35,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Christopher Beard",
+   "relation": "son",
+   "age": 27,
+   "city": "Columbus",
+   "state": "OH"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Reyes-Lindsey Inc",
+   "title": "Waiter/Waitress",
+   "from": "2018-02-03",
+   "to": null
+  },
+  {
+   "name": "Vazquez-Nichols Markets LLC",
+   "title": "Waiter/Waitress",
+   "from": "2012-11-17",
+   "to": "2018-02-03"
+  }
+ ],
+ "emails": [
+  "ericbeardua0l9@mail.example"
+ ],
+ "phones": [
+  "+14846627869"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

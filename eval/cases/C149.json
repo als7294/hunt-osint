@@ -1,0 +1,61 @@
+{
+ "id": "C149",
+ "kind": "abstain",
+ "person": "P149",
+ "typed": {
+  "names": [
+   "Elizabeth Beck",
+   "Elizabeth Deborah Beck",
+   "Elizabeth Clarke"
+  ],
+  "dob": "1971-03-01",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "elizabethbeckp2ybf@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/elizabeth_beck",
+   "site": "x",
+   "handle": "elizabeth_beck",
+   "name": "Elizabeth Beck",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 12,
+   "posts": [
+    {
+     "posted_at": "2024-07-19",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@elizabeth.beck",
+   "site": "tiktok",
+   "handle": "elizabeth.beck",
+   "name": "Elizabeth Beck",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 0,
+   "posts": [
+    {
+     "posted_at": "2025-11-07",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}

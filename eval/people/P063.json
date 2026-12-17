@@ -1,0 +1,75 @@
+{
+ "id": "P063",
+ "name": "Robin Church",
+ "first": "Robin",
+ "middle": "Kelli",
+ "last": "Church",
+ "maiden_name": null,
+ "aliases": [
+  "Robin K Church"
+ ],
+ "dob": "1999-09-07",
+ "age": 27,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "4202 Fernandez Green",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2017-09-21",
+   "to": null
+  },
+  {
+   "address": "381 Kim Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2014-01-15",
+   "to": "2017-09-21"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Lisa Church",
+   "relation": "daughter",
+   "age": 55,
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "name": "Cassandra Church",
+   "relation": "aunt",
+   "age": 51,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Tracy Church",
+   "relation": "brother",
+   "age": 62,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Christopher Church",
+   "relation": "mother",
+   "age": 35,
+   "city": "Burlington",
+   "state": "VT"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Klein, Bowman and Adams Retail Corp",
+   "title": "Waiter/Waitress",
+   "from": "2012-11-03",
+   "to": "2015-10-01"
+  }
+ ],
+ "emails": [
+  "robinchurchuf452@mail.example"
+ ],
+ "phones": [
+  "+18285206865"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

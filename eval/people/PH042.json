@@ -1,0 +1,75 @@
+{
+ "id": "PH042",
+ "name": "Mark Kidd",
+ "first": "Mark",
+ "middle": "Randy",
+ "last": "Kidd",
+ "maiden_name": null,
+ "aliases": [
+  "Mark R Kidd"
+ ],
+ "dob": "1962-02-26",
+ "age": 64,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "54842 Graves Forge Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "2022-12-01",
+   "to": null
+  },
+  {
+   "address": "2719 Lara Ranch",
+   "city": "El Paso",
+   "state": "TX",
+   "from": "2020-09-02",
+   "to": "2022-12-01"
+  },
+  {
+   "address": "7066 Joshua Flat Road",
+   "city": "Tampa",
+   "state": "FL",
+   "from": "2001-01-01",
+   "to": "2020-09-02"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Tony Kidd",
+   "relation": "brother",
+   "age": 18,
+   "city": "Tucson",
+   "state": "AZ"
+  },
+  {
+   "name": "James Kidd",
+   "relation": "father",
+   "age": 34,
+   "city": "Anchorage",
+   "state": "AK"
+  },
+  {
+   "name": "Christina Kidd",
+   "relation": "cousin",
+   "age": 23,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Diaz-Jackson Corp",
+   "title": "Social Worker",
+   "from": "2022-11-02",
+   "to": null
+  }
+ ],
+ "emails": [
+  "mkiddzecw4@mail.example"
+ ],
+ "phones": [
+  "+14408967946"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

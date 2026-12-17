@@ -1,0 +1,182 @@
+{
+ "id": "H018",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH018",
+ "typed": {
+  "names": [
+   "Sarah Ross",
+   "Sarah Tracey Ross",
+   "Sarah Johnson"
+  ],
+  "dob": "1960-03-18",
+  "city": "Billings, MT",
+  "handles": [],
+  "emails": [
+   "srossd53es@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/erika.johnson39",
+   "site": "facebook",
+   "handle": "erika.johnson39",
+   "name": "Erika Johnson",
+   "bio": "Bridgeport, CT",
+   "location": "Bridgeport, CT",
+   "birthday": null,
+   "private": false,
+   "followers": 221,
+   "posts": [
+    {
+     "posted_at": "2025-07-25",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Sunday in Bridgeport"
+    },
+    {
+     "posted_at": "2025-01-07",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@sarahross"
+   ]
+  },
+  {
+   "url": "https://facebook.example/john_ross30",
+   "site": "facebook",
+   "handle": "john_ross30",
+   "name": "John Ross",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 623,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2026-01-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@sarahross"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@sarah.ross79",
+   "site": "tiktok",
+   "handle": "sarah.ross79",
+   "name": "S. Ross",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 795,
+   "posts": [
+    {
+     "posted_at": "2026-09-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-04",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/matthewross",
+   "site": "facebook",
+   "handle": "matthewross",
+   "name": "Matthew Ross",
+   "bio": "Portland, ME",
+   "location": "Portland, ME",
+   "birthday": null,
+   "private": false,
+   "followers": 594,
+   "posts": [
+    {
+     "posted_at": "2026-09-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-21",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@sarahross"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@sarahross",
+   "site": "tiktok",
+   "handle": "sarahross",
+   "name": "S. Ross",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": "March 18",
+   "private": false,
+   "followers": 549,
+   "posts": [
+    {
+     "posted_at": "2026-07-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-01-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/matthewross",
+    "https://facebook.example/erika.johnson39",
+    "https://facebook.example/john_ross30"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@sarahross",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@sarahross"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://tiktok.example/@sarah.ross79"
+  ],
+  "relatives": [
+   "https://facebook.example/matthewross",
+   "https://facebook.example/erika.johnson39",
+   "https://facebook.example/john_ross30"
+  ]
+ },
+ "why": "'S. Ross' has their birthday (March 18) and relatives among its friends: same. The other 'S. Ross' in Billings has only the initial and the city: not enough."
+}

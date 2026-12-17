@@ -1,0 +1,285 @@
+{
+ "id": "C104",
+ "kind": "match",
+ "person": "P104",
+ "typed": {
+  "names": [
+   "Robert Franklin"
+  ],
+  "dob": "1950-07-17",
+  "city": "Fort Worth, TX",
+  "handles": [],
+  "emails": [
+   "robertfranklinkbcck@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/robertfranklin36",
+   "site": "x",
+   "handle": "robertfranklin36",
+   "name": "Robert Franklin",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 898,
+   "posts": [
+    {
+     "posted_at": "2026-09-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-23",
+     "text": "New spot in Cleveland, would go again"
+    },
+    {
+     "posted_at": "2025-04-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-30",
+     "text": "New spot in Cleveland, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/franklinm",
+   "site": "facebook",
+   "handle": "franklinm",
+   "name": "Michael Franklin",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 464,
+   "posts": [
+    {
+     "posted_at": "2026-05-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-07-27",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@franklinr58"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessica.franklin",
+   "site": "facebook",
+   "handle": "jessica.franklin",
+   "name": "Jessica Franklin",
+   "bio": "Burlington, VT",
+   "location": "Burlington, VT",
+   "birthday": null,
+   "private": false,
+   "followers": 893,
+   "posts": [
+    {
+     "posted_at": "2024-09-16",
+     "text": "Sunday in Burlington"
+    },
+    {
+     "posted_at": "2024-08-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-07-15",
+     "text": "Sunday in Burlington"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@franklinr58"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@rfranklin32",
+   "site": "tiktok",
+   "handle": "rfranklin32",
+   "name": "Robert Franklin",
+   "bio": "106 y/o · Fort Worth",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 833,
+   "posts": [
+    {
+     "posted_at": "2026-07-11",
+     "text": "New spot in Fort Worth, would go again"
+    },
+    {
+     "posted_at": "2026-01-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-16",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-03",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2025-07-28",
+     "text": "Sunday in Fort Worth"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/patriciafranklin40",
+   "site": "facebook",
+   "handle": "patriciafranklin40",
+   "name": "Patricia Franklin",
+   "bio": "Nashville, TN",
+   "location": "Nashville, TN",
+   "birthday": null,
+   "private": false,
+   "followers": 45,
+   "posts": [
+    {
+     "posted_at": "2026-03-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-26",
+     "text": "Sunday in Nashville"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@franklinr58"
+   ]
+  },
+  {
+   "url": "https://x.example/franklinr1968",
+   "site": "x",
+   "handle": "franklinr1968",
+   "name": "Robert Franklin",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": "August 17",
+   "private": false,
+   "followers": 315,
+   "posts": [
+    {
+     "posted_at": "2026-05-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-03-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-08-17",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@franklinr58",
+   "site": "tiktok",
+   "handle": "franklinr58",
+   "name": "Robert Franklin",
+   "bio": "Fort Worth | Lawrence Inc",
+   "location": "Fort Worth, TX",
+   "birthday": "July 17",
+   "private": false,
+   "followers": 834,
+   "posts": [
+    {
+     "posted_at": "2026-07-20",
+     "text": "Dinner with Patricia Franklin"
+    },
+    {
+     "posted_at": "2026-07-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2025-12-22",
+     "text": "Sunday in Fort Worth"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-01-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-12",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-17",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/patriciafranklin40",
+    "https://facebook.example/franklinm",
+    "https://facebook.example/jessica.franklin"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@franklinr58",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@franklinr58"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@rfranklin32",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://x.example/franklinr1968",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://x.example/robertfranklin36",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/patriciafranklin40",
+   "https://facebook.example/franklinm",
+   "https://facebook.example/jessica.franklin"
+  ]
+ },
+ "why": "one true tiktok account; decoys: age, birthday, city"
+}

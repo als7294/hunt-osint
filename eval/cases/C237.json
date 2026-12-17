@@ -1,0 +1,171 @@
+{
+ "id": "C237",
+ "kind": "note",
+ "person": "P237",
+ "typed": {
+  "names": [
+   "Brenda Turner",
+   "Brenda Jessica Turner"
+  ],
+  "dob": "1948-05-04",
+  "city": "Philadelphia, PA",
+  "handles": [],
+  "emails": [
+   "brenda.turnere5yuz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/bturner1979",
+   "site": "facebook",
+   "handle": "bturner1979",
+   "name": "Brenda J. Turner",
+   "bio": "Philadelphia, PA",
+   "location": "Philadelphia, PA",
+   "birthday": "May 4",
+   "private": false,
+   "followers": 887,
+   "posts": [
+    {
+     "posted_at": "2026-07-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-27",
+     "text": "Dinner with Teresa Turner"
+    },
+    {
+     "posted_at": "2025-11-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-13",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-04",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-07-13",
+     "text": "Sunday in Philadelphia"
+    },
+    {
+     "posted_at": "2024-05-04",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tturner1978",
+    "https://facebook.example/turnerd16",
+    "https://facebook.example/sturner1990"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tturner1978",
+   "site": "facebook",
+   "handle": "tturner1978",
+   "name": "Teresa Turner",
+   "bio": "Little Rock, AR",
+   "location": "Little Rock, AR",
+   "birthday": null,
+   "private": false,
+   "followers": 259,
+   "posts": [
+    {
+     "posted_at": "2025-03-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-11-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-03",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bturner1979"
+   ]
+  },
+  {
+   "url": "https://facebook.example/turnerd16",
+   "site": "facebook",
+   "handle": "turnerd16",
+   "name": "Denise Turner",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 489,
+   "posts": [
+    {
+     "posted_at": "2026-10-01",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-21",
+     "text": "New spot in Phoenix, would go again"
+    },
+    {
+     "posted_at": "2025-04-12",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bturner1979"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sturner1990",
+   "site": "facebook",
+   "handle": "sturner1990",
+   "name": "Sandra Turner",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 83,
+   "posts": [
+    {
+     "posted_at": "2025-12-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/bturner1979"
+   ]
+  }
+ ],
+ "chosen": [
+  "https://facebook.example/bturner1979"
+ ],
+ "target": "https://facebook.example/bturner1979",
+ "expect": {
+  "checks": [
+   "describe_only",
+   "possible_account",
+   "dates_have_year",
+   "names_platform",
+   "short"
+  ]
+ },
+ "why": "write the note on the chosen account: what it shows, nothing concluded"
+}

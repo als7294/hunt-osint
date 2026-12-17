@@ -1,0 +1,153 @@
+{
+ "id": "H041",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH041",
+ "typed": {
+  "names": [
+   "Nicholas Flores",
+   "Nicholas Isaac Flores"
+  ],
+  "dob": "2006-02-26",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "nfloresyikzq@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/nicholas_flores",
+   "site": "instagram",
+   "handle": "nicholas_flores",
+   "name": "Nicholas Flores",
+   "bio": "16 y/o · New York",
+   "location": "New York, NY",
+   "birthday": "February 26",
+   "private": false,
+   "followers": 717,
+   "posts": [
+    {
+     "posted_at": "2026-06-13",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2022-09-01",
+     "text": "first post!!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/mariaflores5",
+    "https://facebook.example/joanneflores59",
+    "https://facebook.example/danny_flores"
+   ]
+  },
+  {
+   "url": "https://facebook.example/danny_flores",
+   "site": "facebook",
+   "handle": "danny_flores",
+   "name": "Danny Flores",
+   "bio": "Washington, DC",
+   "location": "Washington, DC",
+   "birthday": null,
+   "private": false,
+   "followers": 837,
+   "posts": [
+    {
+     "posted_at": "2025-12-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-16",
+     "text": "Sunday in Washington"
+    },
+    {
+     "posted_at": "2025-04-03",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/nicholas_flores"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joanneflores59",
+   "site": "facebook",
+   "handle": "joanneflores59",
+   "name": "Joanne Flores",
+   "bio": "Albuquerque, NM",
+   "location": "Albuquerque, NM",
+   "birthday": null,
+   "private": false,
+   "followers": 714,
+   "posts": [
+    {
+     "posted_at": "2026-02-06",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-10",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/nicholas_flores"
+   ]
+  },
+  {
+   "url": "https://facebook.example/mariaflores5",
+   "site": "facebook",
+   "handle": "mariaflores5",
+   "name": "Maria Flores",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 749,
+   "posts": [
+    {
+     "posted_at": "2026-08-06",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2026-01-05",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2025-07-05",
+     "text": "Sunday in Billings"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/nicholas_flores"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/nicholas_flores",
+ "expect": {
+  "same": [
+   "https://instagram.example/nicholas_flores"
+  ],
+  "not_same": [],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/mariaflores5",
+   "https://facebook.example/joanneflores59",
+   "https://facebook.example/danny_flores"
+  ]
+ },
+ "why": "'16 y/o' on an account whose first post is over four years old; they are 20 now: the bio was written at 16. Relatives among its friends and their birthday: same, not an age rule-out."
+}

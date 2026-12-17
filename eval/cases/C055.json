@@ -1,0 +1,288 @@
+{
+ "id": "C055",
+ "kind": "match",
+ "person": "P055",
+ "typed": {
+  "names": [
+   "Michael Thomas",
+   "Michael Mark Thomas"
+  ],
+  "dob": "1977-09-19",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "michaelthomasqodmd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://x.example/michaelthomas1970",
+   "site": "x",
+   "handle": "michaelthomas1970",
+   "name": "Michael Thomas",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "October 19",
+   "private": false,
+   "followers": 341,
+   "posts": [
+    {
+     "posted_at": "2025-10-19",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-18",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-11-16",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2024-10-19",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-10-17",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@michael.thomas1982",
+   "site": "tiktok",
+   "handle": "michael.thomas1982",
+   "name": "Michael Dorian Thomas",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 133,
+   "posts": [
+    {
+     "posted_at": "2026-08-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-17",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-02-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-27",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2024-11-26",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-07",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/alex.thomas53",
+   "site": "facebook",
+   "handle": "alex.thomas53",
+   "name": "Alex Thomas",
+   "bio": "Charleston, WV",
+   "location": "Charleston, WV",
+   "birthday": null,
+   "private": false,
+   "followers": 621,
+   "posts": [
+    {
+     "posted_at": "2025-05-17",
+     "text": "New spot in Charleston, would go again"
+    },
+    {
+     "posted_at": "2024-11-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mthomas53"
+   ]
+  },
+  {
+   "url": "https://facebook.example/david.thomas1997",
+   "site": "facebook",
+   "handle": "david.thomas1997",
+   "name": "David Thomas",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 219,
+   "posts": [
+    {
+     "posted_at": "2026-04-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-08-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mthomas53"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@mthomas53",
+   "site": "tiktok",
+   "handle": "mthomas53",
+   "name": "Michael M. Thomas",
+   "bio": "Family first · New York",
+   "location": "New York, NY",
+   "birthday": "September 19",
+   "private": false,
+   "followers": 344,
+   "posts": [
+    {
+     "posted_at": "2026-10-29",
+     "text": "Dinner with David Thomas"
+    },
+    {
+     "posted_at": "2026-02-05",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-01-03",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-09-19",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-08-19",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-06-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-31",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-19",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/david.thomas1997",
+    "https://facebook.example/veronica.thomas",
+    "https://facebook.example/alex.thomas53"
+   ]
+  },
+  {
+   "url": "https://facebook.example/veronica.thomas",
+   "site": "facebook",
+   "handle": "veronica.thomas",
+   "name": "Veronica Thomas",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 532,
+   "posts": [
+    {
+     "posted_at": "2026-08-29",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-12-13",
+     "text": "New spot in Minneapolis, would go again"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mthomas53"
+   ]
+  },
+  {
+   "url": "https://x.example/michael_thomas",
+   "site": "x",
+   "handle": "michael_thomas",
+   "name": "Michael Thomas",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 661,
+   "posts": [
+    {
+     "posted_at": "2026-11-04",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-06-10",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2026-05-16",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-11",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@mthomas53",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@mthomas53"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/michaelthomas1970",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://tiktok.example/@michael.thomas1982",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [
+   "https://x.example/michael_thomas"
+  ],
+  "relatives": [
+   "https://facebook.example/david.thomas1997",
+   "https://facebook.example/veronica.thomas",
+   "https://facebook.example/alex.thomas53"
+  ]
+ },
+ "why": "one true tiktok account; decoys: birthday, relative, middle_name"
+}

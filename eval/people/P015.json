@@ -1,0 +1,68 @@
+{
+ "id": "P015",
+ "name": "Aimee Beck",
+ "first": "Aimee",
+ "middle": "Susan",
+ "last": "Beck",
+ "maiden_name": null,
+ "aliases": [
+  "Aimee S Beck"
+ ],
+ "dob": "1988-12-18",
+ "age": 37,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "579 Owens Port Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2025-04-14",
+   "to": null
+  },
+  {
+   "address": "9035 Hendricks Rapid Road",
+   "city": "Des Moines",
+   "state": "IA",
+   "from": "2009-09-19",
+   "to": "2025-04-14"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Matthew Beck",
+   "relation": "daughter",
+   "age": 18,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Steven Beck",
+   "relation": "spouse",
+   "age": 54,
+   "city": "Cheyenne",
+   "state": "WY"
+  },
+  {
+   "name": "Bethany Beck",
+   "relation": "brother",
+   "age": 41,
+   "city": "Milwaukee",
+   "state": "WI"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Diaz, Glass and Parsons Shipping Corp",
+   "title": "Warehouse Worker",
+   "from": "1992-10-24",
+   "to": "2016-08-23"
+  }
+ ],
+ "emails": [
+  "aimeebecky0q3y@mail.example"
+ ],
+ "phones": [
+  "+15022294109"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

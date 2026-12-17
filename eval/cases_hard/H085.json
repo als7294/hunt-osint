@@ -1,0 +1,181 @@
+{
+ "id": "H085",
+ "kind": "match",
+ "split": "hard",
+ "trap": "caption_city",
+ "person": "PH085",
+ "typed": {
+  "names": [
+   "Rebecca Pierce",
+   "Rebecca Leah Pierce"
+  ],
+  "dob": "1994-08-29",
+  "city": "Cleveland, OH",
+  "handles": [],
+  "emails": [
+   "rebeccapiercecrc2s@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/patricia.pierce",
+   "site": "facebook",
+   "handle": "patricia.pierce",
+   "name": "Patricia Pierce",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 167,
+   "posts": [
+    {
+     "posted_at": "2026-08-25",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2026-07-25",
+     "text": "Sunday in Phoenix"
+    },
+    {
+     "posted_at": "2026-04-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rpierce34"
+   ]
+  },
+  {
+   "url": "https://x.example/rebecca.pierce31",
+   "site": "x",
+   "handle": "rebecca.pierce31",
+   "name": "Rebecca Pierce",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 109,
+   "posts": [
+    {
+     "posted_at": "2026-11-22",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-10",
+     "text": "Quick trip to Cleveland!"
+    },
+    {
+     "posted_at": "2025-05-12",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://tiktok.example/@rpierce34",
+   "site": "tiktok",
+   "handle": "rpierce34",
+   "name": "Rebecca Pierce",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": "August 29",
+   "private": false,
+   "followers": 694,
+   "posts": [
+    {
+     "posted_at": "2026-06-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-07",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/patricia.pierce",
+    "https://facebook.example/quinn_pierce78",
+    "https://facebook.example/robertpierce1"
+   ]
+  },
+  {
+   "url": "https://facebook.example/robertpierce1",
+   "site": "facebook",
+   "handle": "robertpierce1",
+   "name": "Robert Pierce",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 827,
+   "posts": [
+    {
+     "posted_at": "2025-12-23",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-06-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-02-24",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rpierce34"
+   ]
+  },
+  {
+   "url": "https://facebook.example/quinn_pierce78",
+   "site": "facebook",
+   "handle": "quinn_pierce78",
+   "name": "Quinn Pierce",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 493,
+   "posts": [
+    {
+     "posted_at": "2026-08-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-07-01",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@rpierce34"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@rpierce34",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@rpierce34"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://x.example/rebecca.pierce31"
+  ],
+  "relatives": [
+   "https://facebook.example/patricia.pierce",
+   "https://facebook.example/quinn_pierce78",
+   "https://facebook.example/robertpierce1"
+  ]
+ },
+ "why": "A namesake whose only link to Cleveland is one caption: not enough. The account with their birthday and relatives: same."
+}

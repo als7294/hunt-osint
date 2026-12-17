@@ -1,0 +1,155 @@
+{
+ "id": "H029",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH029",
+ "typed": {
+  "names": [
+   "Robin Church",
+   "Robin Kelli Church",
+   "Robin Castellanos"
+  ],
+  "dob": "1999-09-07",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "robinchurchuf452@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cassandra_castellanos",
+   "site": "facebook",
+   "handle": "cassandra_castellanos",
+   "name": "Cassandra Castellanos",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 670,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-08-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-12",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/robin_church57"
+   ]
+  },
+  {
+   "url": "https://instagram.example/robin.church90",
+   "site": "instagram",
+   "handle": "robin.church90",
+   "name": "Robin Church",
+   "bio": "Laredo, TX",
+   "location": "Laredo, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 861,
+   "posts": [
+    {
+     "posted_at": "2026-06-18",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-05-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-24",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/robin_church57",
+   "site": "facebook",
+   "handle": "robin_church57",
+   "name": "Robin Castellanos",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "September 7",
+   "private": false,
+   "followers": 563,
+   "posts": [
+    {
+     "posted_at": "2026-10-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-10",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cassandra_castellanos",
+    "https://facebook.example/ccastellanos"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ccastellanos",
+   "site": "facebook",
+   "handle": "ccastellanos",
+   "name": "Christopher Castellanos",
+   "bio": "Burlington, VT",
+   "location": "Burlington, VT",
+   "birthday": null,
+   "private": false,
+   "followers": 362,
+   "posts": [
+    {
+     "posted_at": "2025-05-13",
+     "text": "Sunday in Burlington"
+    },
+    {
+     "posted_at": "2025-02-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-01-04",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/robin_church57"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/robin_church57",
+ "expect": {
+  "same": [
+   "https://facebook.example/robin_church57"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/robin.church90",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/cassandra_castellanos",
+   "https://facebook.example/ccastellanos"
+  ]
+ },
+ "why": "Her account under her maiden name Castellanos, her mother's side among its friends and her birthday on it: same. 'Robin Church' in Laredo, never lived there: not same (city)."
+}

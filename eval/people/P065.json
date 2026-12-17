@@ -1,0 +1,81 @@
+{
+ "id": "P065",
+ "name": "Chad Atkins",
+ "first": "Chad",
+ "middle": "Christopher",
+ "last": "Atkins",
+ "maiden_name": null,
+ "aliases": [
+  "Chad C Atkins"
+ ],
+ "dob": "1998-01-17",
+ "age": 28,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "89186 Brian Course",
+   "city": "New York",
+   "state": "NY",
+   "from": "2016-04-16",
+   "to": null
+  },
+  {
+   "address": "67744 Dawn Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "from": "2014-03-08",
+   "to": "2016-04-16"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Matthew Atkins",
+   "relation": "cousin",
+   "age": 30,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Joseph Atkins",
+   "relation": "brother",
+   "age": 29,
+   "city": "Providence",
+   "state": "RI"
+  },
+  {
+   "name": "Lena Atkins",
+   "relation": "sister",
+   "age": 30,
+   "city": "San Francisco",
+   "state": "CA"
+  },
+  {
+   "name": "Steven Atkins",
+   "relation": "spouse",
+   "age": 18,
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ ],
+ "employers": [
+  {
+   "name": "West and Sons LLC",
+   "title": "Fitness Trainer",
+   "from": "2023-05-21",
+   "to": null
+  },
+  {
+   "name": "Lewis-Gomez Medical Corp",
+   "title": "Fitness Trainer",
+   "from": "2016-05-17",
+   "to": "2023-05-21"
+  }
+ ],
+ "emails": [
+  "chadatkinsouai8@mail.example"
+ ],
+ "phones": [
+  "+18502455168"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

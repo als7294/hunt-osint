@@ -1,0 +1,154 @@
+{
+ "id": "H030",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH030",
+ "typed": {
+  "names": [
+   "Andrea Gordon",
+   "Andrea Abernathy"
+  ],
+  "dob": "1977-09-15",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "andreagordonweas0@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tommy.abernathy63",
+   "site": "facebook",
+   "handle": "tommy.abernathy63",
+   "name": "Tommy Abernathy",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 816,
+   "posts": [
+    {
+     "posted_at": "2026-11-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-02",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/andrea.gordon21"
+   ]
+  },
+  {
+   "url": "https://facebook.example/andrea.gordon21",
+   "site": "facebook",
+   "handle": "andrea.gordon21",
+   "name": "Andrea Abernathy",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "September 15",
+   "private": false,
+   "followers": 633,
+   "posts": [
+    {
+     "posted_at": "2026-03-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-05-29",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/sarah.abernathy",
+    "https://facebook.example/tommy.abernathy63"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@andreagordon",
+   "site": "tiktok",
+   "handle": "andreagordon",
+   "name": "Andrea Gordon",
+   "bio": "Fargo, ND",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 202,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-10-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-19",
+     "text": "Sunday in Fargo"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/sarah.abernathy",
+   "site": "facebook",
+   "handle": "sarah.abernathy",
+   "name": "Sarah Abernathy",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 576,
+   "posts": [
+    {
+     "posted_at": "2026-06-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-02",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/andrea.gordon21"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/andrea.gordon21",
+ "expect": {
+  "same": [
+   "https://facebook.example/andrea.gordon21"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@andreagordon",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/sarah.abernathy",
+   "https://facebook.example/tommy.abernathy63"
+  ]
+ },
+ "why": "Her account under her maiden name Abernathy, her mother's side among its friends and her birthday on it: same. 'Andrea Gordon' in Fargo, never lived there: not same (city)."
+}

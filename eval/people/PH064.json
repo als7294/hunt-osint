@@ -1,0 +1,68 @@
+{
+ "id": "PH064",
+ "name": "Joe Atkins",
+ "first": "Joe",
+ "middle": "Benjamin",
+ "last": "Atkins",
+ "maiden_name": null,
+ "aliases": [
+  "Joe B Atkins"
+ ],
+ "dob": "2008-05-05",
+ "age": 18,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "6065 Williamson Mountain Road",
+   "city": "Seattle",
+   "state": "WA",
+   "from": "2013-01-07",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Joe Atkins",
+   "relation": "father",
+   "age": 41,
+   "city": "Fargo",
+   "state": "ND"
+  },
+  {
+   "name": "Ryan Atkins",
+   "relation": "daughter",
+   "age": 56,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Jaime Atkins",
+   "relation": "sister",
+   "age": 18,
+   "city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "name": "Christina Atkins",
+   "relation": "spouse",
+   "age": 52,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "King-Marshall Corp",
+   "title": "Waiter/Waitress",
+   "from": "2026-07-15",
+   "to": null
+  }
+ ],
+ "emails": [
+  "joeatkinsic5om@mail.example"
+ ],
+ "phones": [
+  "+13157101442"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

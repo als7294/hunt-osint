@@ -1,0 +1,96 @@
+{
+ "id": "P197",
+ "name": "Ronald Jones",
+ "first": "Ronald",
+ "middle": "Gene",
+ "last": "Jones",
+ "maiden_name": null,
+ "aliases": [
+  "Ronald G Jones"
+ ],
+ "dob": "2006-07-21",
+ "age": 20,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "4416 Stephanie Mission Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2025-08-26",
+   "to": null
+  },
+  {
+   "address": "367 Cox Island Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2022-12-13",
+   "to": "2025-08-26"
+  },
+  {
+   "address": "34568 Raymond Crossroad",
+   "city": "Austin",
+   "state": "TX",
+   "from": "2021-02-26",
+   "to": "2022-12-13"
+  },
+  {
+   "address": "477 Shelly Hollow",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2019-06-17",
+   "to": "2021-02-26"
+  },
+  {
+   "address": "68882 Hays Inlet",
+   "city": "Denver",
+   "state": "CO",
+   "from": "2017-09-06",
+   "to": "2019-06-17"
+  },
+  {
+   "address": "29259 Eddie Meadow Road",
+   "city": "Louisville",
+   "state": "KY",
+   "from": "2015-11-28",
+   "to": "2017-09-06"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Stephanie Jones",
+   "relation": "daughter",
+   "age": 37,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Kimberly Jones",
+   "relation": "aunt",
+   "age": 66,
+   "city": "Bridgeport",
+   "state": "CT"
+  },
+  {
+   "name": "Kelly Jones",
+   "relation": "son",
+   "age": 70,
+   "city": "New York",
+   "state": "NY"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Campbell, Daniels and Walsh LLC",
+   "title": "Cleaner",
+   "from": "2022-11-02",
+   "to": null
+  }
+ ],
+ "emails": [
+  "ronald.joneslhbcj@mail.example"
+ ],
+ "phones": [
+  "+17183347104"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

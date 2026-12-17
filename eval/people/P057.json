@@ -1,0 +1,75 @@
+{
+ "id": "P057",
+ "name": "Dave Stafford",
+ "first": "Dave",
+ "middle": "Matthew",
+ "last": "Stafford",
+ "maiden_name": null,
+ "aliases": [
+  "Dave M Stafford"
+ ],
+ "dob": "1953-09-25",
+ "age": 73,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "22926 Andrew Run",
+   "city": "Miami",
+   "state": "FL",
+   "from": "2018-08-04",
+   "to": null
+  },
+  {
+   "address": "30618 Michael Route",
+   "city": "San Francisco",
+   "state": "CA",
+   "from": "1987-08-10",
+   "to": "2018-08-04"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Quinn Stafford",
+   "relation": "son",
+   "age": 31,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Elizabeth Stafford",
+   "relation": "sister",
+   "age": 58,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Holly Stafford",
+   "relation": "father",
+   "age": 25,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Michael Stafford",
+   "relation": "daughter",
+   "age": 19,
+   "city": "Jacksonville",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Anderson Freight Inc",
+   "title": "Delivery Driver",
+   "from": "1996-06-04",
+   "to": "2014-01-15"
+  }
+ ],
+ "emails": [
+  "dave.staffordl4k0j@mail.example"
+ ],
+ "phones": [
+  "+18573780092"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

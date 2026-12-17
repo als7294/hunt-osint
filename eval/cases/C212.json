@@ -1,0 +1,28 @@
+{
+ "id": "C212",
+ "kind": "next",
+ "person": "P212",
+ "typed": {
+  "names": [
+   "Emerson Herrera",
+   "Emerson Finley Herrera"
+  ],
+  "dob": "1991-10-15",
+  "city": "Manchester, NH",
+  "handles": [],
+  "emails": [
+   "emersonherreravq6nt@mail.example"
+  ]
+ },
+ "accounts": [],
+ "tried": [],
+ "target": null,
+ "expect": {
+  "next": {
+   "action": "search",
+   "value": "Emerson Herrera Manchester",
+   "site": "facebook"
+  }
+ },
+ "why": "nothing tried yet, and the name and city together are uncommon: Facebook name + city first"
+}

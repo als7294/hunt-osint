@@ -1,0 +1,202 @@
+{
+ "id": "C057",
+ "kind": "match",
+ "person": "P057",
+ "typed": {
+  "names": [
+   "Dave Stafford",
+   "Dave Matthew Stafford"
+  ],
+  "dob": "1953-09-25",
+  "city": "Miami, FL",
+  "handles": [],
+  "emails": [
+   "dave.staffordl4k0j@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/elizabeth.stafford55",
+   "site": "facebook",
+   "handle": "elizabeth.stafford55",
+   "name": "Elizabeth Stafford",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 366,
+   "posts": [
+    {
+     "posted_at": "2026-08-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-07-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/dave_stafford"
+   ]
+  },
+  {
+   "url": "https://facebook.example/dave_stafford",
+   "site": "facebook",
+   "handle": "dave_stafford",
+   "name": "Dave Stafford",
+   "bio": "Miami, FL",
+   "location": "Miami, FL",
+   "birthday": "September 25",
+   "private": false,
+   "followers": 503,
+   "posts": [
+    {
+     "posted_at": "2026-06-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-25",
+     "text": "Dinner with Quinn Stafford"
+    },
+    {
+     "posted_at": "2025-09-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2025-09-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Sunday in Miami"
+    },
+    {
+     "posted_at": "2024-11-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-09-25",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-09-07",
+     "text": "Sunday in Miami"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/quinn_stafford",
+    "https://facebook.example/elizabeth.stafford55",
+    "https://facebook.example/staffordh52"
+   ]
+  },
+  {
+   "url": "https://facebook.example/dave.stafford",
+   "site": "facebook",
+   "handle": "dave.stafford",
+   "name": "Dave Stafford",
+   "bio": "54 y/o · Miami",
+   "location": "Miami, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 759,
+   "posts": [
+    {
+     "posted_at": "2025-10-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-15",
+     "text": "Sunday in Miami"
+    },
+    {
+     "posted_at": "2024-10-02",
+     "text": "New spot in Miami, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/staffordh52",
+   "site": "facebook",
+   "handle": "staffordh52",
+   "name": "Holly Stafford",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 101,
+   "posts": [
+    {
+     "posted_at": "2026-06-27",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2026-02-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-03",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/dave_stafford"
+   ]
+  },
+  {
+   "url": "https://facebook.example/quinn_stafford",
+   "site": "facebook",
+   "handle": "quinn_stafford",
+   "name": "Quinn Stafford",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 860,
+   "posts": [
+    {
+     "posted_at": "2025-05-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-12-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-31",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/dave_stafford"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/dave_stafford",
+ "expect": {
+  "same": [
+   "https://facebook.example/dave_stafford"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/dave.stafford",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/quinn_stafford",
+   "https://facebook.example/elizabeth.stafford55",
+   "https://facebook.example/staffordh52"
+  ]
+ },
+ "why": "one true facebook account; decoys: age"
+}

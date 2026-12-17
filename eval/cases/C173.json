@@ -1,0 +1,55 @@
+{
+ "id": "C173",
+ "kind": "abstain",
+ "person": "P173",
+ "typed": {
+  "names": [
+   "Lisa Benson",
+   "Lisa Lynn Benson"
+  ],
+  "dob": "1965-05-15",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "lisabensonaa4th@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/lisabenson",
+   "site": "facebook",
+   "handle": "lisabenson",
+   "name": "Lisa Benson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 5,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/lisa.benson55",
+   "site": "x",
+   "handle": "lisa.benson55",
+   "name": "Lisa Benson",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 15,
+   "posts": [
+    {
+     "posted_at": "2025-11-25",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

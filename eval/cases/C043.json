@@ -1,0 +1,241 @@
+{
+ "id": "C043",
+ "kind": "match",
+ "person": "P043",
+ "typed": {
+  "names": [
+   "Brady Mercado"
+  ],
+  "dob": "1974-07-17",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "bradymercadoy3adc@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/marymercado86",
+   "site": "facebook",
+   "handle": "marymercado86",
+   "name": "Mary Mercado",
+   "bio": "San Francisco, CA",
+   "location": "San Francisco, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 731,
+   "posts": [
+    {
+     "posted_at": "2026-09-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-08-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mercadob"
+   ]
+  },
+  {
+   "url": "https://instagram.example/bmercado1971",
+   "site": "instagram",
+   "handle": "bmercado1971",
+   "name": "Brady Mercado",
+   "bio": "Fort Worth, TX",
+   "location": "Fort Worth, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 893,
+   "posts": [
+    {
+     "posted_at": "2026-06-03",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-09-28",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-25",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/nathan.mercado",
+   "site": "facebook",
+   "handle": "nathan.mercado",
+   "name": "Nathan Mercado",
+   "bio": "Columbus, OH",
+   "location": "Columbus, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 469,
+   "posts": [
+    {
+     "posted_at": "2026-04-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-30",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mercadob"
+   ]
+  },
+  {
+   "url": "https://x.example/bradymercado67",
+   "site": "x",
+   "handle": "bradymercado67",
+   "name": "Brady Mercado",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 329,
+   "posts": [
+    {
+     "posted_at": "2026-04-03",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-09-14",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-02-17",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-12-26",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/katie.mercado1981",
+   "site": "facebook",
+   "handle": "katie.mercado1981",
+   "name": "Katie Mercado",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 479,
+   "posts": [
+    {
+     "posted_at": "2026-11-11",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-30",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mercadob"
+   ]
+  },
+  {
+   "url": "https://instagram.example/mercadob",
+   "site": "instagram",
+   "handle": "mercadob",
+   "name": "Brady Mercado",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "July 17",
+   "private": false,
+   "followers": 94,
+   "posts": [
+    {
+     "posted_at": "2026-10-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-03",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Dinner with Mary Mercado"
+    },
+    {
+     "posted_at": "2025-09-11",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-17",
+     "text": "Another year older, thank you all!"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/marymercado86",
+    "https://facebook.example/katie.mercado1981",
+    "https://facebook.example/nathan.mercado"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/mercadob",
+ "expect": {
+  "same": [
+   "https://instagram.example/mercadob"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/bmercado1971",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [
+   "https://x.example/bradymercado67"
+  ],
+  "relatives": [
+   "https://facebook.example/marymercado86",
+   "https://facebook.example/katie.mercado1981",
+   "https://facebook.example/nathan.mercado"
+  ]
+ },
+ "why": "one true instagram account; decoys: city, relative"
+}

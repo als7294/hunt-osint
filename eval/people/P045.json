@@ -1,0 +1,96 @@
+{
+ "id": "P045",
+ "name": "Christina Smith",
+ "first": "Christina",
+ "middle": "Katherine",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "Christina K Smith"
+ ],
+ "dob": "2008-09-30",
+ "age": 18,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "321 Watson Cove Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "from": "2024-06-16",
+   "to": null
+  },
+  {
+   "address": "8942 Woods Village Road",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "2022-02-19",
+   "to": "2024-06-16"
+  },
+  {
+   "address": "170 Blanchard Mission Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2020-04-12",
+   "to": "2022-02-19"
+  },
+  {
+   "address": "467 Christina Terrace",
+   "city": "New York",
+   "state": "NY",
+   "from": "2016-07-02",
+   "to": "2020-04-12"
+  },
+  {
+   "address": "322 Lauren Walk",
+   "city": "Washington",
+   "state": "DC",
+   "from": "2012-11-11",
+   "to": "2016-07-02"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Howard Smith",
+   "relation": "spouse",
+   "age": 60,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Victor Smith",
+   "relation": "son",
+   "age": 39,
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "name": "Angela Smith",
+   "relation": "sister",
+   "age": 65,
+   "city": "Cheyenne",
+   "state": "WY"
+  },
+  {
+   "name": "Kelly Smith",
+   "relation": "cousin",
+   "age": 24,
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Ponce-Wallace Education LLC",
+   "title": "Event Planner",
+   "from": "2010-07-17",
+   "to": "2019-11-12"
+  }
+ ],
+ "emails": [
+  "christinasmithsigqi@mail.example"
+ ],
+ "phones": [
+  "+12079374816"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,289 @@
+{
+ "id": "C030",
+ "kind": "match",
+ "person": "P030",
+ "typed": {
+  "names": [
+   "Mark Carroll"
+  ],
+  "dob": "1970-03-13",
+  "city": "San Diego, CA",
+  "handles": [],
+  "emails": [
+   "mark.carrolli9lf8@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/tonicarroll",
+   "site": "facebook",
+   "handle": "tonicarroll",
+   "name": "Toni Carroll",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 633,
+   "posts": [
+    {
+     "posted_at": "2026-04-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-18",
+     "text": "Sunday in Houston"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mark.carroll"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@mark_carroll1981",
+   "site": "tiktok",
+   "handle": "mark_carroll1981",
+   "name": "Mark Carroll",
+   "bio": "77 y/o · San Diego",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 598,
+   "posts": [
+    {
+     "posted_at": "2026-06-17",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2026-05-05",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-12-05",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-11",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-10-10",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/robert_carroll74",
+   "site": "facebook",
+   "handle": "robert_carroll74",
+   "name": "Robert Carroll",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 785,
+   "posts": [
+    {
+     "posted_at": "2026-02-26",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-26",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2024-10-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mark.carroll"
+   ]
+  },
+  {
+   "url": "https://facebook.example/gcarroll1998",
+   "site": "facebook",
+   "handle": "gcarroll1998",
+   "name": "Gabrielle Carroll",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": null,
+   "private": false,
+   "followers": 415,
+   "posts": [
+    {
+     "posted_at": "2026-10-26",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-06-04",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-10",
+     "text": "New spot in Louisville, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/mark.carroll"
+   ]
+  },
+  {
+   "url": "https://x.example/mark.carroll",
+   "site": "x",
+   "handle": "mark.carroll",
+   "name": "Mark Carroll",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": "April 13",
+   "private": false,
+   "followers": 750,
+   "posts": [
+    {
+     "posted_at": "2026-10-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-02",
+     "text": "New spot in San Diego, would go again"
+    },
+    {
+     "posted_at": "2025-09-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-31",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-04-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-04-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/carrollm",
+   "site": "instagram",
+   "handle": "carrollm",
+   "name": "Mark Carroll",
+   "bio": "Birmingham, AL",
+   "location": "Birmingham, AL",
+   "birthday": null,
+   "private": false,
+   "followers": 157,
+   "posts": [
+    {
+     "posted_at": "2026-06-20",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-12-06",
+     "text": "New spot in Birmingham, would go again"
+    },
+    {
+     "posted_at": "2025-11-24",
+     "text": "Sunday in Birmingham"
+    },
+    {
+     "posted_at": "2025-10-14",
+     "text": "New spot in Birmingham, would go again"
+    },
+    {
+     "posted_at": "2024-12-28",
+     "text": "Sunday in Birmingham"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/mark.carroll",
+   "site": "instagram",
+   "handle": "mark.carroll",
+   "name": "Mark Carroll",
+   "bio": "Family first · San Diego",
+   "location": "San Diego, CA",
+   "birthday": "March 13",
+   "private": false,
+   "followers": 821,
+   "posts": [
+    {
+     "posted_at": "2026-04-27",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-04-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-01-16",
+     "text": "Dinner with Robert Carroll"
+    },
+    {
+     "posted_at": "2025-11-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    },
+    {
+     "posted_at": "2024-12-25",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2024-12-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-03-13",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/robert_carroll74",
+    "https://facebook.example/gcarroll1998",
+    "https://facebook.example/tonicarroll"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/mark.carroll",
+ "expect": {
+  "same": [
+   "https://instagram.example/mark.carroll"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@mark_carroll1981",
+    "rule_out": "age"
+   },
+   {
+    "url": "https://x.example/mark.carroll",
+    "rule_out": "birthday"
+   },
+   {
+    "url": "https://instagram.example/carrollm",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/robert_carroll74",
+   "https://facebook.example/gcarroll1998",
+   "https://facebook.example/tonicarroll"
+  ]
+ },
+ "why": "one true instagram account; decoys: age, birthday, city"
+}

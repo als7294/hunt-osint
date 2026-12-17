@@ -1,0 +1,81 @@
+{
+ "id": "P106",
+ "name": "Mark Smith",
+ "first": "Mark",
+ "middle": "Christopher",
+ "last": "Smith",
+ "maiden_name": null,
+ "aliases": [
+  "Mark C Smith"
+ ],
+ "dob": "1972-10-10",
+ "age": 54,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "8864 Chad Mill Road",
+   "city": "Indianapolis",
+   "state": "IN",
+   "from": "2013-08-06",
+   "to": null
+  },
+  {
+   "address": "615 Carroll Road",
+   "city": "San Antonio",
+   "state": "TX",
+   "from": "2005-09-11",
+   "to": "2013-08-06"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Sara Smith",
+   "relation": "mother",
+   "age": 26,
+   "city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "name": "Veronica Smith",
+   "relation": "father",
+   "age": 52,
+   "city": "Minneapolis",
+   "state": "MN"
+  },
+  {
+   "name": "Justin Smith",
+   "relation": "brother",
+   "age": 42,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Stephanie Smith",
+   "relation": "son",
+   "age": 47,
+   "city": "San Diego",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Parsons and Sons Inc",
+   "title": "Paramedic/EMT",
+   "from": "2023-07-04",
+   "to": null
+  },
+  {
+   "name": "Harding Group Medical Corp",
+   "title": "Firefighter",
+   "from": "1996-06-20",
+   "to": "2023-07-04"
+  }
+ ],
+ "emails": [
+  "marksmitheqipq@mail.example"
+ ],
+ "phones": [
+  "+16318804536"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

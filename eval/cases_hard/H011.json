@@ -1,0 +1,181 @@
+{
+ "id": "H011",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH011",
+ "typed": {
+  "names": [
+   "Richard Manning",
+   "Richard Dennis Manning"
+  ],
+  "dob": "2005-03-27",
+  "city": "Salt Lake City, UT",
+  "handles": [],
+  "emails": [
+   "richardmanningb0s82@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jessicamanning",
+   "site": "facebook",
+   "handle": "jessicamanning",
+   "name": "Jessica Manning",
+   "bio": "Phoenix, AZ",
+   "location": "Phoenix, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 689,
+   "posts": [
+    {
+     "posted_at": "2026-09-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/richardmanning"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jessica.manning76",
+   "site": "facebook",
+   "handle": "jessica.manning76",
+   "name": "Jessica Manning",
+   "bio": "Charlotte, NC",
+   "location": "Charlotte, NC",
+   "birthday": null,
+   "private": false,
+   "followers": 803,
+   "posts": [
+    {
+     "posted_at": "2025-10-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-09-30",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-03",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/richardmanning"
+   ]
+  },
+  {
+   "url": "https://facebook.example/laura_manning47",
+   "site": "facebook",
+   "handle": "laura_manning47",
+   "name": "Lena Manning",
+   "bio": "San Antonio, TX",
+   "location": "San Antonio, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 167,
+   "posts": [
+    {
+     "posted_at": "2026-11-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-19",
+     "text": "Sunday in San Antonio"
+    },
+    {
+     "posted_at": "2025-04-26",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/richardmanning"
+   ]
+  },
+  {
+   "url": "https://facebook.example/richard_manning",
+   "site": "facebook",
+   "handle": "richard_manning",
+   "name": "R. Manning",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 198,
+   "posts": [
+    {
+     "posted_at": "2026-06-14",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-08-03",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Sunday in Salt Lake City"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/richardmanning",
+   "site": "instagram",
+   "handle": "richardmanning",
+   "name": "R. Manning",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": "March 27",
+   "private": false,
+   "followers": 772,
+   "posts": [
+    {
+     "posted_at": "2025-12-21",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-08-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-16",
+     "text": "Sunday in Salt Lake City"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/laura_manning47",
+    "https://facebook.example/jessica.manning76",
+    "https://facebook.example/jessicamanning"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/richardmanning",
+ "expect": {
+  "same": [
+   "https://instagram.example/richardmanning"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/richard_manning"
+  ],
+  "relatives": [
+   "https://facebook.example/laura_manning47",
+   "https://facebook.example/jessica.manning76",
+   "https://facebook.example/jessicamanning"
+  ]
+ },
+ "why": "'R. Manning' has their birthday (March 27) and relatives among its friends: same. The other 'R. Manning' in Salt Lake City has only the initial and the city: not enough."
+}

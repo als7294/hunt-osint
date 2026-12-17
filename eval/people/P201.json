@@ -1,0 +1,73 @@
+{
+ "id": "P201",
+ "name": "Timothy Nunez",
+ "first": "Timothy",
+ "middle": null,
+ "last": "Nunez",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1998-09-28",
+ "age": 28,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "5379 Kristen Lake Road",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2019-08-14",
+   "to": null
+  },
+  {
+   "address": "968 Robinson Stream Road",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "2016-04-30",
+   "to": "2019-08-14"
+  },
+  {
+   "address": "30130 Stacey Street",
+   "city": "Memphis",
+   "state": "TN",
+   "from": "2014-01-19",
+   "to": "2016-04-30"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Brian Nunez",
+   "relation": "mother",
+   "age": 26,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Kimberly Nunez",
+   "relation": "son",
+   "age": 54,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Matthew Nunez",
+   "relation": "cousin",
+   "age": 38,
+   "city": "Anchorage",
+   "state": "AK"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Reed-Robinson Clinics LLC",
+   "title": "Cleaner",
+   "from": "1976-06-16",
+   "to": "2025-02-17"
+  }
+ ],
+ "emails": [
+  "timothy.nunezaco3v@mail.example"
+ ],
+ "phones": [
+  "+15305443903"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

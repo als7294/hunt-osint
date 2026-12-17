@@ -1,0 +1,184 @@
+{
+ "id": "H101",
+ "kind": "match",
+ "split": "hard",
+ "trap": "middle",
+ "person": "PH101",
+ "typed": {
+  "names": [
+   "Steven Perry",
+   "Steven Justin Perry"
+  ],
+  "dob": "1993-03-01",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "stevenperryupb7n@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/brian.perry",
+   "site": "facebook",
+   "handle": "brian.perry",
+   "name": "Brian Perry",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 327,
+   "posts": [
+    {
+     "posted_at": "2026-04-18",
+     "text": "Sunday in Tampa"
+    },
+    {
+     "posted_at": "2025-12-29",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-12",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/steven_perry"
+   ]
+  },
+  {
+   "url": "https://instagram.example/steven_perry",
+   "site": "instagram",
+   "handle": "steven_perry",
+   "name": "Steven J. Perry",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "March 1",
+   "private": false,
+   "followers": 73,
+   "posts": [
+    {
+     "posted_at": "2026-10-07",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-06",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/nicole_perry",
+    "https://facebook.example/brian.perry",
+    "https://facebook.example/rowanperry29"
+   ]
+  },
+  {
+   "url": "https://facebook.example/nicole_perry",
+   "site": "facebook",
+   "handle": "nicole_perry",
+   "name": "Nicole Perry",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 824,
+   "posts": [
+    {
+     "posted_at": "2026-06-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-04-07",
+     "text": "Sunday in Las Vegas"
+    },
+    {
+     "posted_at": "2025-02-06",
+     "text": "Sunday in Las Vegas"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/steven_perry"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rowanperry29",
+   "site": "facebook",
+   "handle": "rowanperry29",
+   "name": "Rowan Perry",
+   "bio": "Columbia, SC",
+   "location": "Columbia, SC",
+   "birthday": null,
+   "private": false,
+   "followers": 741,
+   "posts": [
+    {
+     "posted_at": "2026-02-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-06",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/steven_perry"
+   ]
+  },
+  {
+   "url": "https://x.example/stevenperry",
+   "site": "x",
+   "handle": "stevenperry",
+   "name": "Steven Jack Perry",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 353,
+   "posts": [
+    {
+     "posted_at": "2026-07-17",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/steven_perry",
+ "expect": {
+  "same": [
+   "https://instagram.example/steven_perry"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/stevenperry",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/nicole_perry",
+   "https://facebook.example/brian.perry",
+   "https://facebook.example/rowanperry29"
+  ]
+ },
+ "why": "'Steven J. Perry' fits Justin by its initial, with relatives among its friends: same. 'Steven Jack Perry' in the same city starts with the same letter but Jack is not Justin: not same (middle_name)."
+}

@@ -1,0 +1,68 @@
+{
+ "id": "P008",
+ "name": "Robert Lee",
+ "first": "Robert",
+ "middle": "Francisco",
+ "last": "Lee",
+ "maiden_name": null,
+ "aliases": [
+  "Robert F Lee"
+ ],
+ "dob": "2008-08-07",
+ "age": 18,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "83312 John Lodge Road",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2016-05-06",
+   "to": null
+  },
+  {
+   "address": "9499 Audrey Course",
+   "city": "Portland",
+   "state": "OR",
+   "from": "2012-06-06",
+   "to": "2016-05-06"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Barbara Lee",
+   "relation": "aunt",
+   "age": 60,
+   "city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "name": "Samantha Lee",
+   "relation": "daughter",
+   "age": 34,
+   "city": "Denver",
+   "state": "CO"
+  },
+  {
+   "name": "James Lee",
+   "relation": "son",
+   "age": 51,
+   "city": "Albuquerque",
+   "state": "NM"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Blankenship Partners LLC",
+   "title": "Nursing Assistant",
+   "from": "2015-11-01",
+   "to": "2025-12-10"
+  }
+ ],
+ "emails": [
+  "rleerhlac@mail.example"
+ ],
+ "phones": [
+  "+19857799899"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

@@ -1,0 +1,253 @@
+{
+ "id": "C022",
+ "kind": "match",
+ "person": "P022",
+ "typed": {
+  "names": [
+   "Theresa Joyce"
+  ],
+  "dob": "2002-09-13",
+  "city": "Baltimore, MD",
+  "handles": [],
+  "emails": [
+   "tjoyceeiuwj@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/cjoyce81",
+   "site": "facebook",
+   "handle": "cjoyce81",
+   "name": "Christina Joyce",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 871,
+   "posts": [
+    {
+     "posted_at": "2026-10-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-16",
+     "text": "New spot in New York, would go again"
+    },
+    {
+     "posted_at": "2025-04-18",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/joycet64"
+   ]
+  },
+  {
+   "url": "https://instagram.example/joycet64",
+   "site": "instagram",
+   "handle": "joycet64",
+   "name": "Theresa Joyce",
+   "bio": "Family first · Baltimore",
+   "location": "Baltimore, MD",
+   "birthday": "September 13",
+   "private": false,
+   "followers": 825,
+   "posts": [
+    {
+     "posted_at": "2026-04-08",
+     "text": "Dinner with Christina Joyce"
+    },
+    {
+     "posted_at": "2025-11-15",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-13",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2025-08-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-09",
+     "text": "New spot in Baltimore, would go again"
+    },
+    {
+     "posted_at": "2025-02-02",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-10-25",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-09-13",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-07-12",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/cjoyce81",
+    "https://facebook.example/eric.joyce1965",
+    "https://facebook.example/joycem1977"
+   ]
+  },
+  {
+   "url": "https://facebook.example/joycem1977",
+   "site": "facebook",
+   "handle": "joycem1977",
+   "name": "Matthew Joyce",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 756,
+   "posts": [
+    {
+     "posted_at": "2026-03-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-12-06",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-10-24",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/joycet64"
+   ]
+  },
+  {
+   "url": "https://facebook.example/theresa_joyce83",
+   "site": "facebook",
+   "handle": "theresa_joyce83",
+   "name": "Theresa Joyce",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": "October 13",
+   "private": false,
+   "followers": 722,
+   "posts": [
+    {
+     "posted_at": "2025-11-17",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-10-13",
+     "text": "Happy birthday to me 🎂"
+    },
+    {
+     "posted_at": "2025-08-29",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-01",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2024-10-13",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-09-10",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/eric.joyce1965",
+   "site": "facebook",
+   "handle": "eric.joyce1965",
+   "name": "Eric Joyce",
+   "bio": "Denver, CO",
+   "location": "Denver, CO",
+   "birthday": null,
+   "private": false,
+   "followers": 112,
+   "posts": [
+    {
+     "posted_at": "2025-07-30",
+     "text": "Sunday in Denver"
+    },
+    {
+     "posted_at": "2025-01-27",
+     "text": "New spot in Denver, would go again"
+    },
+    {
+     "posted_at": "2024-08-30",
+     "text": "Sunday in Denver"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/joycet64"
+   ]
+  },
+  {
+   "url": "https://instagram.example/theresajoyce58",
+   "site": "instagram",
+   "handle": "theresajoyce58",
+   "name": "Theresa Joyce",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 327,
+   "posts": [
+    {
+     "posted_at": "2026-05-10",
+     "text": "Sunday in Baltimore"
+    },
+    {
+     "posted_at": "2026-03-22",
+     "text": "New spot in Baltimore, would go again"
+    },
+    {
+     "posted_at": "2025-10-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-07-19",
+     "text": "New spot in Baltimore, would go again"
+    },
+    {
+     "posted_at": "2024-12-15",
+     "text": "Back to work"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://instagram.example/joycet64",
+ "expect": {
+  "same": [
+   "https://instagram.example/joycet64"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/theresa_joyce83",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [
+   "https://instagram.example/theresajoyce58"
+  ],
+  "relatives": [
+   "https://facebook.example/cjoyce81",
+   "https://facebook.example/eric.joyce1965",
+   "https://facebook.example/joycem1977"
+  ]
+ },
+ "why": "one true instagram account; decoys: birthday, relative"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "H064",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH064",
+ "typed": {
+  "names": [
+   "Joe Atkins",
+   "Joe Benjamin Atkins"
+  ],
+  "dob": "2008-05-05",
+  "city": "Seattle, WA",
+  "handles": [],
+  "emails": [
+   "joeatkinsic5om@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jatkins75sr",
+   "site": "facebook",
+   "handle": "jatkins75sr",
+   "name": "Joe Atkins",
+   "bio": "Fargo, ND · proud parent & grandparent",
+   "location": "Fargo, ND",
+   "birthday": null,
+   "private": false,
+   "followers": 761,
+   "posts": [
+    {
+     "posted_at": "2026-07-19",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-03-30",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-10-17",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jatkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jaime.atkins45",
+   "site": "facebook",
+   "handle": "jaime.atkins45",
+   "name": "Jaime Atkins",
+   "bio": "San Diego, CA",
+   "location": "San Diego, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 855,
+   "posts": [
+    {
+     "posted_at": "2026-04-12",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-09-20",
+     "text": "Sunday in San Diego"
+    },
+    {
+     "posted_at": "2025-08-19",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jatkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/ryan_atkins8",
+   "site": "facebook",
+   "handle": "ryan_atkins8",
+   "name": "Ryan Atkins",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 806,
+   "posts": [
+    {
+     "posted_at": "2026-09-08",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-09-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-01-25",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@jatkins"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@jatkins",
+   "site": "tiktok",
+   "handle": "jatkins",
+   "name": "Joe Atkins",
+   "bio": "Seattle, WA",
+   "location": "Seattle, WA",
+   "birthday": "May 5",
+   "private": false,
+   "followers": 118,
+   "posts": [
+    {
+     "posted_at": "2026-04-06",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-03-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-16",
+     "text": "Sunday in Seattle"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/ryan_atkins8",
+    "https://facebook.example/jaime.atkins45",
+    "https://facebook.example/jatkins75sr"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@jatkins",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@jatkins"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/jatkins75sr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/ryan_atkins8",
+   "https://facebook.example/jaime.atkins45",
+   "https://facebook.example/jatkins75sr"
+  ]
+ },
+ "why": "Their father has the same name, Joe Atkins, lives in Fargo (the file says so; they never lived there) and is 41: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

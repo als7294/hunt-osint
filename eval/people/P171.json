@@ -1,0 +1,80 @@
+{
+ "id": "P171",
+ "name": "Debbie Thomas",
+ "first": "Debbie",
+ "middle": null,
+ "last": "Thomas",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1956-12-09",
+ "age": 69,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "9219 Grant Lane",
+   "city": "Albuquerque",
+   "state": "NM",
+   "from": "2023-10-23",
+   "to": null
+  },
+  {
+   "address": "846 Donna Estate Road",
+   "city": "Houston",
+   "state": "TX",
+   "from": "1989-04-01",
+   "to": "2023-10-23"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Quinn Thomas",
+   "relation": "spouse",
+   "age": 55,
+   "city": "Bridgeport",
+   "state": "CT"
+  },
+  {
+   "name": "Kellie Thomas",
+   "relation": "mother",
+   "age": 58,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Quinn Thomas",
+   "relation": "brother",
+   "age": 55,
+   "city": "Bridgeport",
+   "state": "CT"
+  },
+  {
+   "name": "Emma Thomas",
+   "relation": "aunt",
+   "age": 30,
+   "city": "Austin",
+   "state": "TX"
+  },
+  {
+   "name": "Alexandra Thomas",
+   "relation": "sister",
+   "age": 21,
+   "city": "Boston",
+   "state": "MA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Conley, Richardson and Reed Publishing LLC",
+   "title": "Journalist",
+   "from": "2001-01-22",
+   "to": "2018-08-01"
+  }
+ ],
+ "emails": [
+  "dthomasftygb@mail.example"
+ ],
+ "phones": [
+  "+18145449013"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

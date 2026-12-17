@@ -1,0 +1,181 @@
+{
+ "id": "H013",
+ "kind": "match",
+ "split": "hard",
+ "trap": "initial",
+ "person": "PH013",
+ "typed": {
+  "names": [
+   "Alejandro Mcdonald",
+   "Alejandro James Mcdonald"
+  ],
+  "dob": "1989-05-25",
+  "city": "Dallas, TX",
+  "handles": [],
+  "emails": [
+   "alejandromcdonaldqzkoz@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/amcdonald",
+   "site": "facebook",
+   "handle": "amcdonald",
+   "name": "A. Mcdonald",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 847,
+   "posts": [
+    {
+     "posted_at": "2026-07-05",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-04-01",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-03-23",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/edward.mcdonald",
+   "site": "facebook",
+   "handle": "edward.mcdonald",
+   "name": "Edward Mcdonald",
+   "bio": "Austin, TX",
+   "location": "Austin, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 98,
+   "posts": [
+    {
+     "posted_at": "2026-10-18",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-24",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-07-16",
+     "text": "Sunday in Austin"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/alejandromcdonald22"
+   ]
+  },
+  {
+   "url": "https://instagram.example/alejandromcdonald22",
+   "site": "instagram",
+   "handle": "alejandromcdonald22",
+   "name": "A. Mcdonald",
+   "bio": "Dallas, TX",
+   "location": "Dallas, TX",
+   "birthday": "May 25",
+   "private": false,
+   "followers": 111,
+   "posts": [
+    {
+     "posted_at": "2026-10-22",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-10-13",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-16",
+     "text": "Sunday in Dallas"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/susan_mcdonald79",
+    "https://facebook.example/edward.mcdonald",
+    "https://facebook.example/david_mcdonald"
+   ]
+  },
+  {
+   "url": "https://facebook.example/david_mcdonald",
+   "site": "facebook",
+   "handle": "david_mcdonald",
+   "name": "David Mcdonald",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 480,
+   "posts": [
+    {
+     "posted_at": "2026-04-23",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-01-31",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/alejandromcdonald22"
+   ]
+  },
+  {
+   "url": "https://facebook.example/susan_mcdonald79",
+   "site": "facebook",
+   "handle": "susan_mcdonald79",
+   "name": "Susan Mcdonald",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 860,
+   "posts": [
+    {
+     "posted_at": "2026-11-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-17",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/alejandromcdonald22"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/alejandromcdonald22",
+ "expect": {
+  "same": [
+   "https://instagram.example/alejandromcdonald22"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://facebook.example/amcdonald"
+  ],
+  "relatives": [
+   "https://facebook.example/susan_mcdonald79",
+   "https://facebook.example/edward.mcdonald",
+   "https://facebook.example/david_mcdonald"
+  ]
+ },
+ "why": "'A. Mcdonald' has their birthday (May 25) and relatives among its friends: same. The other 'A. Mcdonald' in Dallas has only the initial and the city: not enough."
+}

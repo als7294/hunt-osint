@@ -1,0 +1,245 @@
+{
+ "id": "C023",
+ "kind": "match",
+ "person": "P023",
+ "typed": {
+  "names": [
+   "Jordan Clarke",
+   "Jordan Shannon Clarke",
+   "Jordan Howard"
+  ],
+  "dob": "1978-02-05",
+  "city": "Portland, OR",
+  "handles": [],
+  "emails": [
+   "jordanclarkebqglm@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/jordanclarke1964",
+   "site": "instagram",
+   "handle": "jordanclarke1964",
+   "name": "Jordan S. Clarke",
+   "bio": "Portland | Parker and Sons LLC",
+   "location": "Portland, OR",
+   "birthday": "February 5",
+   "private": false,
+   "followers": 629,
+   "posts": [
+    {
+     "posted_at": "2026-10-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-01",
+     "text": "Dinner with Randall Clarke"
+    },
+    {
+     "posted_at": "2025-10-11",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-08",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-02-05",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-10-11",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2024-10-09",
+     "text": "Sunday in Portland"
+    },
+    {
+     "posted_at": "2024-08-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2024-07-26",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-06-20",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2024-02-05",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/clarker",
+    "https://facebook.example/tina.clarke1990",
+    "https://facebook.example/amanda.clarke"
+   ]
+  },
+  {
+   "url": "https://instagram.example/jordan_clarke",
+   "site": "instagram",
+   "handle": "jordan_clarke",
+   "name": "Jordan Clarke",
+   "bio": "New Orleans, LA",
+   "location": "New Orleans, LA",
+   "birthday": null,
+   "private": false,
+   "followers": 853,
+   "posts": [
+    {
+     "posted_at": "2026-09-10",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2026-06-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-23",
+     "text": "New spot in New Orleans, would go again"
+    },
+    {
+     "posted_at": "2025-04-26",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/amanda.clarke",
+   "site": "facebook",
+   "handle": "amanda.clarke",
+   "name": "Amanda Clarke",
+   "bio": "Oklahoma City, OK",
+   "location": "Oklahoma City, OK",
+   "birthday": null,
+   "private": false,
+   "followers": 216,
+   "posts": [
+    {
+     "posted_at": "2026-09-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-09-07",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-12-27",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jordanclarke1964"
+   ]
+  },
+  {
+   "url": "https://instagram.example/jordanclarke",
+   "site": "instagram",
+   "handle": "jordanclarke",
+   "name": "Jordan Abigail Clarke",
+   "bio": "Portland, OR",
+   "location": "Portland, OR",
+   "birthday": null,
+   "private": false,
+   "followers": 628,
+   "posts": [
+    {
+     "posted_at": "2025-07-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-01",
+     "text": "New spot in Portland, would go again"
+    },
+    {
+     "posted_at": "2024-09-18",
+     "text": "New spot in Portland, would go again"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/tina.clarke1990",
+   "site": "facebook",
+   "handle": "tina.clarke1990",
+   "name": "Tina Clarke",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 777,
+   "posts": [
+    {
+     "posted_at": "2026-08-16",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-06-13",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-17",
+     "text": "New spot in New York, would go again"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jordanclarke1964"
+   ]
+  },
+  {
+   "url": "https://facebook.example/clarker",
+   "site": "facebook",
+   "handle": "clarker",
+   "name": "Randall Clarke",
+   "bio": "Salt Lake City, UT",
+   "location": "Salt Lake City, UT",
+   "birthday": null,
+   "private": false,
+   "followers": 272,
+   "posts": [
+    {
+     "posted_at": "2026-09-15",
+     "text": "New spot in Salt Lake City, would go again"
+    },
+    {
+     "posted_at": "2026-08-01",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-03",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/jordanclarke1964"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/jordanclarke1964",
+ "expect": {
+  "same": [
+   "https://instagram.example/jordanclarke1964"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/jordan_clarke",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://instagram.example/jordanclarke",
+    "rule_out": "middle_name"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/clarker",
+   "https://facebook.example/tina.clarke1990",
+   "https://facebook.example/amanda.clarke"
+  ]
+ },
+ "why": "one true instagram account; decoys: city, middle_name"
+}

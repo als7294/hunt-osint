@@ -1,0 +1,73 @@
+{
+ "id": "C125",
+ "kind": "abstain",
+ "person": "P125",
+ "typed": {
+  "names": [
+   "Matthew Garrett",
+   "Matthew Mark Garrett"
+  ],
+  "dob": "1978-05-15",
+  "city": "Phoenix, AZ",
+  "handles": [],
+  "emails": [
+   "matthewgarrettduqsd@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@garrettm",
+   "site": "tiktok",
+   "handle": "garrettm",
+   "name": "Matthew Garrett",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 26,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/matthew_garrett86",
+   "site": "x",
+   "handle": "matthew_garrett86",
+   "name": "Matthew Garrett",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 26,
+   "posts": [
+    {
+     "posted_at": "2025-07-04",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/matthew_garrett1967",
+   "site": "facebook",
+   "handle": "matthew_garrett1967",
+   "name": "Matthew Garrett",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 47,
+   "posts": [
+    {
+     "posted_at": "2025-04-28",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

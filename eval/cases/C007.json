@@ -1,0 +1,255 @@
+{
+ "id": "C007",
+ "kind": "match",
+ "person": "P007",
+ "typed": {
+  "names": [
+   "Eric Beard"
+  ],
+  "dob": "1994-02-01",
+  "city": "Louisville, KY",
+  "handles": [],
+  "emails": [
+   "ericbeardua0l9@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@ebeard",
+   "site": "tiktok",
+   "handle": "ebeard",
+   "name": "Eric Beard",
+   "bio": "Louisville | Reyes-Lindsey Inc",
+   "location": "Louisville, KY",
+   "birthday": "February 1",
+   "private": false,
+   "followers": 242,
+   "posts": [
+    {
+     "posted_at": "2026-08-06",
+     "text": "Dinner with Sara Beard"
+    },
+    {
+     "posted_at": "2026-05-18",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-05-01",
+     "text": "New spot in Louisville, would go again"
+    },
+    {
+     "posted_at": "2026-04-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-11-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-06-12",
+     "text": "Sunday in Louisville"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "New spot in Louisville, would go again"
+    },
+    {
+     "posted_at": "2025-02-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-02-01",
+     "text": "Happy birthday to me 🎂"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/beards",
+    "https://facebook.example/david.beard68",
+    "https://facebook.example/abeard38"
+   ]
+  },
+  {
+   "url": "https://facebook.example/beards",
+   "site": "facebook",
+   "handle": "beards",
+   "name": "Sara Beard",
+   "bio": "Las Vegas, NV",
+   "location": "Las Vegas, NV",
+   "birthday": null,
+   "private": false,
+   "followers": 255,
+   "posts": [
+    {
+     "posted_at": "2025-11-30",
+     "text": "New spot in Las Vegas, would go again"
+    },
+    {
+     "posted_at": "2024-12-27",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2024-08-26",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ebeard"
+   ]
+  },
+  {
+   "url": "https://instagram.example/ebeard13",
+   "site": "instagram",
+   "handle": "ebeard13",
+   "name": "Eric Beard",
+   "bio": "Des Moines, IA",
+   "location": "Des Moines, IA",
+   "birthday": null,
+   "private": false,
+   "followers": 425,
+   "posts": [
+    {
+     "posted_at": "2026-08-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-08-12",
+     "text": "New spot in Des Moines, would go again"
+    },
+    {
+     "posted_at": "2025-07-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-07",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-09-23",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-08-03",
+     "text": "Sunday in Des Moines"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/abeard38",
+   "site": "facebook",
+   "handle": "abeard38",
+   "name": "Alexis Beard",
+   "bio": "Cleveland, OH",
+   "location": "Cleveland, OH",
+   "birthday": null,
+   "private": false,
+   "followers": 752,
+   "posts": [
+    {
+     "posted_at": "2026-05-01",
+     "text": "Sunday in Cleveland"
+    },
+    {
+     "posted_at": "2025-06-28",
+     "text": "New spot in Cleveland, would go again"
+    },
+    {
+     "posted_at": "2024-08-02",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ebeard"
+   ]
+  },
+  {
+   "url": "https://facebook.example/david.beard68",
+   "site": "facebook",
+   "handle": "david.beard68",
+   "name": "David Beard",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 870,
+   "posts": [
+    {
+     "posted_at": "2026-09-13",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-10",
+     "text": "Sunday in New York"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@ebeard"
+   ]
+  },
+  {
+   "url": "https://facebook.example/bearde",
+   "site": "facebook",
+   "handle": "bearde",
+   "name": "Eric Beard",
+   "bio": "Louisville, KY",
+   "location": "Louisville, KY",
+   "birthday": "March 1",
+   "private": false,
+   "followers": 75,
+   "posts": [
+    {
+     "posted_at": "2026-02-05",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-09",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-14",
+     "text": "Sunday in Louisville"
+    },
+    {
+     "posted_at": "2025-03-01",
+     "text": "Another year older, thank you all!"
+    },
+    {
+     "posted_at": "2024-11-28",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2024-03-01",
+     "text": "Gracias por los saludos de cumpleaños"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": "https://tiktok.example/@ebeard",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@ebeard"
+  ],
+  "not_same": [
+   {
+    "url": "https://instagram.example/ebeard13",
+    "rule_out": "city"
+   },
+   {
+    "url": "https://facebook.example/bearde",
+    "rule_out": "birthday"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/beards",
+   "https://facebook.example/david.beard68",
+   "https://facebook.example/abeard38"
+  ]
+ },
+ "why": "one true tiktok account; decoys: city, birthday"
+}

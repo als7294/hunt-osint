@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- A made-up Salesforce Experience (LWR) licence search: the form and the results live in an open shadow root, the box's
+     id is generated ("input-13"), a "search by" radio picks the name search, the results grid has empty action columns,
+     and the page loads reCAPTCHA's invisible scorer (its badge is 256 x 60: nothing is asked of anyone). -->
+<html><head><title>License Search</title><script>/* https://www.google.com/recaptcha/api.js?render=explicit g-recaptcha */</script></head>
+<body>
+<iframe src="data:text/html,recaptcha/api2/anchor%20badge" style="width:256px;height:60px;border:0"></iframe>
+<license-search></license-search>
+<script>
+customElements.define('license-search', class extends HTMLElement {
+  connectedCallback() {
+    const r = this.attachShadow({mode: 'open'});
+    r.innerHTML = `<div>
+      <label><input type="radio" name="input-2" value="License Number (Exact)" checked> License Number (Exact)</label>
+      <label><input type="radio" name="input-2" value="Licensee Name (Partial)"> Licensee Name (Partial)</label>
+      <div><label for="input-13">License Holder Name</label> <input id="input-13" name="LicenseHolderName" type="text"></div>
+      <button class="slds-button">Clear Filters</button> <button class="slds-button">Search</button></div>
+      <div id="out">No data found</div>`;
+    r.querySelectorAll('button')[1].addEventListener('click', () => {
+      const v = r.querySelector('input[name=LicenseHolderName]').value;
+      const byName = r.querySelector('input[value^="Licensee Name"]').checked;
+      r.querySelector('#out').innerHTML = !(byName && /quill/i.test(v)) ? 'No data found' :
+        `<table><tr><th>Full Name</th><th>License Number</th><th>License Type</th><th>Status</th><th>Expiration Date</th>
+         <th>City</th><th></th><th></th></tr>
+         <tr><td>QUILL, DORIAN</td><td>RN 1001</td><td>Registered Nurse</td><td>Active</td><td>01/31/2028</td><td>Ocala</td></tr></table>`;
+    });
+  }
+});
+</script></body></html>

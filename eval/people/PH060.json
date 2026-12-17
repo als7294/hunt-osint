@@ -1,0 +1,73 @@
+{
+ "id": "PH060",
+ "name": "Vanessa Coffey",
+ "first": "Vanessa",
+ "middle": null,
+ "last": "Coffey",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2002-09-02",
+ "age": 24,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "33122 Williams Summit Road",
+   "city": "San Jose",
+   "state": "CA",
+   "from": "2019-11-09",
+   "to": null
+  },
+  {
+   "address": "7776 Amber Mount",
+   "city": "Seattle",
+   "state": "WA",
+   "from": "2017-07-24",
+   "to": "2019-11-09"
+  },
+  {
+   "address": "222 Collins Lane",
+   "city": "Burlington",
+   "state": "VT",
+   "from": "2014-07-08",
+   "to": "2017-07-24"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Sierra Coffey",
+   "relation": "cousin",
+   "age": 18,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Tabitha Coffey",
+   "relation": "aunt",
+   "age": 22,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Maxwell Coffey",
+   "relation": "daughter",
+   "age": 75,
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Rivera, Davis and Sweeney LLC",
+   "title": "Systems Administrator",
+   "from": "2024-12-11",
+   "to": null
+  }
+ ],
+ "emails": [
+  "vcoffeydn406@mail.example"
+ ],
+ "phones": [
+  "+19074064102"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

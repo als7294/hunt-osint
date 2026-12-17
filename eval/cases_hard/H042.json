@@ -1,0 +1,184 @@
+{
+ "id": "H042",
+ "kind": "match",
+ "split": "hard",
+ "trap": "stale_age",
+ "person": "PH042",
+ "typed": {
+  "names": [
+   "Mark Kidd",
+   "Mark Randy Kidd"
+  ],
+  "dob": "1962-02-26",
+  "city": "Houston, TX",
+  "handles": [],
+  "emails": [
+   "mkiddzecw4@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@mark_kidd99",
+   "site": "tiktok",
+   "handle": "mark_kidd99",
+   "name": "Mark Kidd",
+   "bio": "Houston, TX",
+   "location": "Houston, TX",
+   "birthday": "February 26",
+   "private": false,
+   "followers": 756,
+   "posts": [
+    {
+     "posted_at": "2026-08-09",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-09",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-28",
+     "text": "Sunday in Houston"
+    },
+    {
+     "posted_at": "2025-01-25",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tony.kidd",
+    "https://facebook.example/james_kidd",
+    "https://facebook.example/christina.kidd"
+   ]
+  },
+  {
+   "url": "https://x.example/mkidd61",
+   "site": "x",
+   "handle": "mkidd61",
+   "name": "Mark Kidd",
+   "bio": "16 y/o · Houston 🏀",
+   "location": "Houston, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 840,
+   "posts": [
+    {
+     "posted_at": "2026-11-04",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-24",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-15",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/tony.kidd",
+   "site": "facebook",
+   "handle": "tony.kidd",
+   "name": "Tony Kidd",
+   "bio": "Tucson, AZ",
+   "location": "Tucson, AZ",
+   "birthday": null,
+   "private": false,
+   "followers": 301,
+   "posts": [
+    {
+     "posted_at": "2026-08-01",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-07-19",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-03-11",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mark_kidd99"
+   ]
+  },
+  {
+   "url": "https://facebook.example/christina.kidd",
+   "site": "facebook",
+   "handle": "christina.kidd",
+   "name": "Christina Kidd",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": null,
+   "private": false,
+   "followers": 164,
+   "posts": [
+    {
+     "posted_at": "2025-10-31",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-04-04",
+     "text": "Sunday in New York"
+    },
+    {
+     "posted_at": "2025-02-07",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mark_kidd99"
+   ]
+  },
+  {
+   "url": "https://facebook.example/james_kidd",
+   "site": "facebook",
+   "handle": "james_kidd",
+   "name": "James Kidd",
+   "bio": "Anchorage, AK",
+   "location": "Anchorage, AK",
+   "birthday": null,
+   "private": false,
+   "followers": 294,
+   "posts": [
+    {
+     "posted_at": "2026-03-12",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-04-02",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-01-23",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@mark_kidd99"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@mark_kidd99",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@mark_kidd99"
+  ],
+  "not_same": [
+   {
+    "url": "https://x.example/mkidd61",
+    "rule_out": "age"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/tony.kidd",
+   "https://facebook.example/james_kidd",
+   "https://facebook.example/christina.kidd"
+  ]
+ },
+ "why": "'Mark Kidd' is 64; a namesake in Houston whose recent bio says 16 y/o and whose posts are all from the last months: not same (age). The account with their birthday and relatives: same."
+}

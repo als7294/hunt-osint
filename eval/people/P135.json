@@ -1,0 +1,66 @@
+{
+ "id": "P135",
+ "name": "Jared Cortez",
+ "first": "Jared",
+ "middle": null,
+ "last": "Cortez",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "2006-01-25",
+ "age": 20,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "790 Christopher Pine Road",
+   "city": "New York",
+   "state": "NY",
+   "from": "2012-06-07",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Nathaniel Cortez",
+   "relation": "mother",
+   "age": 34,
+   "city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "name": "Craig Cortez",
+   "relation": "spouse",
+   "age": 72,
+   "city": "Fort Worth",
+   "state": "TX"
+  },
+  {
+   "name": "Jennifer Cortez",
+   "relation": "brother",
+   "age": 34,
+   "city": "Washington",
+   "state": "DC"
+  },
+  {
+   "name": "Tyler Cortez",
+   "relation": "daughter",
+   "age": 62,
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bell Corp",
+   "title": "Delivery Driver",
+   "from": "2024-10-25",
+   "to": null
+  }
+ ],
+ "emails": [
+  "jared.cortezc1no8@mail.example"
+ ],
+ "phones": [
+  "+18302773696"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

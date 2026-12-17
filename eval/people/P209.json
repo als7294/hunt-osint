@@ -1,0 +1,66 @@
+{
+ "id": "P209",
+ "name": "Rebecca Ballard",
+ "first": "Rebecca",
+ "middle": null,
+ "last": "Ballard",
+ "maiden_name": null,
+ "aliases": [],
+ "dob": "1959-06-25",
+ "age": 67,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "347 Collins Haven",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2010-02-02",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Clinton Ballard",
+   "relation": "sister",
+   "age": 38,
+   "city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "name": "Carlos Ballard",
+   "relation": "aunt",
+   "age": 25,
+   "city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "name": "Molly Ballard",
+   "relation": "son",
+   "age": 36,
+   "city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "name": "Brad Ballard",
+   "relation": "mother",
+   "age": 41,
+   "city": "Memphis",
+   "state": "TN"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Kim-Jackson Hotels",
+   "title": "Administrative Assistant",
+   "from": "1998-12-20",
+   "to": "2015-02-21"
+  }
+ ],
+ "emails": [
+  "rebeccaballarde3elk@mail.example"
+ ],
+ "phones": [
+  "+13398567476"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

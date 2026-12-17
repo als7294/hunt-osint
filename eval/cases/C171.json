@@ -1,0 +1,54 @@
+{
+ "id": "C171",
+ "kind": "abstain",
+ "person": "P171",
+ "typed": {
+  "names": [
+   "Debbie Thomas"
+  ],
+  "dob": "1956-12-09",
+  "city": "Albuquerque, NM",
+  "handles": [],
+  "emails": [
+   "dthomasftygb@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/debbiethomas1979",
+   "site": "instagram",
+   "handle": "debbiethomas1979",
+   "name": "Debbie Thomas",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 41,
+   "posts": [],
+   "friends": []
+  },
+  {
+   "url": "https://x.example/thomasd",
+   "site": "x",
+   "handle": "thomasd",
+   "name": "Debbie Thomas",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 3,
+   "posts": [
+    {
+     "posted_at": "2024-12-06",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

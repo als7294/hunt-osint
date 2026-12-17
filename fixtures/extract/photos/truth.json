@@ -1,0 +1,99 @@
+{
+ "plate_near.jpg": [
+  {
+   "text": "DVL 4821",
+   "role": "plate",
+   "state": "Oklahoma"
+  }
+ ],
+ "plate_mid.jpg": [
+  {
+   "text": "QRT-58K",
+   "role": "plate",
+   "state": "Florida"
+  }
+ ],
+ "plate_far.jpg": [
+  {
+   "text": "7KPM392",
+   "role": "plate",
+   "state": "Texas"
+  }
+ ],
+ "plate_angle.jpg": [
+  {
+   "text": "HBN 2207",
+   "role": "plate",
+   "state": "Arizona"
+  }
+ ],
+ "street_sign.jpg": [
+  {
+   "text": "E Example St",
+   "role": "sign"
+  },
+  {
+   "text": "S Sample Ave",
+   "role": "sign"
+  }
+ ],
+ "highway_sign.jpg": [
+  {
+   "text": "EXIT 231",
+   "role": "sign"
+  },
+  {
+   "text": "Tulsa 12 miles",
+   "role": "sign"
+  }
+ ],
+ "storefront.jpg": [
+  {
+   "text": "EXAMPLE IRON GYM",
+   "role": "business_name"
+  }
+ ],
+ "shirt.jpg": [
+  {
+   "text": "CREW \u00b7 EST. 2009",
+   "role": "shirt"
+  }
+ ],
+ "screenshot.png": [
+  {
+   "text": "1,204 likes",
+   "role": "screen"
+  },
+  {
+   "text": "Follow",
+   "role": "screen"
+  }
+ ],
+ "hard_dark.jpg": [
+  {
+   "text": "QRT-58K",
+   "role": "plate",
+   "state": "Florida"
+  }
+ ],
+ "hard_blur.jpg": [
+  {
+   "text": "DVL 4821",
+   "role": "plate",
+   "state": "Oklahoma"
+  }
+ ],
+ "hard_covered.jpg": [
+  {
+   "text": "HBN 2207",
+   "role": "plate",
+   "state": "Arizona"
+  }
+ ],
+ "town_sign.jpg": [
+  {
+   "text": "OCALA",
+   "role": "sign"
+  }
+ ]
+}

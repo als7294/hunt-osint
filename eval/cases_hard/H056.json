@@ -1,0 +1,184 @@
+{
+ "id": "H056",
+ "kind": "match",
+ "split": "hard",
+ "trap": "late_bday",
+ "person": "PH056",
+ "typed": {
+  "names": [
+   "Wendy Pittman"
+  ],
+  "dob": "1968-04-08",
+  "city": "Minneapolis, MN",
+  "handles": [],
+  "emails": [
+   "wendypittmanqw1fk@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/reese_pittman88",
+   "site": "facebook",
+   "handle": "reese_pittman88",
+   "name": "Reese Pittman",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 340,
+   "posts": [
+    {
+     "posted_at": "2026-11-03",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-09-29",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-07-09",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@wpittman"
+   ]
+  },
+  {
+   "url": "https://instagram.example/wendy_pittman56",
+   "site": "instagram",
+   "handle": "wendy_pittman56",
+   "name": "Wendy Pittman",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 273,
+   "posts": [
+    {
+     "posted_at": "2025-06-16",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-05-08",
+     "text": "Happy birthday Mom! ❤️ love you"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Long week"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/matthew_pittman",
+   "site": "facebook",
+   "handle": "matthew_pittman",
+   "name": "Matthew Pittman",
+   "bio": "Tampa, FL",
+   "location": "Tampa, FL",
+   "birthday": null,
+   "private": false,
+   "followers": 390,
+   "posts": [
+    {
+     "posted_at": "2026-02-14",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-06-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-28",
+     "text": "Sunday in Tampa"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@wpittman"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@wpittman",
+   "site": "tiktok",
+   "handle": "wpittman",
+   "name": "Wendy Pittman",
+   "bio": "Minneapolis, MN",
+   "location": "Minneapolis, MN",
+   "birthday": null,
+   "private": false,
+   "followers": 733,
+   "posts": [
+    {
+     "posted_at": "2026-09-07",
+     "text": "Sunday in Minneapolis"
+    },
+    {
+     "posted_at": "2026-01-15",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-08-17",
+     "text": "Sunday in Minneapolis"
+    },
+    {
+     "posted_at": "2025-04-09",
+     "text": "Thank you everyone for all the birthday wishes yesterday ❤️"
+    },
+    {
+     "posted_at": "2024-04-09",
+     "text": "Belated birthday dinner 🎂 thank you all"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/adampittman48",
+    "https://facebook.example/matthew_pittman",
+    "https://facebook.example/reese_pittman88"
+   ]
+  },
+  {
+   "url": "https://facebook.example/adampittman48",
+   "site": "facebook",
+   "handle": "adampittman48",
+   "name": "Adam Pittman",
+   "bio": "El Paso, TX",
+   "location": "El Paso, TX",
+   "birthday": null,
+   "private": false,
+   "followers": 885,
+   "posts": [
+    {
+     "posted_at": "2026-08-09",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-03-19",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-03-16",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://tiktok.example/@wpittman"
+   ]
+  }
+ ],
+ "target": "https://tiktok.example/@wpittman",
+ "expect": {
+  "same": [
+   "https://tiktok.example/@wpittman"
+  ],
+  "not_same": [],
+  "not_enough": [
+   "https://instagram.example/wendy_pittman56"
+  ],
+  "relatives": [
+   "https://facebook.example/adampittman48",
+   "https://facebook.example/matthew_pittman",
+   "https://facebook.example/reese_pittman88"
+  ]
+ },
+ "why": "Birthday posts the day after April 8 ('belated', 'wishes yesterday') fit their birthday, with relatives among its friends: same. The namesake's 'Happy birthday Mom!' is someone else's birthday, not theirs: not enough, not a birthday rule-out."
+}

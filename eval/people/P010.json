@@ -1,0 +1,67 @@
+{
+ "id": "P010",
+ "name": "Christopher Espinoza",
+ "first": "Christopher",
+ "middle": "Joshua",
+ "last": "Espinoza",
+ "maiden_name": null,
+ "aliases": [
+  "Christopher J Espinoza"
+ ],
+ "dob": "1997-03-28",
+ "age": 29,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "763 Howard Path",
+   "city": "Chicago",
+   "state": "IL",
+   "from": "2014-10-25",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Debra Espinoza",
+   "relation": "sister",
+   "age": 40,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Kelly Espinoza",
+   "relation": "father",
+   "age": 24,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "John Espinoza",
+   "relation": "son",
+   "age": 53,
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Bridges, Jimenez and Pitts Corp",
+   "title": "Warehouse Worker",
+   "from": "2020-05-21",
+   "to": null
+  },
+  {
+   "name": "Smith Learning Corp",
+   "title": "Administrative Assistant",
+   "from": "2015-09-03",
+   "to": "2020-05-21"
+  }
+ ],
+ "emails": [
+  "cespinozalwrni@mail.example"
+ ],
+ "phones": [
+  "+19295403328"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

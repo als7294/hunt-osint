@@ -1,0 +1,155 @@
+{
+ "id": "H025",
+ "kind": "match",
+ "split": "hard",
+ "trap": "maiden",
+ "person": "PH025",
+ "typed": {
+  "names": [
+   "Kayla Mathews",
+   "Kayla Sandra Mathews",
+   "Kayla Ferguson"
+  ],
+  "dob": "2001-10-04",
+  "city": "New York, NY",
+  "handles": [],
+  "emails": [
+   "kmathewsyg1pc@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/kayla_mathews93",
+   "site": "instagram",
+   "handle": "kayla_mathews93",
+   "name": "Kayla Ferguson",
+   "bio": "New York, NY",
+   "location": "New York, NY",
+   "birthday": "October 4",
+   "private": false,
+   "followers": 422,
+   "posts": [
+    {
+     "posted_at": "2026-10-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-09-14",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-02-15",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-31",
+     "text": "Long week"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/rferguson57",
+    "https://facebook.example/sasha_ferguson"
+   ]
+  },
+  {
+   "url": "https://facebook.example/sasha_ferguson",
+   "site": "facebook",
+   "handle": "sasha_ferguson",
+   "name": "Sasha Ferguson",
+   "bio": "Atlanta, GA",
+   "location": "Atlanta, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 109,
+   "posts": [
+    {
+     "posted_at": "2026-11-21",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-04-20",
+     "text": "Sunday in Atlanta"
+    },
+    {
+     "posted_at": "2026-01-21",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kayla_mathews93"
+   ]
+  },
+  {
+   "url": "https://tiktok.example/@kaylamathews97",
+   "site": "tiktok",
+   "handle": "kaylamathews97",
+   "name": "Kayla Mathews",
+   "bio": "Roanoke, VA",
+   "location": "Roanoke, VA",
+   "birthday": null,
+   "private": false,
+   "followers": 791,
+   "posts": [
+    {
+     "posted_at": "2026-10-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-08-07",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "Sunday in Roanoke"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/rferguson57",
+   "site": "facebook",
+   "handle": "rferguson57",
+   "name": "Robert Ferguson",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": null,
+   "private": false,
+   "followers": 455,
+   "posts": [
+    {
+     "posted_at": "2026-10-01",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-08-06",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-05-24",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/kayla_mathews93"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/kayla_mathews93",
+ "expect": {
+  "same": [
+   "https://instagram.example/kayla_mathews93"
+  ],
+  "not_same": [
+   {
+    "url": "https://tiktok.example/@kaylamathews97",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/rferguson57",
+   "https://facebook.example/sasha_ferguson"
+  ]
+ },
+ "why": "Her account under her maiden name Ferguson, her mother's side among its friends and her birthday on it: same. 'Kayla Mathews' in Roanoke, never lived there: not same (city)."
+}

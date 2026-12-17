@@ -1,0 +1,37 @@
+{
+ "id": "C129",
+ "kind": "abstain",
+ "person": "P129",
+ "typed": {
+  "names": [
+   "Mary Kelly",
+   "Mary Lena Kelly"
+  ],
+  "dob": "1960-02-17",
+  "city": "Detroit, MI",
+  "handles": [],
+  "emails": [
+   "mkellysq4jp@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://tiktok.example/@mkelly",
+   "site": "tiktok",
+   "handle": "mkelly",
+   "name": "Mary Kelly",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": true,
+   "followers": 7,
+   "posts": [],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out (one is private: private means stop)"
+}

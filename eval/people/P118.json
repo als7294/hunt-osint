@@ -1,0 +1,82 @@
+{
+ "id": "P118",
+ "name": "Elizabeth Williams",
+ "first": "Elizabeth",
+ "middle": "Kiara",
+ "last": "Williams",
+ "maiden_name": null,
+ "aliases": [
+  "Elizabeth K Williams"
+ ],
+ "dob": "1965-01-04",
+ "age": 61,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "53 Sexton Plain Road",
+   "city": "Baltimore",
+   "state": "MD",
+   "from": "2023-12-11",
+   "to": null
+  },
+  {
+   "address": "51613 Brock Passage",
+   "city": "San Diego",
+   "state": "CA",
+   "from": "1998-01-25",
+   "to": "2023-12-11"
+  },
+  {
+   "address": "11388 Jimenez Creek",
+   "city": "Los Angeles",
+   "state": "CA",
+   "from": "1992-07-10",
+   "to": "1998-01-25"
+  },
+  {
+   "address": "5428 Steven Island Road",
+   "city": "Wichita",
+   "state": "KS",
+   "from": "1989-02-27",
+   "to": "1992-07-10"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Kellie Williams",
+   "relation": "mother",
+   "age": 58,
+   "city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "name": "Jaime Williams",
+   "relation": "father",
+   "age": 57,
+   "city": "Houston",
+   "state": "TX"
+  },
+  {
+   "name": "Quinn Williams",
+   "relation": "son",
+   "age": 31,
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Smith, Freeman and Lee LLC",
+   "title": "Medical Assistant",
+   "from": "2025-01-12",
+   "to": null
+  }
+ ],
+ "emails": [
+  "elizabethwilliamsxclzr@mail.example"
+ ],
+ "phones": [
+  "+18086347080"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

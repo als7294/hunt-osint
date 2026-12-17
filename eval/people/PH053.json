@@ -1,0 +1,88 @@
+{
+ "id": "PH053",
+ "name": "Debra Taylor",
+ "first": "Debra",
+ "middle": "Melissa",
+ "last": "Taylor",
+ "maiden_name": "Powers",
+ "aliases": [
+  "Debra M Taylor"
+ ],
+ "dob": "1979-09-08",
+ "age": 47,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "20 Alisha Mall",
+   "city": "Las Vegas",
+   "state": "NV",
+   "from": "2010-12-02",
+   "to": null
+  },
+  {
+   "address": "85230 Jones Junction",
+   "city": "Billings",
+   "state": "MT",
+   "from": "2004-09-16",
+   "to": "2010-12-02"
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Grace Powers",
+   "relation": "father",
+   "age": 53,
+   "city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "name": "Autumn Taylor",
+   "relation": "sister",
+   "age": 27,
+   "city": "Boston",
+   "state": "MA"
+  },
+  {
+   "name": "Jesus Taylor",
+   "relation": "cousin",
+   "age": 38,
+   "city": "El Paso",
+   "state": "TX"
+  },
+  {
+   "name": "Andrew Powers",
+   "relation": "aunt",
+   "age": 39,
+   "city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "name": "Jacob Taylor",
+   "relation": "son",
+   "age": 42,
+   "city": "Columbus",
+   "state": "OH"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Baker, Conley and Long Inc",
+   "title": "Hotel Desk Clerk",
+   "from": "2021-04-24",
+   "to": null
+  },
+  {
+   "name": "Brown, Schmidt and Sanders Hotels LLC",
+   "title": "Bartender",
+   "from": "1997-09-18",
+   "to": "2021-04-24"
+  }
+ ],
+ "emails": [
+  "debra.taylorzwdhh@mail.example"
+ ],
+ "phones": [
+  "+17206982055"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py; changed for one hard case by eval/hard.py"
+}

@@ -1,0 +1,414 @@
+{
+ "_": "Made-up comment threads written the way people write (no real people). The subject posts as @zed.k (Zed Kane). truth: [commenter handle, what the commenter is to the subject (parent, sibling, child, relative, partner), slang, possible]. Comments not in truth carry no family. The big-account thread is a 48k-follower account: its commenters are fans, so only the subject's own reply to a relative counts. Slang alone (bro, sis, cuz, my boy) from someone without the subject's surname is not family. The subject's own warm words to someone (\"happy bday sis\", \"love you bro\") do count, as slang and possible; their \"thanks bro\" doesn't.",
+ "subject": {
+  "names": [
+   "Zed Kane"
+  ],
+  "handles": [
+   "zed.k"
+  ]
+ },
+ "normal": {
+  "post": {
+   "url": "https://ig.example/p/k1",
+   "posted_at": "2026-06-01",
+   "text": "Graduation day 🎓"
+  },
+  "thread": [
+   {
+    "handle": "mom_kane",
+    "author": "Linda Kane",
+    "text": "love you son ❤️ so proud",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "jayy.k",
+    "author": "Jay K",
+    "text": "proud of you bro!!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "tina.r",
+    "author": "Tina Ruiz",
+    "text": "happy bday sis 🎉",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "ana.m",
+    "author": "Ana Kane",
+    "text": "my baby brother all grown up 😭",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "rosa.l",
+    "author": "Rosa Lopez",
+    "text": "ese es mi hijo 💪",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "carmen.v",
+    "author": "Carmen V",
+    "text": "mijo te ves bien!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "luis.k",
+    "author": "Luis Kane",
+    "text": "Mi hermano!! 🔥🔥",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "sobrina.k",
+    "author": "Mia K",
+    "text": "love you tia!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "dre_k",
+    "author": "Andre K",
+    "text": "cuz you crazy lol",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "big_mike",
+    "author": "Mike Kane",
+    "text": "that's my boy!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "kayla.k",
+    "author": "Kayla Kane",
+    "text": "you look great mom",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "linda.k",
+    "author": "Linda K",
+    "text": "congrats baby!!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "zed.k",
+    "author": "Zed Kane",
+    "text": "thanks mom ❤️",
+    "reply_to": "linda.k",
+    "posted_at": "2026-06-02"
+   },
+   {
+    "handle": "rick.k",
+    "author": "Rick Kane",
+    "text": "Way to go!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "zed.k",
+    "author": "Zed Kane",
+    "text": "love you too dad",
+    "reply_to": "rick.k",
+    "posted_at": "2026-06-02"
+   },
+   {
+    "handle": "random22",
+    "author": "R",
+    "text": "bro this is fire 🔥",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "fan_22",
+    "author": "F",
+    "text": "sis ate this look",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "dad_of_3",
+    "author": "Tom B",
+    "text": "my son would love this",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "neighbor",
+    "author": "Ned",
+    "text": "Your mom's gonna frame this one",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "q.asks",
+    "author": "Q",
+    "text": "where is this?",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "tina.r",
+    "author": "Tina Ruiz",
+    "text": "Graduation looks good on you",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "zed.k",
+    "author": "Zed Kane",
+    "text": "happy bday sis 🎂 love you",
+    "reply_to": "tina.r",
+    "posted_at": "2026-06-02"
+   },
+   {
+    "handle": "random22",
+    "author": "R",
+    "text": "congrats!",
+    "posted_at": "2026-06-01"
+   },
+   {
+    "handle": "zed.k",
+    "author": "Zed Kane",
+    "text": "thanks bro",
+    "reply_to": "random22",
+    "posted_at": "2026-06-02"
+   }
+  ],
+  "truth": [
+   [
+    "mom_kane",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "ana.m",
+    "sibling",
+    false,
+    false
+   ],
+   [
+    "rosa.l",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "carmen.v",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "luis.k",
+    "sibling",
+    false,
+    false
+   ],
+   [
+    "sobrina.k",
+    "relative",
+    false,
+    false
+   ],
+   [
+    "big_mike",
+    "parent",
+    false,
+    true
+   ],
+   [
+    "kayla.k",
+    "child",
+    false,
+    false
+   ],
+   [
+    "linda.k",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "rick.k",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "tina.r",
+    "sibling",
+    true,
+    true
+   ]
+  ]
+ },
+ "big": {
+  "size": {
+   "followers": 48000,
+   "likes_typical": 2100
+  },
+  "post": {
+   "url": "https://ig.example/p/k2",
+   "posted_at": "2026-07-01",
+   "text": "New drop out now"
+  },
+  "thread": [
+   {
+    "handle": "fan_a",
+    "author": "A",
+    "text": "love you bro!!",
+    "posted_at": "2026-07-01"
+   },
+   {
+    "handle": "fan_b",
+    "author": "B",
+    "text": "proud of you son fr",
+    "posted_at": "2026-07-01"
+   },
+   {
+    "handle": "fan_c",
+    "author": "C",
+    "text": "happy bday sis 😍",
+    "posted_at": "2026-07-01"
+   },
+   {
+    "handle": "linda.k",
+    "author": "Linda K",
+    "text": "so proud!",
+    "posted_at": "2026-07-01"
+   },
+   {
+    "handle": "zed.k",
+    "author": "Zed Kane",
+    "text": "thanks mom",
+    "reply_to": "linda.k",
+    "posted_at": "2026-07-01"
+   }
+  ],
+  "truth": [
+   [
+    "linda.k",
+    "parent",
+    false,
+    false
+   ]
+  ]
+ },
+ "heldout": {
+  "post": {
+   "url": "https://ig.example/p/k3",
+   "posted_at": "2026-08-10",
+   "text": "Back home for the summer"
+  },
+  "thread": [
+   {
+    "handle": "grams.k",
+    "author": "Joan Kane",
+    "text": "miss you grandson! come visit",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "pops_k",
+    "author": "Rick Kane",
+    "text": "Proud of my son 💯",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "lil.sis",
+    "author": "Bea Kane",
+    "text": "my big brother is the best",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "abuela.r",
+    "author": "Rosa R",
+    "text": "te quiero mucho mijo ❤️",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "primo.j",
+    "author": "Jorge R",
+    "text": "primo you made it!",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "gym.bro",
+    "author": "Gym Bro",
+    "text": "bro you got huge",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "wifey",
+    "author": "Elle Kane",
+    "text": "my husband 😍😍",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "coach.t",
+    "author": "Coach T",
+    "text": "my guy!! proud of you",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "stranger",
+    "author": "S",
+    "text": "my brother lives near there",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "fan_x",
+    "author": "X",
+    "text": "sis is so pretty",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "aunt.m",
+    "author": "Mae K",
+    "text": "Love you nephew!",
+    "posted_at": "2026-08-10"
+   },
+   {
+    "handle": "zed.k",
+    "author": "Zed Kane",
+    "text": "ty auntie ❤️",
+    "reply_to": "aunt.m",
+    "posted_at": "2026-08-11"
+   }
+  ],
+  "truth": [
+   [
+    "grams.k",
+    "grandparent",
+    false,
+    false
+   ],
+   [
+    "pops_k",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "lil.sis",
+    "sibling",
+    false,
+    false
+   ],
+   [
+    "abuela.r",
+    "parent",
+    false,
+    false
+   ],
+   [
+    "primo.j",
+    "relative",
+    false,
+    false
+   ],
+   [
+    "wifey",
+    "partner",
+    false,
+    false
+   ],
+   [
+    "aunt.m",
+    "relative",
+    false,
+    false
+   ]
+  ]
+ }
+}

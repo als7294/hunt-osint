@@ -1,0 +1,184 @@
+{
+ "id": "H009",
+ "kind": "match",
+ "split": "hard",
+ "trap": "nickname",
+ "person": "PH009",
+ "typed": {
+  "names": [
+   "Timothy Meyer",
+   "Timothy Nathan Meyer"
+  ],
+  "dob": "1953-06-23",
+  "city": "Los Angeles, CA",
+  "handles": [],
+  "emails": [
+   "timothymeyers30fj@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/timothy.meyer94",
+   "site": "facebook",
+   "handle": "timothy.meyer94",
+   "name": "Timothy Meyer",
+   "bio": "Roanoke, VA",
+   "location": "Roanoke, VA",
+   "birthday": null,
+   "private": false,
+   "followers": 64,
+   "posts": [
+    {
+     "posted_at": "2026-10-22",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-06-03",
+     "text": "Sunday in Roanoke"
+    },
+    {
+     "posted_at": "2025-05-25",
+     "text": "Game night"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://facebook.example/smeyer",
+   "site": "facebook",
+   "handle": "smeyer",
+   "name": "Sarah Meyer",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 400,
+   "posts": [
+    {
+     "posted_at": "2026-10-10",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-06-27",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-07-03",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tmeyer"
+   ]
+  },
+  {
+   "url": "https://facebook.example/rmeyer",
+   "site": "facebook",
+   "handle": "rmeyer",
+   "name": "Rebecca Meyer",
+   "bio": "Baltimore, MD",
+   "location": "Baltimore, MD",
+   "birthday": null,
+   "private": false,
+   "followers": 566,
+   "posts": [
+    {
+     "posted_at": "2026-05-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2026-04-04",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2025-08-16",
+     "text": "Sunday in Baltimore"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tmeyer"
+   ]
+  },
+  {
+   "url": "https://facebook.example/jennifer_meyer3",
+   "site": "facebook",
+   "handle": "jennifer_meyer3",
+   "name": "Jennifer Meyer",
+   "bio": "Billings, MT",
+   "location": "Billings, MT",
+   "birthday": null,
+   "private": false,
+   "followers": 645,
+   "posts": [
+    {
+     "posted_at": "2025-08-03",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2025-04-22",
+     "text": "Sunday in Billings"
+    },
+    {
+     "posted_at": "2025-02-23",
+     "text": "Back to work"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/tmeyer"
+   ]
+  },
+  {
+   "url": "https://facebook.example/tmeyer",
+   "site": "facebook",
+   "handle": "tmeyer",
+   "name": "Tim Meyer",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": "June 23",
+   "private": false,
+   "followers": 356,
+   "posts": [
+    {
+     "posted_at": "2026-10-12",
+     "text": "Great weekend with the family"
+    },
+    {
+     "posted_at": "2026-02-25",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2025-10-28",
+     "text": "Back to work"
+    },
+    {
+     "posted_at": "2025-09-16",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/jennifer_meyer3",
+    "https://facebook.example/smeyer",
+    "https://facebook.example/rmeyer"
+   ]
+  }
+ ],
+ "target": "https://facebook.example/tmeyer",
+ "expect": {
+  "same": [
+   "https://facebook.example/tmeyer"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/timothy.meyer94",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/jennifer_meyer3",
+   "https://facebook.example/smeyer",
+   "https://facebook.example/rmeyer"
+  ]
+ },
+ "why": "'Tim Meyer' is Timothy by a common nickname, with their birthday and relatives among its friends: same. The 'Timothy Meyer' in Roanoke, a city they never lived in: not same (city)."
+}

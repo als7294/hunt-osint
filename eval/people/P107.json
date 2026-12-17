@@ -1,0 +1,61 @@
+{
+ "id": "P107",
+ "name": "Michael Santiago",
+ "first": "Michael",
+ "middle": "Justin",
+ "last": "Santiago",
+ "maiden_name": null,
+ "aliases": [
+  "Michael J Santiago"
+ ],
+ "dob": "2005-05-22",
+ "age": 21,
+ "gender": "Male",
+ "addresses": [
+  {
+   "address": "9884 Ronnie Drive",
+   "city": "New York",
+   "state": "NY",
+   "from": "2010-08-17",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Barbara Santiago",
+   "relation": "cousin",
+   "age": 36,
+   "city": "Memphis",
+   "state": "TN"
+  },
+  {
+   "name": "Emily Santiago",
+   "relation": "daughter",
+   "age": 49,
+   "city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "name": "Michael Santiago",
+   "relation": "sister",
+   "age": 76,
+   "city": "Jacksonville",
+   "state": "FL"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Patton, Nelson and Holland LLC",
+   "title": "Childcare Worker",
+   "from": "2022-11-25",
+   "to": null
+  }
+ ],
+ "emails": [
+  "michaelsantiagobz4et@mail.example"
+ ],
+ "phones": [
+  "+12127550810"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

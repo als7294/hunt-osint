@@ -1,0 +1,59 @@
+{
+ "id": "P198",
+ "name": "Lori Owens",
+ "first": "Lori",
+ "middle": null,
+ "last": "Owens",
+ "maiden_name": "Gray",
+ "aliases": [],
+ "dob": "2002-01-28",
+ "age": 24,
+ "gender": "Female",
+ "addresses": [
+  {
+   "address": "721 Tonya Lodge Road",
+   "city": "Charlotte",
+   "state": "NC",
+   "from": "2009-08-28",
+   "to": null
+  }
+ ],
+ "relatives": [
+  {
+   "name": "Daniel Owens",
+   "relation": "brother",
+   "age": 53,
+   "city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "name": "Ricardo Owens",
+   "relation": "sister",
+   "age": 48,
+   "city": "New York",
+   "state": "NY"
+  },
+  {
+   "name": "Lisa Owens",
+   "relation": "spouse",
+   "age": 79,
+   "city": "Manchester",
+   "state": "NH"
+  }
+ ],
+ "employers": [
+  {
+   "name": "Mccormick-Dunn",
+   "title": "Bookkeeper",
+   "from": "2024-12-23",
+   "to": null
+  }
+ ],
+ "emails": [
+  "lori.owensiow1m@mail.example"
+ ],
+ "phones": [
+  "+15395320773"
+ ],
+ "source": "ProfileFoundry (CC BY 4.0), made up; relatives, earlier addresses and accounts added by eval/build.py"
+}

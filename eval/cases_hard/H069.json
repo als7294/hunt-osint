@@ -1,0 +1,158 @@
+{
+ "id": "H069",
+ "kind": "match",
+ "split": "hard",
+ "trap": "same_first",
+ "person": "PH069",
+ "typed": {
+  "names": [
+   "Craig Perkins",
+   "Craig Garrett Perkins"
+  ],
+  "dob": "1995-03-23",
+  "city": "Chicago, IL",
+  "handles": [],
+  "emails": [
+   "craigperkinsko3ok@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://instagram.example/craig.perkins",
+   "site": "instagram",
+   "handle": "craig.perkins",
+   "name": "Craig Perkins",
+   "bio": "Chicago, IL",
+   "location": "Chicago, IL",
+   "birthday": "March 23",
+   "private": false,
+   "followers": 420,
+   "posts": [
+    {
+     "posted_at": "2025-09-04",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-05-03",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-04-08",
+     "text": "Sunday in Chicago"
+    },
+    {
+     "posted_at": "2025-03-19",
+     "text": "Sunday in Chicago"
+    }
+   ],
+   "friends": [
+    "https://facebook.example/lori_perkins20",
+    "https://facebook.example/beth_perkins",
+    "https://facebook.example/craig_perkinssr"
+   ]
+  },
+  {
+   "url": "https://facebook.example/lori_perkins20",
+   "site": "facebook",
+   "handle": "lori_perkins20",
+   "name": "Lori Perkins",
+   "bio": "Los Angeles, CA",
+   "location": "Los Angeles, CA",
+   "birthday": null,
+   "private": false,
+   "followers": 792,
+   "posts": [
+    {
+     "posted_at": "2026-09-01",
+     "text": "Sunday in Los Angeles"
+    },
+    {
+     "posted_at": "2026-04-08",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-01-18",
+     "text": "Sunday in Los Angeles"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/craig.perkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/craig_perkinssr",
+   "site": "facebook",
+   "handle": "craig_perkinssr",
+   "name": "Craig Perkins",
+   "bio": "Macon, GA · proud parent & grandparent",
+   "location": "Macon, GA",
+   "birthday": null,
+   "private": false,
+   "followers": 269,
+   "posts": [
+    {
+     "posted_at": "2026-10-24",
+     "text": "Game night"
+    },
+    {
+     "posted_at": "2026-05-03",
+     "text": "Sunday in Macon"
+    },
+    {
+     "posted_at": "2026-04-01",
+     "text": "Game night"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/craig.perkins"
+   ]
+  },
+  {
+   "url": "https://facebook.example/beth_perkins",
+   "site": "facebook",
+   "handle": "beth_perkins",
+   "name": "Beth Perkins",
+   "bio": "Cheyenne, WY",
+   "location": "Cheyenne, WY",
+   "birthday": null,
+   "private": false,
+   "followers": 682,
+   "posts": [
+    {
+     "posted_at": "2026-04-19",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2026-02-21",
+     "text": "Long week"
+    },
+    {
+     "posted_at": "2025-02-27",
+     "text": "Great weekend with the family"
+    }
+   ],
+   "friends": [
+    "https://instagram.example/craig.perkins"
+   ]
+  }
+ ],
+ "target": "https://instagram.example/craig.perkins",
+ "expect": {
+  "same": [
+   "https://instagram.example/craig.perkins"
+  ],
+  "not_same": [
+   {
+    "url": "https://facebook.example/craig_perkinssr",
+    "rule_out": "city"
+   }
+  ],
+  "not_enough": [],
+  "relatives": [
+   "https://facebook.example/lori_perkins20",
+   "https://facebook.example/beth_perkins",
+   "https://facebook.example/craig_perkinssr"
+  ]
+ },
+ "why": "Their father has the same name, Craig Perkins, lives in Macon (the file says so; they never lived there) and is 54: that account is the relative, not same (city). Their own account, with relatives among its friends: same."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "C156",
+ "kind": "abstain",
+ "person": "P156",
+ "typed": {
+  "names": [
+   "Julie Jennings"
+  ],
+  "dob": "1988-10-07",
+  "city": "New Orleans, LA",
+  "handles": [],
+  "emails": [
+   "juliejenningsvl351@mail.example"
+  ]
+ },
+ "accounts": [
+  {
+   "url": "https://facebook.example/jjennings91",
+   "site": "facebook",
+   "handle": "jjennings91",
+   "name": "Julie Jennings",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 22,
+   "posts": [
+    {
+     "posted_at": "2026-05-26",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  },
+  {
+   "url": "https://instagram.example/julie.jennings1999",
+   "site": "instagram",
+   "handle": "julie.jennings1999",
+   "name": "Julie Jennings",
+   "bio": "",
+   "location": null,
+   "birthday": null,
+   "private": false,
+   "followers": 32,
+   "posts": [
+    {
+     "posted_at": "2024-10-08",
+     "text": "😀"
+    }
+   ],
+   "friends": []
+  }
+ ],
+ "target": null,
+ "expect": {
+  "verdict": "not enough"
+ },
+ "why": "only thin accounts: the same name, nothing that ties them or rules them out"
+}
