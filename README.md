@@ -56,7 +56,7 @@ Every moment is yours to keep, skip or put in the report.
 | **Social platforms** | 44 | Instagram, TikTok, Facebook, YouTube, X, Threads, Bluesky, Mastodon, Snapchat, LinkedIn, GitHub, Twitch and more |
 | **Web and image search** | 19 | SearXNG, DuckDuckGo, Brave, Bing, Google Lens, Yandex, TinEye and more |
 | **Email, phone and breach** | 12 | Gravatar, Holehe, XposedOrNot, phone-number parsing and more |
-| **People search** | 9 | Opened for the investigator to look at herself, never read automatically |
+| **People search** | 9 | Opened for the investigator to review, never read automatically |
 | **Archive** | 1 | Wayback Machine |
 
 <br>

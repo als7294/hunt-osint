@@ -12,19 +12,19 @@ finances or health data are kept from the generator.
 | note | 40 | a short note on the chosen account: describe only, "one possible account", every date with its year, the platform named, three sentences at most |
 
 Files: `people/P###.json` (a TLO-like background: names, middle and maiden names, date of birth, ten years of addresses,
-relatives with their cities, employers, email, phone), `cases/C###.json` (what she typed, the accounts, `expect`, `why`),
+relatives with their cities, employers, email, phone), `cases/C###.json` (what the investigator typed, the accounts, `expect`, `why`),
 `runs/*.json` (scored runs).
 
 ## The hard split
 
 `eval/hard.py` writes 110 messier cases to `cases_hard/H###.json` (same format, plus `trap`, which the runner hides from the
 detective) and their people as `people/PH###.json` (copies of `P###` with the one thing each trap needs changed). It was written
-from the investigator's notes without reading the detective's judge(), so it tests her rules against messy profiles instead of mirroring
+from the investigator's notes without reading the detective's judge(), so it tests the investigator's rules against messy profiles instead of mirroring
 the code. 11 traps, 10 cases each: nicknames (Bill for William), initials ("J. Smith"), maiden names, people who moved (an old
 city from their history in the bio), stale ages ("16 y/o" written years ago vs a fresh one for a 40-year-old), birthday posts a day
 late, a relative with the same name in their own city, typos and emoji in names and cities, a city named once in a caption, Spanish
 bios ("Cumpleaños 14 de marzo · Vivo en Miami"), and a middle initial that fits next to a full middle name that doesn't. Each
-case's `why` gives the investigator's answer and her reason. Run it after `build.py`; scores get a `by_trap` line.
+case's `why` gives the investigator's answer and the reason. Run it after `build.py`; scores get a `by_trap` line.
 
 ## Running it
 
