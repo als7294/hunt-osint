@@ -25,7 +25,7 @@ from hunt.seed import Finding, Seed  # noqa: E402
 from hunt.sources import SOURCES  # noqa: E402
 from hunt.sources import facebook as source  # noqa: E402
 
-FIX = Path(__file__).parent / "fixtures" / "facebook"
+FIX = Path(__file__).parent.parent / "fixtures" / "facebook"
 REF = datetime(2026, 10, 28, 15, 0)  # "saved" Wednesday 28 October 2026, 15:00
 
 # Dates: absolute, tooltip, relative and partial forms in English, Spanish and French

@@ -151,7 +151,7 @@ assert.equal(S.blurb({ facts: ['330.8K followers'], clues: [] }), '330.8K follow
 assert.equal(S.ranked([{ key: 'other', name: 'Other sites', candidates: [{ url: 'https://www.strava.com/x' }] }])[0].platformName, 'strava.com'); assert.equal(reel[0].child_faces, true); assert.equal(S.fromHits('c', reel, 'ladder').length, 0);
 """
 if node := shutil.which("node"):
-    state = Path(__file__).parent / "hunt/static/v2/state.js"
+    state = Path(__file__).parent.parent / "hunt/static/v2/state.js"
     r = subprocess.run([node, "--input-type=module", "-e", NODE.replace("process.argv[1]", json.dumps(state.as_uri()))], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
 print("ok")

@@ -17,7 +17,7 @@ from hunt import photosearch  # noqa: E402
 from hunt.case import Case  # noqa: E402
 from hunt.seed import Finding, Seed  # noqa: E402
 
-PAGE = (Path(__file__).parent / "fixtures" / "yandex" / "sites.html").read_text()
+PAGE = (Path(__file__).parent.parent / "fixtures" / "yandex" / "sites.html").read_text()
 items = photosearch.yandex_items(PAGE)
 assert [i["url"] for i in items] == ["https://www.instagram.com/orlavex.builds/", "https://www.tiktok.com/@orla_v_photo",
                                      "https://news.example/spring-market"], items

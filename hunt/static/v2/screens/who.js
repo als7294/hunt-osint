@@ -81,8 +81,7 @@ const field = ([k, label, kind, ph, wide]) => kind === 'chips' ? html`<div class
 
 // The landing's line, one of a few at random each time Hunt opens; the hunt word sits in the middle, in pink
 // the opening line: one for the time of day, or "the hunt starts here."
-const HOUR = new Date().getHours(), PART = HOUR >= 5 && HOUR < 12 ? 'morning' : HOUR < 17 && HOUR >= 12 ? 'afternoon' : HOUR >= 17 && HOUR < 22 ? 'evening' : 'night';
-const NOW = html`<span>the</span> <em>${PART} hunt</em> <span>begins</span><em>.</em>`; // the time of day and "hunt" both pink
+const NOW = html`<span>the</span> <em>hunt</em> <span>begins</span><em>.</em>`; // "hunt" pink
 const HEADLINE = [NOW, html`<span>the</span> <em>hunt</em> <span>starts here</span><em>.</em>`][Math.floor(Math.random() * 2)];
 // The headline types in letter by letter, from just after Hunt opens until the search box has finished popping up
 // (the box: 1.35 s + .55 s, tokens.css hPop)

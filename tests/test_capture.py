@@ -25,7 +25,7 @@ from hunt import posts  # noqa: E402
 from hunt.case import Case  # noqa: E402
 from hunt.seed import Seed  # noqa: E402
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).parent.parent
 FIX = HERE / "fixtures" / "capture"
 TOKEN, PORT = "test-token", 8124
 BASE = f"http://127.0.0.1:{PORT}"

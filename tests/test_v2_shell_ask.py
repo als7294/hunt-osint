@@ -19,7 +19,7 @@ from starlette.testclient import TestClient  # noqa: E402
 from hunt import app as server  # noqa: E402
 from hunt.case import Case  # noqa: E402
 
-V2 = Path(__file__).parent / "hunt" / "static" / "v2"
+V2 = Path(__file__).parent.parent / "hunt" / "static" / "v2"
 BASE = "http://127.0.0.1:8124"
 JSON = {"origin": BASE, "content-type": "application/json"}
 c = TestClient(server.make_app("tok", 8124), base_url=BASE, follow_redirects=False).__enter__()

@@ -16,7 +16,7 @@ __import__("atexit").register(__import__("shutil").rmtree, os.environ["HUNT_HOME
 from hunt import extract, vlm  # noqa: E402
 from hunt.extract import llm  # noqa: E402
 
-F = Path(__file__).parent / "fixtures" / "extract"
+F = Path(__file__).parent.parent / "fixtures" / "extract"
 TRUTH = json.loads((F / "truth.json").read_text())
 
 
@@ -429,7 +429,7 @@ _vlm.CHAT_HOST = ""
 fs4, st4 = asyncio.run(extract.life_story(_p3))
 assert st4["calls"] == 0 and "HUNT_CHAT_HOST unset" in st4.get("error", ""), st4  # no chat server: never the describer
 # 27b. the investigator's usual claimants: Facebook text posts, and what family and friends wrote on their page (model stubbed)
-_W = json.loads((Path(__file__).parent / "fixtures/extract/story/wall.json").read_text())["people"][0]
+_W = json.loads((Path(__file__).parent.parent / "fixtures/extract/story/wall.json").read_text())["people"][0]
 _vlm.CHAT_HOST = "http://pc.example:8090"
 _seen_prompts = []
 async def _wall(body, model=None):

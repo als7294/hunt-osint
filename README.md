@@ -45,6 +45,22 @@ Every moment is yours to keep, skip or put in the report.
 
 <br>
 
+## Sources
+
+**2,025 sources connected**, all read logged out and free.
+
+| | Connected | |
+|---|---:|---|
+| **Public records** | 1,079 | Official state and county sites in 52 states and territories and 267 counties: registries, property, courts, licences, companies, voter rolls |
+| **Username sites** | 861 | Checked through Maigret, WhatsMyName, Sherlock and Social-Analyzer |
+| **Social platforms** | 44 | Instagram, TikTok, Facebook, YouTube, X, Threads, Bluesky, Mastodon, Snapchat, LinkedIn, GitHub, Twitch and more |
+| **Web and image search** | 19 | SearXNG, DuckDuckGo, Brave, Bing, Google Lens, Yandex, TinEye and more |
+| **Email, phone and breach** | 12 | Gravatar, Holehe, XposedOrNot, phone-number parsing and more |
+| **People search** | 9 | Opened for the investigator to look at herself, never read automatically |
+| **Archive** | 1 | Wayback Machine |
+
+<br>
+
 ## The report
 
 <img src="docs/images/report-shot.jpg" alt="A cited report with a numbered Instagram exhibit" width="100%">

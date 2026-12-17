@@ -33,7 +33,7 @@ from hunt.sources import _api
 
 _api.BACKOFF = 0  # the one retry after a refusal, without the wait
 
-FIX = Path(__file__).parent / "fixtures" / "public"
+FIX = Path(__file__).parent.parent / "fixtures" / "public"
 PROFILE, VIDEO = (FIX / "tiktok_profile.html").read_text(), (FIX / "tiktok_video.html").read_text()
 VID, BLOCKED, SECOND, THIRD, FOURTH, OFF, PHOTO = "7700397098994273549", "7700000000000000001", "7700000000000000002", \
     "7700000000000000003", "7700000000000000004", "7700000000000000005", "7700000000000000006"

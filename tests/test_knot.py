@@ -21,7 +21,7 @@ from hunt.seed import Seed  # noqa: E402
 from hunt.sources import _kin, knot  # noqa: E402
 from hunt.sources._api import UA  # noqa: E402
 
-PAGE = (Path(__file__).parent / "fixtures" / "family" / "knot_search.html").read_text()
+PAGE = (Path(__file__).parent.parent / "fixtures" / "family" / "knot_search.html").read_text()
 seen = []
 
 

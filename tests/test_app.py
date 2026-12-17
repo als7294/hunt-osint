@@ -383,7 +383,7 @@ for bad in ("XX", "US-ZZ", "EU", "DE-BY", "U"):
 assert c.post(url, content=json.dumps({"subject_residence": " uk "}), headers=JSON).status_code == 200
 assert Case.open("vance-claim").meta("subject_residence") == "GB"
 c.post(url, content=json.dumps({"subject_residence": ""}), headers=JSON)
-js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hunt", "static", "app.js")).read()
+js = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "hunt", "static", "app.js")).read()
 from hunt.case import COUNTRIES  # noqa: E402
 assert set(js.split("const ISO_COUNTRIES = '")[1].split("'")[0].split()) == COUNTRIES
 # The account and no-pretext rules, where she signs in and where she opens a case (C3, C5; a policy rule: text only)
@@ -403,7 +403,7 @@ assert c.get("/api/cases/vance-claim").json()["steps"] == {"search": "done", "id
                                                             "report": "done"}
 # --- Facebook: saved pages (with their _files folder), screenshots, the investigator's links -----------
 del sys.modules["hunt.posts"]  # the real posts store from here on
-FB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "facebook")
+FB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fixtures", "facebook")
 fb_case = {**new, "label": "Vell claim", "seeds": ["Dorian Vell", "@dorian.vell", "location:Port Alder"]}
 slug = c.post("/api/cases", content=json.dumps(fb_case), headers=JSON).json()["slug"]
 blank = os.path.join(tempfile.mkdtemp(), "IMG_2041.jpg")

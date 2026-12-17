@@ -129,7 +129,7 @@ assert dug[0][0] == "relative" and dug[0][2], dug[:3]
 # Hunt's own logged-out reads keep who a post tags (with_tags), so fbfamily sees tags without a capture
 from pathlib import Path  # noqa: E402
 from hunt import facebook  # noqa: E402
-answer = [json.loads(x) for x in (Path(__file__).parent / "fixtures/facebook/timeline_with_tags.json").read_text().splitlines() if x.strip()]
+answer = [json.loads(x) for x in (Path(__file__).parent.parent / "fixtures/facebook/timeline_with_tags.json").read_text().splitlines() if x.strip()]
 items = [fbfree.item(st, "dorian.quill.co") for st in facebook.stories_in(answer)]
 tags = {i["url"]: i["tagged"] for i in items}
 assert tags["https://www.facebook.com/dorian.quill.co/posts/pfbid0901"] == [

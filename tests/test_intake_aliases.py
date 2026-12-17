@@ -89,7 +89,7 @@ assert set(WANT) <= {x.value for x in c.seeds() if x.kind == "name"}
 import re  # noqa: E402
 import sys  # noqa: E402
 from pathlib import Path  # noqa: E402
-here = Path(__file__).parent
+here = Path(__file__).parent  # its sibling tests
 for f in ("test_intake_sheets.py", "test_intake_cards.py"):
     for block in re.findall(r'"""((?:(?!""").)*?(?:Claimant|Driver|DRIVER|LICENSE|TLO|Subject)(?:(?!""").)*?)"""', (here / f).read_text(), re.S):
         if re.search(r"(?i)\baka\b|a/k/a|also known|maiden|\bn[ée]e\b|alias|other names", block):

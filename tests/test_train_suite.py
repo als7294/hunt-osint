@@ -12,7 +12,7 @@ import tempfile
 from pathlib import Path
 
 os.environ["HUNT_HOME"] = tempfile.mkdtemp()  # before importing hunt: never touch the real cases
-sys.path.insert(0, str(Path(__file__).parent / "scripts"))
+sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 
 import train_find  # noqa: E402
 import train_suite  # noqa: E402

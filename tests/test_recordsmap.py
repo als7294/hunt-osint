@@ -168,7 +168,7 @@ srv.shutdown()
 
 # fixture pages of common county platforms (fixtures/records): each one's name boxes found, or none
 from pathlib import Path  # noqa: E402
-FIX = Path(__file__).parent / "fixtures" / "records"
+FIX = Path(__file__).parent.parent / "fixtures" / "records"
 
 
 class F(BaseHTTPRequestHandler):

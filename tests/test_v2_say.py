@@ -6,7 +6,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-SAY = Path(__file__).parent / "hunt" / "static" / "v2" / "parts" / "say.js"
+SAY = Path(__file__).parent.parent / "hunt" / "static" / "v2" / "parts" / "say.js"
 CASES = [
     "Dana Mercer, born 6/14/1987, lives in Brandon, FL. @danamercer dana.mercer@example.com (813) 555-0143 says she cant lift more than 10 lb, husband Luis Mercer",
     "find john q. smith 04-23-02 tampa fl hurt his back 3/5/2026 drives a red f150",

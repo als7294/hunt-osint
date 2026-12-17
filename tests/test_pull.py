@@ -89,7 +89,7 @@ assert v["kind"] == "video" and v["video"].endswith(".mp4") and v["file"].endswi
 # What the page plays: a small H.264 copy of the saved video (TikTok's own is HEVC, which her browser may not play), made once
 import shutil  # noqa: E402
 from pathlib import Path  # noqa: E402
-shutil.copy(Path(__file__).parent / "hunt/static/v2/dev/mock-clip.mp4", case.dir / "evidence" / ("d" * 64 + ".mp4"))
+shutil.copy(Path(__file__).parent.parent / "hunt/static/v2/dev/mock-clip.mp4", case.dir / "evidence" / ("d" * 64 + ".mp4"))
 assert v["clip"] == f"/api/cases/{slug}/preview?post={pid['3']}&item=0", v
 r = c.get(v["clip"])
 assert r.status_code == 200 and r.headers["content-type"] == "video/mp4" and b"avc1" in r.content[:4000], (r.status_code, r.content[:200])

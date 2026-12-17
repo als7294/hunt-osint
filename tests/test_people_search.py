@@ -11,7 +11,7 @@ from pathlib import Path
 from hunt import extension, people_search
 from hunt.seed import Seed
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).parent.parent
 HOSTS = re.compile(r"whitepages|fastpeoplesearch|truepeoplesearch", re.I)
 HOST = re.compile(r"(?:whitepages|fastpeoplesearch|truepeoplesearch)\.com", re.I)  # an address, not the site named in text
 
