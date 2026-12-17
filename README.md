@@ -61,6 +61,23 @@ Every moment is yours to keep, skip or put in the report.
 
 <br>
 
+## Speed
+
+Measured live on one desktop (RTX 5080), through real sites, with every per-site rate budget in force.
+
+| Service | Time |
+|---|---:|
+| **First possible account** | 8 s |
+| **Full account search**, about 100 sources | 3 min 40 s |
+| **Media pull: Instagram** | 8 s |
+| **Media pull: TikTok** | 10 s |
+| **Media pull: Facebook page** | 15 s |
+| **Media pull: YouTube channel**, 642 videos listed | 56 s |
+| **Report export**, 26 screenshotted exhibits | 2 min 19 s |
+| **Photo review**, 4 photos described at once | 7 s |
+
+<br>
+
 ## The report
 
 <img src="docs/images/report-shot.jpg" alt="A cited report with a numbered Instagram exhibit" width="100%">
