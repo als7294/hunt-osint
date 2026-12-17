@@ -2449,3 +2449,9 @@ dialog.sheet.pop, dialog.sheet.pop .sheet-head, dialog.sheet.pop .sheet-head .ic
 @media (prefers-reduced-motion: reduce) { #hs-down-n.bump { animation: none; } }
 /* records scene: never taller than its space */
 #hx-rec { overflow: hidden; }
+
+/* X needs a login: its logo in red with "(needs a login)", always last */
+.site-off { color: #ff2d55; display: inline-flex; align-items: center; gap: 6px; }
+.site-off small { font-size: 12px; font-weight: 600; color: #ff2d55; white-space: nowrap; }
+.m-sites-row .site-off { opacity: 1; }
+.site-off svg, .site-off svg * { fill: #ff2d55 !important; color: #ff2d55; }

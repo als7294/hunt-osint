@@ -8,7 +8,7 @@ import { brand, icon } from '../icons/index.js';
 import { A, MOCK, follow } from '../api.js';
 import { many } from '../state.js';
 
-const SITES = [['tiktok', 'TikTok'], ['instagram', 'Instagram'], ['facebook', 'Facebook'], ['x', 'X'], ['youtube', 'YouTube'], ['threads', 'Threads']];
+const SITES = [['tiktok', 'TikTok'], ['instagram', 'Instagram'], ['facebook', 'Facebook'], ['youtube', 'YouTube'], ['threads', 'Threads'], ['x', 'X (needs a login)']];  // X reads nothing logged out: last, and says so
 const HOSTS = { 'tiktok.com': 'tiktok', 'instagram.com': 'instagram', 'facebook.com': 'facebook', 'fb.com': 'facebook', 'x.com': 'x',
   'twitter.com': 'x', 'youtube.com': 'youtube', 'threads.net': 'threads', 'threads.com': 'threads' };
 const PROFILE = { tiktok: h => `https://www.tiktok.com/@${h}`, instagram: h => `https://www.instagram.com/${h}/`, facebook: h => `https://www.facebook.com/${h}`,
@@ -44,7 +44,7 @@ export async function render({ slug, job, stale }) {
   mount(page(html`<section class="who start toolpage media-start">
     <h1 class="title">${words('MediaPuller')}</h1>
     <p class="facts">As many accounts as you like.</p>
-    <p class="m-sites-row" aria-hidden="true">${['instagram', 'tiktok', 'facebook', 'x', 'youtube', 'threads'].map(k => brand(k, { size: 18 }))}</p>
+    <p class="m-sites-row">${['instagram', 'tiktok', 'facebook', 'youtube', 'threads'].map(k => brand(k, { size: 18 }))}<span class="site-off">${brand('x', { size: 18 })}<small>(needs a login)</small></span></p>
     <form class="hunt-form" data-media-form novalidate><div class="ask">
       <div class="chip-box media-box" id="m-box"><span id="m-chips"></span>
         <input name="add" placeholder="${items.length ? 'Add another' : 'Paste links or @handles'}" autocomplete="off" aria-label="Profile links or @handles"></div>

@@ -10,7 +10,7 @@ const PICKS = [
 ];
 
 // MediaPuller's art: the sites it pulls from, big, stacked and fading downward; the AI Investigator's: a detective with a spyglass
-const SITES = ['instagram', 'tiktok', 'facebook', 'youtube', 'x'];
+const SITES = ['instagram', 'tiktok', 'facebook', 'youtube'];  // no X: it reads nothing without a login (MediaPuller's own row says so)
 const SPY = html`<svg class="fp-spy" viewBox="0 0 240 240" aria-hidden="true">
   <defs><linearGradient id="spyBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a5260"/><stop offset="1" stop-color="#2a2430"/></linearGradient>
     <linearGradient id="spyHat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6a7a"/><stop offset="1" stop-color="#3f3340"/></linearGradient>
