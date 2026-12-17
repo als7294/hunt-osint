@@ -1,8 +1,8 @@
-<img src="docs/images/banner.jpg" alt="Hunt: every major platform, no logins, no cost" width="100%">
+<img src="docs/images/banner.jpg" alt="Hunt: 2,025 sources, every major platform, no logins, no cost" width="100%">
 
 <div align="center">
 
-**Every major platform · No logins · No cost · Runs locally**
+**2,025 sources · Every major platform · No logins · No cost · Runs locally**
 
 ![Python 3.12](https://img.shields.io/badge/python-3.12-lightgrey) ![macOS · Linux · Windows](https://img.shields.io/badge/runs%20on-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey) [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-ff2d55)](LICENSE)
 
